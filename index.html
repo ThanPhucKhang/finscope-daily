@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinScope Web | Vietnam Banking & Risk Analytics Intelligence</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#090f1d">
+<style>
+:root{
+ --bg:#090f1d;--panel:#10192c;--panel2:#15223b;--line:#253550;--text:#eaf1fc;
+ --muted:#97a9c4;--blue:#6aa8ff;--cyan:#53d6cf;--gold:#f2c464;--red:#ff8080;--green:#7ce0b0;--purple:#b89cff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#14243e 0,#090f1d 52%);color:var(--text);font:15px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit} button{cursor:pointer}
+a{color:var(--cyan);text-decoration:none} a:hover{text-decoration:underline}
+.shell{max-width:1240px;margin:auto;padding:24px 22px 64px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding-bottom:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.06em}
+.logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#071324;font-weight:900;font-size:16px}
+.brand small{display:block;color:var(--muted);font-weight:500;letter-spacing:0;font-size:11px}
+.controls-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.date-select{background:#10192c;color:var(--text);border:1px solid #355078;border-radius:10px;padding:6px 12px;font-size:12.5px;outline:none}
+.status{color:var(--green);font-size:12px;border:1px solid #2d5a4c;background:#0e241f;border-radius:20px;padding:6px 12px;font-weight:600}
+.status.mode{color:var(--cyan);border-color:#294f66;background:#0e1f2e}
+.hero{padding:30px 0 20px;display:grid;grid-template-columns:1.45fr .85fr;gap:22px;align-items:center}
+.eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(28px,3.6vw,42px);line-height:1.12;margin:10px 0}
+.hero p{max-width:660px;color:var(--muted);font-size:15px;margin:0}
+.hero-box{background:linear-gradient(145deg,#172944,#10192c);border:1px solid var(--line);padding:20px;border-radius:18px}
+.hero-box .big{font-size:21px;font-weight:800;color:var(--cyan);margin:4px 0 8px}
+.rule-list{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:12.5px}
+.rule-list li{margin:4px 0}
+.toolbar-wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:20px 0}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap}
+.filter{border:1px solid var(--line);background:#10192c;color:var(--muted);padding:8px 14px;border-radius:22px;font-size:13px;transition:.15s}
+.filter.active,.filter:hover{background:#1c3a5c;color:#eaf5ff;border-color:#3f6d9f}
+.search-box{background:#10192c;border:1px solid var(--line);color:var(--text);padding:8px 14px;border-radius:12px;font-size:13px;min-width:250px;outline:none}
+.search-box:focus{border-color:var(--cyan)}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:22px 0 14px;flex-wrap:wrap;gap:8px}
+.section-head h2{margin:0;font-size:20px}
+.section-head span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:linear-gradient(155deg,var(--panel),#0d1627);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.2s;display:flex;flex-direction:column;cursor:pointer}
+.card:hover{transform:translateY(-3px);border-color:#4b729c;box-shadow:0 16px 36px #0004}
+.media-wrap{height:190px;position:relative;background:#132238;overflow:hidden;border-bottom:1px solid var(--line)}
+.media-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+.media-wrap svg{width:100%;height:100%;display:block}
+.tag{position:absolute;z-index:2;top:12px;left:12px;background:#090f1de6;border:1px solid #3c526e;color:var(--cyan);font-size:10.5px;font-weight:700;padding:4px 9px;border-radius:20px}
+.media-badge{position:absolute;z-index:2;bottom:10px;right:10px;background:#090f1de6;border:1px solid #334863;color:var(--muted);font-size:10px;padding:3px 8px;border-radius:8px}
+.card-body{padding:18px;display:flex;flex-direction:column;flex:1}
+.meta{font-size:11.5px;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.card h3{margin:0 0 10px;font-size:18px;line-height:1.35;color:#f3f7ff}
+.card p{margin:0;color:var(--muted);font-size:13.5px}
+.card-foot{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #1d2c44;margin-top:16px;color:var(--blue);font-size:12.5px;font-weight:700}
+.disclaimer{margin-top:24px;padding:14px 16px;border:1px solid #2b3f5e;background:#0e1729;border-radius:12px;color:var(--muted);font-size:12.5px}
+.detail{display:none}.detail.show{display:block}.home.hide{display:none}
+.back{background:#111d33;color:var(--blue);border:1px solid var(--line);border-radius:10px;padding:9px 14px;margin:18px 0;font-weight:600}
+.back:hover{background:#182947}
+.detail-top{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;margin:8px 0 22px}
+.detail-hero{background:#122036;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.detail-media{height:275px;background:#0e192b;position:relative}
+.detail-media img,.detail-media svg{width:100%;height:100%;object-fit:cover;display:block}
+.detail-hero .caption{padding:11px 15px;color:var(--muted);font-size:11.5px;background:#0d1626;border-top:1px solid var(--line)}
+.detail-intro{padding:22px;background:linear-gradient(145deg,#162944,#10192c);border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;justify-content:space-between}
+.detail-intro h1{font-size:25px;margin:8px 0 12px}
+.source-box{margin-top:14px;padding:11px 13px;background:#0b1322;border:1px solid #263a57;border-radius:10px;font-size:12px;color:var(--muted)}
+.source-box b{color:var(--text)}
+.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.block{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}
+.block-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.block h2{font-size:16.5px;margin:0;color:#f0f6ff}
+.badge{font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:999px;letter-spacing:.03em}
+.badge.verified{background:#102b22;color:var(--green);border:1px solid #2b6651}
+.badge.ai{background:#231c38;color:var(--purple);border:1px solid #4c3d7a}
+.badge.practice{background:#2b2314;color:var(--gold);border:1px solid #6b5426}
+.fact-list{margin:0;padding-left:18px;color:#d0dcf0;font-size:14px}
+.fact-list li{margin:7px 0}
+.chain{display:flex;flex-direction:column;gap:8px}
+.step{padding:12px 14px;border-radius:12px;border:1px solid #2a4766;background:#142740}
+.step b{display:block;color:#eef6ff;font-size:14px}
+.step small{color:var(--muted);font-size:13px}
+.connector{text-align:center;color:var(--cyan);font-size:16px;line-height:1}
+.risk-grid{display:grid;gap:10px}
+.risk-item{padding:11px 13px;border-radius:10px;background:#132036;border-left:3px solid var(--blue);font-size:13.5px;color:#cbd8ed}
+.risk-item strong{color:#fff;display:block;margin-bottom:2px}
+.hypo-box{border-left:3px solid var(--purple);padding:11px 14px;background:#1b172b;border-radius:0 10px 10px 0;color:#dfd6f7;font-size:13.5px;margin-top:10px}
+.q-card{background:#141f33;border:1px solid #293c59;border-radius:12px;padding:13px 15px;margin-bottom:10px}
+.q-card .q-title{font-weight:700;color:#f3d286;font-size:13.5px;margin-bottom:6px}
+.q-card details{font-size:12.5px;color:var(--muted);cursor:pointer}
+.q-card summary{color:var(--cyan);font-weight:600;outline:none}
+.q-card details p{margin:8px 0 0;color:#c5d3e8}
+.note-area{width:100%;min-height:85px;background:#0d1526;border:1px solid #2d4466;border-radius:10px;color:var(--text);padding:10px;font-size:13px;margin-top:8px;resize:vertical}
+.note-area:focus{outline:none;border-color:var(--cyan)}
+.pill{display:inline-block;background:#19304a;border:1px solid #2c4e75;color:var(--cyan);padding:5px 10px;border-radius:8px;font-size:12px;margin:4px 4px 0 0}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:860px){.grid,.hero,.detail-top,.content-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="topbar">
+ <div class="brand"><div class="logo">FS</div><div>FINSCOPE WEB<small>MACBOOK DESKTOP WORKBENCH · RISK ANALYTICS INTELLIGENCE</small></div></div>
+ <div class="controls-bar">
+  <select id="editionSelect" class="date-select" title="Chọn ngày bản tin"></select>
+  <div class="status" id="statusBadge">● Đang tải dữ liệu...</div>
+  <div class="status mode">✓ Media Guard Active</div>
+ </div>
+</header>
+
+<main id="home" class="home">
+ <section class="hero">
+  <div>
+   <div class="eyebrow" id="heroEyebrow">Daily Risk & Banking Intelligence</div>
+   <h1>Từ dữ kiện thực tế.<br><span style="color:var(--cyan)">Đến tư duy Risk Analytics.</span></h1>
+   <p>Không gian đọc tin tài chính – ngân hàng tối ưu cho MacBook. Dữ kiện đã xác minh được tách bạch hoàn toàn khỏi giả thuyết phân tích AI, đi kèm sơ đồ truyền dẫn và bài tập phản biện rủi ro.</p>
+  </div>
+  <div class="hero-box">
+   <div class="eyebrow">Cơ chế vận hành Web</div>
+   <div class="big">JSON Feed + Media Guard</div>
+   <ul class="rule-list">
+    <li><b>Tự động hóa hàng ngày:</b> Đọc trực tiếp từ <code>data/latest.json</code> do GitHub Actions cập nhật lúc 06:30 sáng mỗi ngày.</li>
+    <li><b>Mở Offline 100%:</b> Mở trực tiếp bằng Safari/Chrome trên MacBook mà không cần cài server phức tạp.</li>
+    <li><b>Lưu ghi chú tự học:</b> Phần trả lời câu hỏi Risk Analytics tự động lưu trên trình duyệt MacBook của bạn.</li>
+   </ul>
+  </div>
+ </section>
+
+ <div class="toolbar-wrap">
+  <div class="toolbar" id="filters">
+   <button class="filter active" data-filter="all">Tất cả bản tin</button>
+   <button class="filter" data-filter="liquidity">Thanh khoản & FX Swap</button>
+   <button class="filter" data-filter="policy">Định hướng 2027</button>
+   <button class="filter" data-filter="credit">Chất lượng tài sản & NPL</button>
+   <button class="filter" data-filter="nim">NIM & Lợi nhuận</button>
+  </div>
+  <input type="search" id="searchInput" class="search-box" placeholder="Tìm từ khóa (VD: LLCR, FX Swap, CAR, Basel)...">
+ </div>
+
+ <div class="section-head">
+  <h2 id="feedHeading">Bản tin thực tế</h2>
+  <span>Phím tắt: Nhấn vào thẻ để mở chi tiết · Nhấn <b>ESC</b> để quay lại</span>
+ </div>
+
+ <section class="grid" id="cards"></section>
+
+ <div class="disclaimer">
+  <b>Lưu ý phương pháp luận:</b> Phần <i>Dữ kiện đã xác minh</i> trích xuất từ thông tin công bố của NHNN, báo cáo phân tích CTCK và báo chí chính thống có dẫn link gốc. Phần <i>Chuỗi nhân quả, Giả thuyết và Câu hỏi luyện tập</i> là khung phân tích do AI tổng hợp phục vụ mục đích học tập Risk Analytics, không phải khuyến nghị đầu tư hay quyết định tín dụng.
+ </div>
+</main>
+
+<section id="detail" class="detail">
+ <button class="back" onclick="goHome()">← Quay lại Bảng tin (ESC)</button>
+ <div class="detail-top">
+  <div class="detail-hero">
+   <div class="detail-media" id="detailMedia"></div>
+   <div class="caption" id="imageCaption"></div>
+  </div>
+  <div class="detail-intro">
+   <div>
+    <div class="eyebrow" id="detailTag"></div>
+    <h1 id="detailTitle"></h1>
+    <p id="detailSummary" style="color:var(--muted);font-size:14.5px"></p>
+   </div>
+   <div class="source-box" id="detailSourceBox"></div>
+  </div>
+ </div>
+
+ <div class="content-grid">
+  <div>
+   <div class="block">
+    <div class="block-head">
+     <h2>01 · Dữ kiện thực tế & Bối cảnh</h2>
+     <span class="badge verified">✓ DỮ KIỆN ĐÃ XÁC MINH</span>
+    </div>
+    <ul class="fact-list" id="detailFacts"></ul>
+   </div>
+
+   <div class="block">
+    <div class="block-head">
+     <h2>02 · Chuỗi truyền dẫn nhân quả</h2>
+     <span class="badge ai">◈ PHÂN TÍCH CƠ CHẾ (AI)</span>
+    </div>
+    <div class="chain" id="detailChain"></div>
+   </div>
+
+   <div class="block">
+    <div class="block-head">
+     <h2>03 · Giả thuyết AI & Điều kiện phản chứng</h2>
+     <span class="badge ai">◈ GIẢ THUYẾT & KỊCH BẢN (AI)</span>
+    </div>
+    <div id="detailCaveat"></div>
+   </div>
+  </div>
+
+  <div>
+   <div class="block">
+    <div class="block-head">
+     <h2>04 · Tác động đến Ngân hàng & Risk Analytics</h2>
+     <span class="badge ai">◈ KHUNG ĐÁNH GIÁ RỦI RO</span>
+    </div>
+    <div class="risk-grid" id="detailRisk"></div>
+   </div>
+
+   <div class="block">
+    <div class="block-head">
+     <h2>05 · Câu hỏi tự luyện Risk Analytics</h2>
+     <span class="badge practice">★ THỰC HÀNH TƯ DUY</span>
+    </div>
+    <div id="detailQuestions"></div>
+    <div style="margin-top:14px">
+     <label style="font-size:12.5px;color:var(--cyan);font-weight:700">📝 Ghi chú phân tích của bạn (Tự động lưu trên MacBook):</label>
+     <textarea id="userNoteInput" class="note-area" placeholder="Viết nhanh giả thuyết, công thức kiểm chứng hoặc liên hệ với BCTC ngân hàng bạn đang theo dõi..."></textarea>
+    </div>
+   </div>
+
+   <div class="block">
+    <div class="block-head">
+     <h2>06 · Kiến thức nền cần nắm vững</h2>
+     <span class="badge verified">KHÁI NIỆM CỐT LÕI</span>
+    </div>
+    <div id="detailTerms"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <span>FINSCOPE WEB · Automated Daily Risk Intelligence</span>
+ <span>Tương thích macOS Safari / Chrome · Hỗ trợ dữ liệu động JSON</span>
+</footer>
+</div>
+
+<script>
+const FALLBACK_DATA = {"date": "2026-12-29", "display_date": "29/12/2026", "edition": "Production Web v2.1", "stories": [{"id": "fx_swap", "category": "liquidity", "tag": "THANH KHOẢN & FX SWAP", "date": "28–29/12/2026", "source_name": "CafeF · Thời báo Ngân hàng · Dân trí", "source_url": "https://cafef.vn/vi-sao-ngan-hang-nha-nuoc-lien-tuc-hoan-doi-ngoai-te-nhung-ngay-cang-rut-ngan-ky-han-188261228093024213.chn", "media_type": "svg", "svg_key": "fx_swap", "image_url": "", "media_badge": "Biểu đồ dữ liệu thực tế", "caption": "Biểu đồ dữ liệu thực tế: Diễn biến rút ngắn kỳ hạn và chi phí các phiên chào hoán đổi ngoại tệ (FX Swap) của NHNN giai đoạn tháng 11–12/2026.", "title": "NHNN tiếp tục hoán đổi ngoại tệ, rút kỳ hạn xuống 7 ngày hỗ trợ thanh khoản cuối năm", "summary": "Thay vì bơm vốn kỳ hạn dài như đầu tháng 11/2026, NHNN liên tiếp chào hoán đổi ngoại tệ kỳ hạn siêu ngắn (7 ngày) với chi phí giảm sâu còn ~0,85%/năm nhằm giải tỏa căng thẳng thanh khoản VND mùa cao điểm chốt năm tài chính.", "verified_facts": ["Tính đến phiên chào ngày 25/12/2026 (ngày giá trị 28/12/2026, đáo hạn 04/01/2027), NHNN đã thực hiện 5 đợt hoán đổi ngoại tệ từ đầu tháng 11/2026 với tổng quy mô tối đa 7 tỷ USD (~171.000 tỷ VND); lũy kế cả năm 2026 đạt gần 20 tỷ USD (~480.000 tỷ VND).", "Kỳ hạn hoán đổi rút ngắn liên tục: từ ~6 tháng ở hai phiên đầu (6/11 và 3/12, quy mô 2 tỷ USD/phiên) xuống 63 ngày (16/12), 14 ngày (22/12) và 7 ngày (25/12, quy mô 1 tỷ USD).", "Tại phiên 25/12, NHNN mua giao ngay USD ở mức 24.478 VND/USD và bán kỳ hạn 7 ngày ở mức 24.482 VND/USD (chênh lệch 4 đồng/USD, tương đương chi phí hoán đổi ~0,85%/năm, giảm mạnh so với mức >2%/năm hồi đầu tháng 11).", "Từ phiên 16/12, NHNN bỏ điều kiện yêu cầu tổ chức tín dụng phải có khoản vay ngoại tệ trung, dài hạn từ nước ngoài đối ứng; mỗi TCTD được đăng ký tối đa 80% khối lượng chào.", "Cùng thời điểm, lãi suất liên ngân hàng kỳ hạn 1 tháng nhích lên 8,73%/năm và 3 tháng lên 8,58%/năm (tính đến 24/12), phản ánh nhu cầu cân đối vốn cuối năm."], "causal_chain": [["Nhu cầu thanh khoản VND tăng cao dịp chốt sổ cuối năm", "Các ngân hàng cần cân đối dòng tiền chi trả, giải ngân mùa vụ và đảm bảo các tỷ lệ an toàn thanh khoản trước ngày 31/12."], ["NHNN bơm VND qua kênh FX Swap kỳ hạn 7 ngày, chi phí ~0,85%/năm", "Ngân hàng bán giao ngay USD lấy VND trong 7 ngày và cam kết mua lại USD vào ngày 04/01/2027."], ["TCTD có thêm VND mà không làm hao hụt kho giấy tờ có giá (GTCG)", "Khác với cầm cố GTCG trên OMO, FX Swap giúp ngân hàng giữ nguyên danh mục trái phiếu chính phủ để duy trì tỷ lệ dự trữ thanh khoản."], ["Hạ nhiệt áp lực lãi suất liên ngân hàng qua kỳ nghỉ lễ", "Chi phí vốn VND ngắn hạn được ghìm giữ, tránh hiệu ứng lan sang lãi suất huy động thị trường 1."], ["Tự động hút tiền về sau kỳ cao điểm (04/01/2027)", "Kỳ hạn 7 ngày giúp NHNN thu hồi thanh khoản ngay đầu năm mới, tránh dư thừa tiền đồng gây áp lực lên tỷ giá USD/VND."]], "ai_caveat": "FX Swap là công cụ điều tiết thanh khoản ngắn hạn hai chiều (bơm trước, hút sau theo hợp đồng kỳ hạn), không phải nới lỏng tiền tệ vĩnh viễn. Hiệu quả hạ nhiệt lãi suất liên ngân hàng phụ thuộc vào mức độ phân bổ thanh khoản giữa nhóm ngân hàng lớn (dư USD) và nhóm ngân hàng nhỏ (thiếu VND nhưng không có sẵn USD để hoán đổi).", "risk_analytics": [["Quản trị thanh khoản & Tỷ lệ an toàn (ALM)", "So sánh chi phí huy động VND qua FX Swap (~0,85%/năm) với vay liên ngân hàng hoặc cầm cố OMO. Kiểm tra tỷ lệ dự trữ thanh khoản (LCR) và tỷ lệ nguồn vốn ngắn hạn cho vay trung dài hạn."], ["Rủi ro trạng thái ngoại tệ & Định giá kỳ hạn", "Theo dõi trạng thái ngoại tệ ròng cuối ngày (không vượt ±5% vốn tự có theo quy định) và chênh lệch lãi suất VND–USD quyết định điểm kỳ hạn (Forward Points)."], ["Rủi ro tái cấp vốn đầu tháng 1/2027", "Khi 24.478 tỷ đồng từ phiên 28/12 đáo hạn vào 04/01/2027, bộ phận Treasury cần dự báo dòng tiền sau Tết Dương lịch để tránh hụt thanh khoản cục bộ."]], "practice_questions": [{"q": "1. Vì sao NHNN lại rút kỳ hạn FX Swap từ 6 tháng xuống còn 7 ngày và hạ chi phí từ >2% xuống 0,85%/năm?", "a": "Kỳ hạn 7 ngày khớp đúng điểm rơi thanh khoản qua mốc chốt năm tài chính 31/12 và tự động đáo hạn vào 04/01/2027 để tránh dư thừa thanh khoản đầu năm mới gây áp lực tỷ giá. Chi phí 0,85%/năm thấp giúp khuyến khích TCTD tham gia giải tỏa căng thẳng ngắn hạn thay vì đẩy lãi suất huy động dân cư lên cao."}, {"q": "2. Trong bảng cân đối kế toán ngân hàng, bơm VND qua FX Swap khác gì với bơm VND qua nghiệp vụ thị trường mở (OMO cầm cố GTCG)?", "a": "Khi vay OMO, ngân hàng phải dùng Giấy tờ có giá (Trái phiếu Chính phủ) làm tài sản cầm cố, làm giảm lượng tài sản thanh khoản cao không bị phong tỏa (unencumbered HQLA). Còn FX Swap chuyển đổi tạm thời tài sản ngoại tệ sang VND, giúp ngân hàng bảo toàn kho GTCG để đáp ứng các tỷ lệ an toàn."}, {"q": "3. Ngân hàng nào KHÔNG thể hưởng lợi trực tiếp từ kênh FX Swap này của NHNN?", "a": "Các ngân hàng thương mại quy mô nhỏ có trạng thái ngoại tệ ròng thấp hoặc thiếu nguồn USD giao ngay để bán cho NHNN ở chặng đầu (Spot leg) vẫn phải đi vay lại VND trên thị trường liên ngân hàng hoặc tăng lãi suất huy động thị trường 1."}], "terms": ["Hoán đổi ngoại tệ (FX Swap)", "Điểm kỳ hạn (Forward Points)", "Nghiệp vụ thị trường mở (OMO)", "Tài sản thanh khoản cao (HQLA)", "Lãi suất liên ngân hàng"]}, {"id": "policy_2027", "category": "policy", "tag": "ĐỊNH HƯỚNG CHÍNH SÁCH 2027", "date": "23–27/12/2026", "source_name": "Thời báo Ngân hàng · VietnamPlus · Báo Đấu thầu", "source_url": "https://thoibaonganhang.vn/ty-gia-giam-ngan-hang-ha-lai-suat-o-nhieu-ky-han-192733.html", "media_type": "svg", "svg_key": "policy_2027", "image_url": "", "media_badge": "Sơ đồ chính sách · Kèm ghi chú tư liệu", "caption": "Sơ đồ tổng hợp phát biểu định hướng năm 2027 của Phó Thống đốc NHNN Phạm Thanh Hà tại họp báo tổng kết cuối năm 2026.", "title": "Định hướng năm 2027: Ổn định lãi suất, công khai chỉ tiêu tín dụng ngay từ đầu năm", "summary": "Tại buổi thông tin kết quả điều hành cuối năm 2026, Phó Thống đốc NHNN Phạm Thanh Hà khẳng định năm 2027 sẽ công khai, minh bạch hạn mức tăng trưởng tín dụng ngay từ đầu năm, nắn dòng vốn vào sản xuất kinh doanh và kiểm soát chặt lĩnh vực rủi ro.", "verified_facts": ["Đến ngày 21/12/2026, tín dụng toàn nền kinh tế tăng 15,5% so với cuối năm 2025, đạt quy mô 21,49 triệu tỷ đồng.", "Phó Thống đốc NHNN Phạm Thanh Hà cho biết năm 2027 NHNN tiếp tục điều hành chính sách tiền tệ đa mục tiêu: kiểm soát lạm phát, ổn định kinh tế vĩ mô và hỗ trợ tăng trưởng.", "NHNN sẽ chủ động công khai, minh bạch nguyên tắc giao chỉ tiêu tăng trưởng tín dụng ngay từ đầu năm 2027 để các TCTD chủ động lập kế hoạch kinh doanh, hướng tín dụng vào sản xuất kinh doanh và kiểm soát chặt lĩnh vực tiềm ẩn rủi ro.", "Về lãi suất và tỷ giá: NHNN điều tiết thanh khoản linh hoạt trên thị trường mở, theo dõi sát diễn biến quốc tế để can thiệp phù hợp, đồng thời yêu cầu các TCTD tiết giảm chi phí hoạt động để có dư địa giảm lãi suất cho vay.", "Ngân hàng Thế giới (WB) khuyến nghị Việt Nam chuyển dịch từ tối đa hóa quy mô tín dụng sang nâng cao hiệu quả phân bổ vốn, tăng cường giám sát dựa trên rủi ro đối với bất động sản và từng bước thay thế hạn mức tín dụng hành chính bằng công cụ thị trường gắn với Basel III."], "causal_chain": [["Giao chỉ tiêu tăng trưởng tín dụng minh bạch ngay đầu năm 2027", "Ngân hàng chủ động được kế hoạch nguồn vốn cả năm, giảm hiện tượng 'chạy đua huy động' hoặc dồn giải ngân cục bộ vào cuối quý."], ["Siết chặt khẩu vị rủi ro với lĩnh vực phi sản xuất / bất động sản đầu cơ", "Room tín dụng được phân bổ dựa trên điểm xếp hạng nội bộ, hệ số an toàn vốn (CAR) và cơ cấu danh mục."], ["Yêu cầu tiết giảm chi phí hoạt động (CIR) để hạ lãi suất cho vay", "Áp lực giảm lãi đầu ra buộc ngân hàng phải số hóa quy trình, tối ưu chi phí vận hành thay vì chỉ dựa vào chênh lệch lãi suất."], ["Chuyển dịch dần sang khung giám sát Basel III", "Tài sản có hệ số rủi ro cao (RWA) sẽ tiêu tốn nhiều vốn tự có hơn, làm giảm khả năng mở rộng tín dụng nếu ngân hàng không tăng vốn."]], "ai_caveat": "Thông điệp 'giảm lãi suất cho vay' là định hướng điều hành vĩ mô, nhưng mức độ thực thi tại từng ngân hàng phụ thuộc vào chi phí vốn thực tế (COF), áp lực lạm phát và biến động lãi suất quốc tế năm 2027. Nếu lạm phát hoặc tỷ giá chịu sức ép mới, dư địa nới lỏng lãi suất sẽ thu hẹp.", "risk_analytics": [["Quản trị danh mục & Phân bổ vốn theo RWA", "Việc giao room gắn với chất lượng tài sản đòi hỏi tính toán Return on Risk-Weighted Assets (RORWA) cho từng phân khúc (SME, bán lẻ, BĐS) trước khi cấp hạn mức giải ngân."], ["Rủi ro tập trung ngành (Concentration Risk)", "Theo dõi tỷ trọng dư nợ bất động sản, xây dựng và trái phiếu doanh nghiệp để đảm bảo tuân thủ khẩu vị rủi ro (Risk Appetite Statement) của HĐQT."], ["Lộ trình Basel III & Bộ đệm vốn", "Đánh giá tác động của chuẩn mực Basel III lên tỷ lệ CAR, đặc biệt là vốn cấp 1 (Tier 1) và rủi ro lãi suất trên sổ ngân hàng (IRRBB)."]], "practice_questions": [{"q": "1. Vì sao việc NHNN giao chỉ tiêu tăng trưởng tín dụng minh bạch ngay từ đầu năm lại giúp giảm biến động lãi suất huy động so với việc cấp room nhỏ giọt theo từng đợt?", "a": "Khi room được giao nhỏ giọt giữa năm, các ngân hàng thường đồng loạt tăng lãi suất huy động trước để 'gom sẵn' thanh khoản chờ nới room, gây ra các đợt sốt lãi suất cục bộ. Giao room minh bạch từ đầu năm giúp bộ phận ALM khớp kỳ hạn huy động với kế hoạch giải ngân thực tế."}, {"q": "2. Nếu chuyển từ 'hạn mức tín dụng hành chính' sang 'giám sát dựa trên rủi ro theo Basel III', công cụ nào sẽ kìm hãm tăng trưởng tín dụng quá nóng của một ngân hàng?", "a": "Đó là Hệ số an toàn vốn tối thiểu (CAR = Vốn tự có / Tổng tài sản có rủi ro RWA) cùng các bộ đệm vốn (Capital Conservation Buffer, Countercyclical Capital Buffer). Khi ngân hàng cho vay nhiều vào lĩnh vực rủi ro cao, trọng số rủi ro (Risk Weight) tăng vọt làm CAR giảm chạm ngưỡng tối thiểu, buộc ngân hàng tự dừng giải ngân hoặc phải tăng vốn."}], "terms": ["Hạn mức tăng trưởng tín dụng", "Tài sản có rủi ro (RWA)", "Hệ số an toàn vốn (CAR)", "Basel III", "Hiệu quả phân bổ vốn (RORWA)"]}, {"id": "npl_gap", "category": "credit", "tag": "RỦI RO TÍN DỤNG & NỢ XẤU", "date": "29/12/2026", "source_name": "Thời báo Tài chính Việt Nam (Báo cáo MBS) · VnEconomy", "source_url": "https://thoibaotaichinhvietnam.vn/mbs-du-bao-ngan-hang-tu-nhan-dan-dat-tang-truong-loi-nhuan-quy-iv-2026-209187.html", "media_type": "svg", "svg_key": "npl_gap", "image_url": "", "media_badge": "Biểu đồ số liệu báo cáo MBS", "caption": "Biểu đồ tổng hợp từ báo cáo phân tích của Chứng khoán MBS (công bố 29/12/2026) và số liệu 28 ngân hàng niêm yết về tốc độ tăng nợ xấu so với dư nợ tín dụng.", "title": "Nợ xấu tăng nhanh gần gấp đôi tín dụng: ngân hàng buộc giữ chặt chuẩn cho vay", "summary": "Dữ liệu năm 2026 cho thấy quy mô nợ xấu nội bảng tăng tới 29,6% — nhanh gần gấp đôi tốc độ tăng trưởng dư nợ, trong khi bộ đệm bao phủ nợ xấu mỏng hơn cuối năm 2025, buộc các ngân hàng phải siết chuẩn thẩm định và tăng trích lập.", "verified_facts": ["Theo báo cáo phân tích của Chứng khoán MBS (công bố 29/12/2026), tỷ lệ nợ xấu toàn ngành cao hơn 22 điểm cơ bản so với cùng kỳ do quy mô nợ xấu tăng 29,6% — gần gấp đôi tốc độ tăng trưởng dư nợ cho vay.", "Áp lực nợ xấu hiện diện ở cả hai khối: tỷ lệ nợ xấu nhóm ngân hàng quốc doanh tăng từ 1,10% lên 1,23%, trong khi nhóm ngân hàng tư nhân tăng từ 2,65% lên 2,89%.", "Chi phí trích lập dự phòng Q4/2026 toàn ngành dự báo tăng 13,1% so với cùng kỳ; riêng nhóm ngân hàng quốc doanh dự kiến tăng trích lập 84,8% so với cùng kỳ để củng cố bộ đệm.", "Tỷ lệ bao phủ nợ xấu (LLCR) toàn ngành cuối Q4/2026 dự báo đạt 79,1% — nhích lên từ mức 76,0% cuối Q3/2026 nhưng vẫn thấp hơn đáng kể so với mức 88,5% cuối năm 2025."], "causal_chain": [["Dòng tiền doanh nghiệp & hộ gia đình phục hồi không đồng đều", "Mặt bằng lãi suất cho vay duy trì ở mức cao khiến khả năng trả nợ của nhóm khách hàng nhạy cảm suy yếu."], ["Nợ nhóm 2 chuyển nhóm thành nợ xấu (nhóm 3–5) với tốc độ +29,6%", "Tốc độ hình thành nợ xấu mới (NPL Formation Rate) vượt xa tốc độ mở rộng mẫu số (tổng dư nợ tín dụng)."], ["Tỷ lệ bao phủ nợ xấu (LLCR) giảm từ 88,5% xuống ~79,1%", "Bộ đệm dự phòng mỏng đi buộc ngân hàng phải tăng chi phí trích lập dự phòng rủi ro tín dụng, ăn mòn lợi nhuận trước thuế."], ["Ngân hàng phải giữ chặt chuẩn cho vay (Credit Standards)", "Siết điều kiện tài sản đảm bảo, thẩm định dòng tiền thực tế thay vì dựa vào kỳ vọng tăng giá tài sản, và giảm tỷ lệ duyệt vay ở phân khúc rủi ro."]], "ai_caveat": "Một phần tỷ lệ nợ xấu nội bảng giảm nhẹ theo quý (từ Q3 sang Q4) thường đến từ kỹ thuật xử lý nợ (dùng dự phòng để xóa nợ ngoại bảng - write-off) và hiệu ứng tăng mẫu số khi tín dụng dồn giải ngân cuối năm. Cần nhìn cả nợ nhóm 2 và nợ đã bán/xóa để đánh giá thực chất.", "risk_analytics": [["Phân tích Vintage & Tỷ lệ chuyển nhóm nợ (Roll Rate)", "Chạy ma trận chuyển nhóm nợ (Transition Matrix) từ Nhóm 1 → Nhóm 2 → Nhóm 3 để đo lường tốc độ suy giảm chất lượng danh mục theo từng kỳ giải ngân (Vintage)."], ["Kiểm định sức chịu đựng tài sản đảm bảo (LGD & Haircut)", "Khi LLCR giảm xuống dưới 80%, phần nợ xấu chưa được trích lập dự phòng phụ thuộc lớn vào giá trị thu hồi từ tài sản đảm bảo (Collateral). Cần áp dụng tỷ lệ chiết khấu (Haircut) thận trọng với BĐS thanh khoản thấp."], ["Siết chặt bộ tiêu chí chấm điểm tín dụng (Scorecard Cut-off)", "Nâng ngưỡng điểm phê duyệt (Cut-off score) đối với khách hàng SME có đòn bẩy cao hoặc dòng tiền kinh doanh âm."]], "practice_questions": [{"q": "1. Vì sao tỷ lệ nợ xấu (NPL Ratio) trên BCTC cuối năm có thể giảm nhẹ so với quý 3 ngay cả khi rủi ro tín dụng thực tế chưa giảm?", "a": "Có 2 hiệu ứng kỹ thuật: (1) Hiệu ứng mẫu số: tín dụng thường tăng tốc giải ngân mạnh trong tháng 12 làm tổng dư nợ phình to; (2) Hoạt động xóa nợ (Write-off): ngân hàng dùng quỹ dự phòng rủi ro để đưa nợ nhóm 5 ra ngoại bảng vào cuối năm. Do đó phải tính thêm chỉ số: (Nợ xấu nội bảng + Nợ đã xóa trong kỳ) / (Tổng dư nợ + Nợ đã xóa)."}, {"q": "2. Ý nghĩa của việc LLCR giảm từ 88,5% (cuối 2025) xuống ~79,1% (cuối 2026) đối với lợi nhuận năm 2027 là gì?", "a": "Khi LLCR > 100%, ngân hàng có 'của để dành' dự phòng vượt quy mô nợ xấu hiện tại nên áp lực trích lập tương lai thấp. Khi LLCR lùi về dưới 80%, bộ đệm an toàn đã mỏng đi; nếu nợ xấu tiếp tục phát sinh trong năm 2027, ngân hàng sẽ không còn dư địa giảm trích lập mà buộc phải trích thẳng vào chi phí, kìm hãm tăng trưởng lợi nhuận."}], "terms": ["Tỷ lệ nợ xấu (NPL Ratio)", "Tỷ lệ bao phủ nợ xấu (LLCR)", "Ma trận chuyển nhóm nợ (Roll Rate)", "Phân tích Vintage", "Tổn thất khi vỡ nợ (LGD)"]}, {"id": "nim_squeeze", "category": "nim", "tag": "NIM & HIỆU QUẢ SINH LỜI", "date": "27/12/2026", "source_name": "Dân trí · Thương Trường (Số liệu Vietcap & Guotai Haitong)", "source_url": "https://dantri.com.vn/kinh-doanh/du-bao-bat-ngo-ve-ngan-hang-lai-cao-nhat-viet-nam-2026-20261227203320594.htm", "media_type": "svg", "svg_key": "nim_squeeze", "image_url": "", "media_badge": "Sơ đồ phân rã NIM", "caption": "Sơ đồ phân rã áp lực biên lãi thuần (NIM) năm 2026–2027 tổng hợp từ số liệu phân tích của Vietcap và Guotai Haitong (Việt Nam).", "title": "Áp lực lợi nhuận ngân hàng khi lãi suất cho vay chịu sức ép giảm, chi phí huy động tăng", "summary": "Biên lãi thuần (NIM) của ngành ngân hàng đã đi qua vùng đỉnh chu kỳ và đối mặt thế gọng kìm: chi phí vốn đi lên vào cuối năm trong khi lãi suất cho vay khó tăng tương ứng do cạnh tranh và định hướng hỗ trợ nền kinh tế.", "verified_facts": ["Theo dữ liệu tổng hợp từ Vietcap và Guotai Haitong (Việt Nam), NIM bình quân có trọng số của các ngân hàng Việt Nam từng tăng từ ~2,9% (2013) lên vùng đỉnh 3,7% (2022) và đã bước qua giai đoạn mở rộng thuận lợi nhất.", "Trong năm 2026, chi phí huy động vốn đi lên vào giai đoạn cuối năm trong khi lãi suất cho vay chịu áp lực duy trì ổn định hoặc giảm để hỗ trợ doanh nghiệp sản xuất kinh doanh.", "Dư nợ nhóm 2 tăng trở lại và tỷ lệ bao phủ nợ xấu suy giảm khiến một phần thu nhập lãi dự thu phải thoái thu khi khoản vay chuyển sang nợ quá hạn, tiếp tục bào mòn NIM thực tế.", "Các chuyên gia cảnh báo cần theo dõi sát khả năng trả nợ của người mua nhà khi hết thời gian ưu đãi lãi suất cố định ban đầu và năng lực tái cấp vốn của doanh nghiệp bất động sản trong giai đoạn 2026–2027."], "causal_chain": [["Lãi suất huy động nhích tăng & tỷ trọng CASA chịu cạnh tranh", "Chi phí bình quân nguồn vốn đầu vào (Cost of Funds - COF) tăng lên với độ trễ 1–2 quý khi các khoản tiền gửi cũ đáo hạn."], ["Lợi suất tài sản sinh lãi (Asset Yield) bị kìm hãm", "Ngân hàng phải hạ lãi suất cho vay mới để giữ chân khách hàng tốt, đồng thời thoái thu lãi dự thu ở các khoản nợ chuyển nhóm xấu."], ["Chênh lệch lãi suất (Interest Spread) và NIM thu hẹp", "Thu nhập lãi thuần (NII) tăng chậm hơn tốc độ tăng trưởng quy mô tài sản sinh lãi bình quân."], ["Phân hóa lợi nhuận mạnh giữa các ngân hàng", "Ngân hàng có tỷ lệ CASA cao, chi phí vốn thấp và chất lượng tài sản tốt giữ được lợi nhuận; ngân hàng phụ thuộc huy động lãi suất cao bị bào mòn biên lợi nhuận ròng."]], "ai_caveat": "NIM thu hẹp không đồng nghĩa mọi ngân hàng đều giảm lợi nhuận tuyệt đối. Nếu ngân hàng mở rộng quy mô tài sản sinh lãi an toàn, tăng thu nhập ngoài lãi (phí thanh toán, bancassurance, kinh doanh ngoại hối) và kiểm soát tốt chi phí tín dụng (Credit Cost), lợi nhuận sau thuế vẫn có thể tăng trưởng.", "risk_analytics": [["Đo lường Rủi ro Lãi suất trên Sổ Ngân hàng (IRRBB)", "Phân tích Khe hở nhạy cảm lãi suất (Repricing Gap) ở các dải kỳ hạn (1 tháng, 3 tháng, 6 tháng, 12 tháng) để lượng hóa mức giảm của Thu nhập lãi thuần (ΔNII) khi lãi suất huy động tăng thêm 50–100 bps."], ["Đánh giá NIM điều chỉnh theo rủi ro (Risk-Adjusted NIM)", "Công thức: Risk-Adjusted NIM = (Thu nhập lãi thuần − Chi phí dự phòng rủi ro tín dụng) / Tài sản sinh lãi bình quân. Tránh bẫy 'NIM cao giả tạo' từ việc cho vay phân khúc rủi ro cao."], ["Rủi ro hết ưu đãi lãi suất (Teaser Rate Reset Risk)", "Kiểm tra danh mục cho vay mua nhà sắp hết thời gian ân hạn/lãi suất cố định 12–24 tháng đầu: khi lãi suất thả nổi áp dụng, tỷ lệ trả nợ trên thu nhập (DTI) của khách hàng có vượt ngưỡng an toàn không?"]], "practice_questions": [{"q": "1. Giả sử một ngân hàng có Khe hở tái định giá (Repricing Gap = Tài sản nhạy cảm lãi suất − Nợ phải trả nhạy cảm lãi suất) kỳ hạn 3 tháng là -30.000 tỷ đồng. Nếu lãi suất thị trường tăng 1%/năm, NII trong 3 tháng tới biến động thế nào?", "a": "ΔNII ≈ Gap × Δr × (3/12) = (-30.000 tỷ) × 1% × 0,25 = -75 tỷ đồng. Vì Nợ phải trả tái định giá nhanh hơn Tài sản (Negative Repricing Gap), khi lãi suất tăng, chi phí huy động tăng ngay lập tức trong khi lãi suất cho vay chưa kịp điều chỉnh, làm NIM bị thu hẹp."}, {"q": "2. Tại sao nợ nhóm 2 tăng trở lại lại làm giảm trực tiếp NIM ngay cả trước khi khoản vay trở thành nợ xấu nhóm 3?", "a": "Bên cạnh việc ngân hàng thường phải cơ cấu hoặc giảm lãi suất hỗ trợ khách hàng gặp khó khăn tạm thời, khi khoản vay chuyển sang nợ quá hạn (từ nhóm 2 trở lên), ngân hàng không được hạch toán lãi dự thu vào thu nhập mà phải chuyển sang theo dõi ngoại bảng và thoái thu phần lãi đã ghi nhận trước đó, làm giảm trực tiếp tử số của NIM."}], "terms": ["Biên lãi thuần (NIM)", "Chi phí vốn (COF)", "Khe hở tái định giá (Repricing Gap)", "Risk-Adjusted NIM", "Thoái thu lãi dự thu"]}]};
+
+const svgCharts = {
+ fx_swap: `<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#132944"/><stop offset="100%" stop-color="#0b1526"/></linearGradient></defs>
+  <rect width="600" height="260" fill="url(#g1)"/>
+  <text x="28" y="34" fill="#53d6cf" font-size="12" font-weight="700" font-family="sans-serif">BIỂU ĐỒ CƠ CHẾ: NHNN RÚT NGẮN KỲ HẠN FX SWAP (T11 - T12/2026)</text>
+  <line x1="50" y1="205" x2="555" y2="205" stroke="#2c4466" stroke-width="1.5"/>
+  <rect x="75" y="65" width="75" height="140" rx="6" fill="#3a6ea5"/><text x="112" y="57" fill="#eaf1fc" font-size="12" font-weight="700" text-anchor="middle">~180 ngày</text><text x="112" y="224" fill="#97a9c4" font-size="11" text-anchor="middle">06/11 & 03/12</text><text x="112" y="135" fill="#fff" font-size="11" text-anchor="middle">2 tỷ USD/phiên</text>
+  <rect x="200" y="135" width="75" height="70" rx="6" fill="#4b89ac"/><text x="237" y="127" fill="#eaf1fc" font-size="12" font-weight="700" text-anchor="middle">63 ngày</text><text x="237" y="224" fill="#97a9c4" font-size="11" text-anchor="middle">16/12/2026</text><text x="237" y="175" fill="#fff" font-size="11" text-anchor="middle">1 tỷ USD</text>
+  <rect x="325" y="170" width="75" height="35" rx="6" fill="#53b8bb"/><text x="362" y="162" fill="#eaf1fc" font-size="12" font-weight="700" text-anchor="middle">14 ngày</text><text x="362" y="224" fill="#97a9c4" font-size="11" text-anchor="middle">22/12/2026</text><text x="362" y="192" fill="#071324" font-size="11" font-weight="700" text-anchor="middle">1 tỷ USD</text>
+  <rect x="450" y="185" width="75" height="20" rx="6" fill="#53d6cf"/><text x="487" y="177" fill="#53d6cf" font-size="13" font-weight="800" text-anchor="middle">7 ngày</text><text x="487" y="224" fill="#eaf1fc" font-size="11" font-weight="700" text-anchor="middle">25/12 (GT 28/12)</text>
+  <rect x="360" y="54" width="205" height="64" rx="10" fill="#172f4f" stroke="#365c87"/>
+  <text x="374" y="76" fill="#f2c464" font-size="11.5" font-weight="700">Phiên 25/12 (Đáo hạn 04/01/2027):</text>
+  <text x="374" y="94" fill="#dce7f7" font-size="11">• Mua Spot: 24.478 | Bán Fwd: 24.482</text>
+  <text x="374" y="110" fill="#7ce0b0" font-size="11">• Chi phí swap giảm còn ~0,85%/năm</text>
+ </svg>`,
+
+ policy_2027: `<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#162845"/><stop offset="100%" stop-color="#0a1324"/></linearGradient></defs>
+  <rect width="600" height="260" fill="url(#g2)"/>
+  <text x="28" y="34" fill="#6aa8ff" font-size="12" font-weight="700" font-family="sans-serif">SƠ ĐỒ ĐỊNH HƯỚNG ĐIỀU HÀNH NHNN NĂM 2027 (HỌP BÁO CUỐI NĂM 2026)</text>
+  <rect x="30" y="56" width="250" height="84" rx="12" fill="#132642" stroke="#385b8a"/>
+  <text x="45" y="78" fill="#53d6cf" font-size="12" font-weight="700">1. Cơ chế Room Tín dụng 2027</text>
+  <text x="45" y="98" fill="#dce7f7" font-size="11.5">• Công khai, minh bạch ngay từ đầu năm</text>
+  <text x="45" y="116" fill="#dce7f7" font-size="11.5">• Ưu tiên SXKD; kiểm soát chặt lĩnh vực rủi ro</text>
+  <text x="45" y="132" fill="#97a9c4" font-size="10.5">(Nền 21/12/2026: Tín dụng tăng 15,5% - 21,49 triệu tỷ)</text>
+  <rect x="315" y="56" width="255" height="84" rx="12" fill="#132642" stroke="#385b8a"/>
+  <text x="330" y="78" fill="#f2c464" font-size="12" font-weight="700">2. Mục tiêu Lãi suất & Tỷ giá</text>
+  <text x="330" y="98" fill="#dce7f7" font-size="11.5">• Điều tiết OMO linh hoạt, giữ ổn định vĩ mô</text>
+  <text x="330" y="116" fill="#dce7f7" font-size="11.5">• Yêu cầu TCTD tiết giảm chi phí để hạ lãi vay</text>
+  <text x="330" y="132" fill="#97a9c4" font-size="10.5">• Phối hợp chặt với chính sách tài khóa</text>
+  <rect x="30" y="158" width="540" height="76" rx="12" fill="#101f36" stroke="#2d4c73"/>
+  <text x="45" y="180" fill="#7ce0b0" font-size="12" font-weight="700">3. Lộ trình trung hạn (Khuyến nghị WB & Định hướng NHNN)</text>
+  <text x="45" y="200" fill="#dce7f7" font-size="11.5">Chuyển dịch từ tối đa hóa quy mô tín dụng → Nâng cao hiệu quả phân bổ vốn & Giám sát dựa trên rủi ro</text>
+  <text x="45" y="218" fill="#97a9c4" font-size="11">Từng bước thay thế hạn mức tín dụng hành chính bằng công cụ thị trường gắn với chuẩn mực Basel III.</text>
+ </svg>`,
+
+ npl_gap: `<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#24192e"/><stop offset="100%" stop-color="#0d1424"/></linearGradient></defs>
+  <rect width="600" height="260" fill="url(#g3)"/>
+  <text x="28" y="34" fill="#ff8080" font-size="12" font-weight="700" font-family="sans-serif">CẢNH BÁO CHẤT LƯỢNG TÀI SẢN 2026: TỐC ĐỘ TĂNG NỢ XẤU GẤP ĐÔI TÍN DỤNG</text>
+  <rect x="35" y="60" width="250" height="170" rx="12" fill="#161c30" stroke="#3c3759"/>
+  <text x="52" y="84" fill="#eaf1fc" font-size="12" font-weight="700">Tốc độ tăng trưởng (So với cùng kỳ)</text>
+  <text x="52" y="114" fill="#97a9c4" font-size="11.5">Tăng trưởng dư nợ tín dụng (~15,5%)</text>
+  <rect x="52" y="122" width="110" height="18" rx="4" fill="#6aa8ff"/>
+  <text x="52" y="164" fill="#ff9e9e" font-size="11.5" font-weight="700">Tăng trưởng quy mô nợ xấu (+29,6%)</text>
+  <rect x="52" y="172" width="210" height="18" rx="4" fill="#ff6b6b"/>
+  <text x="52" y="212" fill="#f2c464" font-size="11">→ Nợ xấu tăng nhanh gần gấp 2 lần dư nợ</text>
+  <rect x="310" y="60" width="255" height="170" rx="12" fill="#161c30" stroke="#3c3759"/>
+  <text x="326" y="84" fill="#eaf1fc" font-size="12" font-weight="700">Bộ đệm dự phòng & Phân hóa nhóm NH</text>
+  <text x="326" y="110" fill="#dce7f7" font-size="11.5">• NPL Quốc doanh: 1,10% → 1,23%</text>
+  <text x="326" y="132" fill="#dce7f7" font-size="11.5">• NPL Tư nhân: 2,65% → 2,89%</text>
+  <line x1="326" y1="148" x2="545" y2="148" stroke="#2f3a54"/>
+  <text x="326" y="170" fill="#f2c464" font-size="11.5" font-weight="700">Tỷ lệ bao phủ nợ xấu (LLCR):</text>
+  <text x="326" y="190" fill="#dce7f7" font-size="11.5">Cuối 2025: 88,5%  |  Q3/2026: 76,0%</text>
+  <text x="326" y="210" fill="#7ce0b0" font-size="11.5">Dự báo Q4/2026 (MBS): ~79,1%</text>
+ </svg>`,
+
+ nim_squeeze: `<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#142638"/><stop offset="100%" stop-color="#0b1221"/></linearGradient></defs>
+  <rect width="600" height="260" fill="url(#g4)"/>
+  <text x="28" y="34" fill="#f2c464" font-size="12" font-weight="700" font-family="sans-serif">GỌNG KÌM BIÊN LÃI THUẦN (NIM) NGÂN HÀNG CUỐI NĂM 2026</text>
+  <rect x="32" y="62" width="240" height="72" rx="12" fill="#13253b" stroke="#2f527a"/>
+  <text x="46" y="84" fill="#7ce0b0" font-size="12" font-weight="700">Đầu ra: Lợi suất tài sản (Asset Yield)</text>
+  <text x="46" y="104" fill="#dce7f7" font-size="11.5">Chịu áp lực giảm/giữ ổn định lãi cho vay</text>
+  <text x="46" y="121" fill="#97a9c4" font-size="11">Cạnh tranh giành khách hàng tốt + Nợ nhóm 2 tăng</text>
+  <rect x="32" y="152" width="240" height="72" rx="12" fill="#291b24" stroke="#66384c"/>
+  <text x="46" y="174" fill="#ff8080" font-size="12" font-weight="700">Đầu vào: Chi phí vốn (COF)</text>
+  <text x="46" y="194" fill="#dce7f7" font-size="11.5">Lãi suất huy động nhích tăng cuối năm</text>
+  <text x="46" y="211" fill="#97a9c4" font-size="11">Áp lực thanh khoản mùa vụ & cạnh tranh tiền gửi</text>
+  <path d="M 282 98 L 325 135 M 282 188 L 325 151" stroke="#f2c464" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="332" y="75" width="236" height="136" rx="14" fill="#18273d" stroke="#f2c464"/>
+  <text x="348" y="100" fill="#f2c464" font-size="13" font-weight="800">Hệ quả lên NIM & Lợi nhuận</text>
+  <text x="348" y="124" fill="#eaf1fc" font-size="11.5">• NIM bình quân ngành đã qua vùng đỉnh</text>
+  <text x="348" y="142" fill="#97a9c4" font-size="11">(3,7% giai đoạn 2022 theo Vietcap)</text>
+  <text x="348" y="164" fill="#dce7f7" font-size="11.5">• Rủi ro kỳ hạn đáo hạn (Repricing Gap)</text>
+  <text x="348" y="182" fill="#dce7f7" font-size="11.5">• Bắt buộc bù đắp bằng thu nhập ngoài lãi</text>
+  <text x="348" y="200" fill="#dce7f7" font-size="11.5">& kiểm soát chi phí tín dụng (Credit Cost)</text>
+ </svg>`,
+
+ generic_macro: `<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#152842"/><stop offset="100%" stop-color="#0a1220"/></linearGradient></defs>
+  <rect width="600" height="260" fill="url(#g5)"/>
+  <text x="30" y="42" fill="#53d6cf" font-size="13" font-weight="800" font-family="sans-serif">FINSCOPE MEDIA GUARD · SƠ ĐỒ PHÂN TÍCH RỦI RO TỰ ĐỘNG</text>
+  <rect x="30" y="68" width="540" height="150" rx="14" fill="#101e33" stroke="#2d4c73"/>
+  <text x="52" y="102" fill="#eaf1fc" font-size="14" font-weight="700">Signal (Sự kiện) → Mechanism (Cơ chế) → Bank Balance Sheet</text>
+  <text x="52" y="132" fill="#97a9c4" font-size="12">• Ảnh bài gốc không khả dụng hoặc chưa xác minh sự kiện/ngày chụp.</text>
+  <text x="52" y="156" fill="#97a9c4" font-size="12">• Hệ thống tự động chuyển sang khung trực quan hóa để tránh lỗi khung hình.</text>
+  <text x="52" y="186" fill="#7ce0b0" font-size="12" font-weight="700">✓ Mở chi tiết bài viết để xem Dữ kiện xác minh & Câu hỏi Risk Analytics.</text>
+ </svg>`
+};
+
+let currentEdition = FALLBACK_DATA;
+let activeFilter = 'all';
+let searchQuery = '';
+let currentStoryId = null;
+
+function renderMedia(story) {
+  const svgCode = svgCharts[story.svg_key] || svgCharts.generic_macro;
+  if (story.media_type === 'image' && story.image_url) {
+    const encodedFallback = encodeURIComponent(svgCode);
+    return `<img src="${story.image_url}" alt="${story.title}" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,${encodedFallback}';">`;
+  }
+  return svgCode;
+}
+
+function renderCards() {
+  const container = document.getElementById('cards');
+  const q = searchQuery.trim().toLowerCase();
+  const filtered = currentEdition.stories.filter(s => {
+    const matchCat = activeFilter === 'all' || s.category === activeFilter;
+    if (!matchCat) return false;
+    if (!q) return true;
+    const blob = [s.title, s.summary, s.tag, ...(s.terms || []), ...(s.verified_facts || [])].join(' ').toLowerCase();
+    return blob.includes(q);
+  });
+
+  if (!filtered.length) {
+    container.innerHTML = `<div style="grid-column:1/-1;padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px">Không tìm thấy bản tin phù hợp với bộ lọc hiện tại.</div>`;
+    return;
+  }
+
+  container.innerHTML = filtered.map(s => `
+    <article class="card" onclick="openStory('${s.id}')">
+      <div class="media-wrap">
+        <span class="tag">${s.tag}</span>
+        <span class="media-badge">${s.media_badge || 'Dữ liệu xác minh'}</span>
+        ${renderMedia(s)}
+      </div>
+      <div class="card-body">
+        <div class="meta">
+          <span>📅 ${s.date}</span>
+          <span>📰 ${s.source_name.split('·')[0].trim()}</span>
+        </div>
+        <h3>${s.title}</h3>
+        <p>${s.summary}</p>
+        <div class="card-foot">
+          <span>Chuỗi nhân quả & Luyện Risk Analytics</span>
+          <span>Mở bài học ↗</span>
+        </div>
+      </div>
+    </article>
+  `).join('');
+}
+
+function openStory(id) {
+  const s = currentEdition.stories.find(item => item.id === id);
+  if (!s) return;
+  currentStoryId = id;
+  document.getElementById('home').classList.add('hide');
+  document.getElementById('detail').classList.add('show');
+  document.getElementById('detailTag').textContent = `${s.tag} · NGÀY ${s.date}`;
+  document.getElementById('detailTitle').textContent = s.title;
+  document.getElementById('detailSummary').textContent = s.summary;
+  document.getElementById('detailMedia').innerHTML = renderMedia(s);
+  document.getElementById('imageCaption').textContent = s.caption;
+  document.getElementById('detailSourceBox').innerHTML = `
+    <div><b>Ngày đăng:</b> ${s.date} &nbsp;|&nbsp; <b>Nguồn:</b> ${s.source_name}</div>
+    <div style="margin-top:4px"><b>Link bài gốc:</b> <a href="${s.source_url}" target="_blank" rel="noopener noreferrer">${s.source_url}</a></div>
+  `;
+  document.getElementById('detailFacts').innerHTML = (s.verified_facts || []).map(f => `<li>${f}</li>`).join('');
+  document.getElementById('detailChain').innerHTML = (s.causal_chain || []).map((step, idx) => `
+    <div class="step"><b>Bước ${idx + 1}: ${step[0]}</b><small>${step[1]}</small></div>
+    ${idx < s.causal_chain.length - 1 ? '<div class="connector">↓</div>' : ''}
+  `).join('');
+  document.getElementById('detailCaveat').innerHTML = `
+    <p style="margin:0;color:#d2def2;font-size:14px">${s.ai_caveat}</p>
+    <div class="hypo-box"><b>Nguyên tắc kiểm chứng:</b> Các bước truyền dẫn trên là giả thuyết phân tích của AI dựa trên lý thuyết tài chính – ngân hàng. Khi làm Risk Analytics thực tế, cần đối chiếu với BCTC quý của từng ngân hàng cụ thể trước khi kết luận.</div>
+  `;
+  document.getElementById('detailRisk').innerHTML = (s.risk_analytics || []).map(r => `
+    <div class="risk-item"><strong>${r[0]}</strong>${r[1]}</div>
+  `).join('');
+  document.getElementById('detailQuestions').innerHTML = (s.practice_questions || []).map(q => `
+    <div class="q-card">
+      <div class="q-title">${q.q}</div>
+      <details><summary>Xem gợi ý hướng phân tích & kiểm chứng</summary><p>${q.a}</p></details>
+    </div>
+  `).join('');
+  document.getElementById('detailTerms').innerHTML = (s.terms || []).map(t => `<span class="pill">${t}</span>`).join('');
+
+  const noteKey = `finscope_note_${currentEdition.date}_${s.id}`;
+  const noteBox = document.getElementById('userNoteInput');
+  noteBox.value = localStorage.getItem(noteKey) || '';
+  noteBox.oninput = () => localStorage.setItem(noteKey, noteBox.value);
+
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function goHome() {
+  currentStoryId = null;
+  document.getElementById('detail').classList.remove('show');
+  document.getElementById('home').classList.remove('hide');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function applyEdition(data, sourceMode) {
+  currentEdition = data;
+  document.getElementById('heroEyebrow').textContent = `Daily Risk & Banking Intelligence · ${data.display_date}`;
+  document.getElementById('feedHeading').textContent = `Bản tin thực tế ngày ${data.display_date} (${data.stories.length} chủ đề)`;
+  document.getElementById('statusBadge').textContent = `● ${data.display_date} · ${sourceMode}`;
+  renderCards();
+}
+
+async function initApp() {
+  const select = document.getElementById('editionSelect');
+  try {
+    const idxRes = await fetch('data/archive_index.json', {cache: 'no-store'});
+    if (idxRes.ok) {
+      const archives = await idxRes.json();
+      select.innerHTML = archives.map(a => `<option value="${a.file}">${a.label}</option>`).join('');
+      select.onchange = async () => {
+        const r = await fetch(select.value, {cache: 'no-store'});
+        if (r.ok) applyEdition(await r.json(), 'Live JSON Feed');
+      };
+    }
+    const latestRes = await fetch('data/latest.json', {cache: 'no-store'});
+    if (latestRes.ok) {
+      const latest = await latestRes.json();
+      if (!select.options.length) {
+        select.innerHTML = `<option value="data/latest.json">${latest.display_date} (Bản tin mới nhất)</option>`;
+      }
+      applyEdition(latest, 'Live JSON Feed');
+      return;
+    }
+  } catch (e) {
+    // Fallback khi mở trực tiếp file:// trên MacBook
+  }
+  select.innerHTML = `<option value="local">${FALLBACK_DATA.display_date} (Local MacBook Mode)</option>`;
+  applyEdition(FALLBACK_DATA, 'Local MacBook Mode');
+}
+
+document.querySelectorAll('.filter').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeFilter = btn.dataset.filter;
+    renderCards();
+  });
+});
+
+document.getElementById('searchInput').addEventListener('input', e => {
+  searchQuery = e.target.value;
+  renderCards();
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && currentStoryId) goHome();
+});
+
+initApp();
+</script>
+</body>
+</html>

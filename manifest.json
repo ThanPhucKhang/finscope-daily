@@ -1,0 +1,9 @@
+{
+  "name": "FinScope | Vietnam Banking & Risk Analytics",
+  "short_name": "FinScope",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090f1d",
+  "theme_color": "#090f1d",
+  "description": "Bản tin tài chính – ngân hàng & luyện tập Risk Analytics hàng ngày"
+}

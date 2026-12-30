@@ -1,0 +1,37 @@
+name: FinScope Daily Intelligence Update
+
+on:
+  schedule:
+    # Chạy tự động lúc 06:30 sáng giờ Việt Nam (23:30 UTC ngày hôm trước)
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate daily FinScope JSON
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/build_daily_feed.py
+
+      - name: Commit & Push updated news feed
+        run: |
+          git config user.name "FinScope Bot"
+          git config user.email "bot@finscope.local"
+          git add data/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update FinScope daily feed" && git push)

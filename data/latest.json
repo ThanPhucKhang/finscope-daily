@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-29",
+  "display_date": "29/12/2026",
+  "edition": "Production Web v2.1",
+  "stories": [
+    {
+      "id": "fx_swap",
+      "category": "liquidity",
+      "tag": "THANH KHOẢN & FX SWAP",
+      "date": "28–29/12/2026",
+      "source_name": "CafeF · Thời báo Ngân hàng · Dân trí",
+      "source_url": "https://cafef.vn/vi-sao-ngan-hang-nha-nuoc-lien-tuc-hoan-doi-ngoai-te-nhung-ngay-cang-rut-ngan-ky-han-188261228093024213.chn",
+      "media_type": "svg",
+      "svg_key": "fx_swap",
+      "image_url": "",
+      "media_badge": "Biểu đồ dữ liệu thực tế",
+      "caption": "Biểu đồ dữ liệu thực tế: Diễn biến rút ngắn kỳ hạn và chi phí các phiên chào hoán đổi ngoại tệ (FX Swap) của NHNN giai đoạn tháng 11–12/2026.",
+      "title": "NHNN tiếp tục hoán đổi ngoại tệ, rút kỳ hạn xuống 7 ngày hỗ trợ thanh khoản cuối năm",
+      "summary": "Thay vì bơm vốn kỳ hạn dài như đầu tháng 11/2026, NHNN liên tiếp chào hoán đổi ngoại tệ kỳ hạn siêu ngắn (7 ngày) với chi phí giảm sâu còn ~0,85%/năm nhằm giải tỏa căng thẳng thanh khoản VND mùa cao điểm chốt năm tài chính.",
+      "verified_facts": [
+        "Tính đến phiên chào ngày 25/12/2026 (ngày giá trị 28/12/2026, đáo hạn 04/01/2027), NHNN đã thực hiện 5 đợt hoán đổi ngoại tệ từ đầu tháng 11/2026 với tổng quy mô tối đa 7 tỷ USD (~171.000 tỷ VND); lũy kế cả năm 2026 đạt gần 20 tỷ USD (~480.000 tỷ VND).",
+        "Kỳ hạn hoán đổi rút ngắn liên tục: từ ~6 tháng ở hai phiên đầu (6/11 và 3/12, quy mô 2 tỷ USD/phiên) xuống 63 ngày (16/12), 14 ngày (22/12) và 7 ngày (25/12, quy mô 1 tỷ USD).",
+        "Tại phiên 25/12, NHNN mua giao ngay USD ở mức 24.478 VND/USD và bán kỳ hạn 7 ngày ở mức 24.482 VND/USD (chênh lệch 4 đồng/USD, tương đương chi phí hoán đổi ~0,85%/năm, giảm mạnh so với mức >2%/năm hồi đầu tháng 11).",
+        "Từ phiên 16/12, NHNN bỏ điều kiện yêu cầu tổ chức tín dụng phải có khoản vay ngoại tệ trung, dài hạn từ nước ngoài đối ứng; mỗi TCTD được đăng ký tối đa 80% khối lượng chào.",
+        "Cùng thời điểm, lãi suất liên ngân hàng kỳ hạn 1 tháng nhích lên 8,73%/năm và 3 tháng lên 8,58%/năm (tính đến 24/12), phản ánh nhu cầu cân đối vốn cuối năm."
+      ],
+      "causal_chain": [
+        [
+          "Nhu cầu thanh khoản VND tăng cao dịp chốt sổ cuối năm",
+          "Các ngân hàng cần cân đối dòng tiền chi trả, giải ngân mùa vụ và đảm bảo các tỷ lệ an toàn thanh khoản trước ngày 31/12."
+        ],
+        [
+          "NHNN bơm VND qua kênh FX Swap kỳ hạn 7 ngày, chi phí ~0,85%/năm",
+          "Ngân hàng bán giao ngay USD lấy VND trong 7 ngày và cam kết mua lại USD vào ngày 04/01/2027."
+        ],
+        [
+          "TCTD có thêm VND mà không làm hao hụt kho giấy tờ có giá (GTCG)",
+          "Khác với cầm cố GTCG trên OMO, FX Swap giúp ngân hàng giữ nguyên danh mục trái phiếu chính phủ để duy trì tỷ lệ dự trữ thanh khoản."
+        ],
+        [
+          "Hạ nhiệt áp lực lãi suất liên ngân hàng qua kỳ nghỉ lễ",
+          "Chi phí vốn VND ngắn hạn được ghìm giữ, tránh hiệu ứng lan sang lãi suất huy động thị trường 1."
+        ],
+        [
+          "Tự động hút tiền về sau kỳ cao điểm (04/01/2027)",
+          "Kỳ hạn 7 ngày giúp NHNN thu hồi thanh khoản ngay đầu năm mới, tránh dư thừa tiền đồng gây áp lực lên tỷ giá USD/VND."
+        ]
+      ],
+      "ai_caveat": "FX Swap là công cụ điều tiết thanh khoản ngắn hạn hai chiều (bơm trước, hút sau theo hợp đồng kỳ hạn), không phải nới lỏng tiền tệ vĩnh viễn. Hiệu quả hạ nhiệt lãi suất liên ngân hàng phụ thuộc vào mức độ phân bổ thanh khoản giữa nhóm ngân hàng lớn (dư USD) và nhóm ngân hàng nhỏ (thiếu VND nhưng không có sẵn USD để hoán đổi).",
+      "risk_analytics": [
+        [
+          "Quản trị thanh khoản & Tỷ lệ an toàn (ALM)",
+          "So sánh chi phí huy động VND qua FX Swap (~0,85%/năm) với vay liên ngân hàng hoặc cầm cố OMO. Kiểm tra tỷ lệ dự trữ thanh khoản (LCR) và tỷ lệ nguồn vốn ngắn hạn cho vay trung dài hạn."
+        ],
+        [
+          "Rủi ro trạng thái ngoại tệ & Định giá kỳ hạn",
+          "Theo dõi trạng thái ngoại tệ ròng cuối ngày (không vượt ±5% vốn tự có theo quy định) và chênh lệch lãi suất VND–USD quyết định điểm kỳ hạn (Forward Points)."
+        ],
+        [
+          "Rủi ro tái cấp vốn đầu tháng 1/2027",
+          "Khi 24.478 tỷ đồng từ phiên 28/12 đáo hạn vào 04/01/2027, bộ phận Treasury cần dự báo dòng tiền sau Tết Dương lịch để tránh hụt thanh khoản cục bộ."
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "1. Vì sao NHNN lại rút kỳ hạn FX Swap từ 6 tháng xuống còn 7 ngày và hạ chi phí từ >2% xuống 0,85%/năm?",
+          "a": "Kỳ hạn 7 ngày khớp đúng điểm rơi thanh khoản qua mốc chốt năm tài chính 31/12 và tự động đáo hạn vào 04/01/2027 để tránh dư thừa thanh khoản đầu năm mới gây áp lực tỷ giá. Chi phí 0,85%/năm thấp giúp khuyến khích TCTD tham gia giải tỏa căng thẳng ngắn hạn thay vì đẩy lãi suất huy động dân cư lên cao."
+        },
+        {
+          "q": "2. Trong bảng cân đối kế toán ngân hàng, bơm VND qua FX Swap khác gì với bơm VND qua nghiệp vụ thị trường mở (OMO cầm cố GTCG)?",
+          "a": "Khi vay OMO, ngân hàng phải dùng Giấy tờ có giá (Trái phiếu Chính phủ) làm tài sản cầm cố, làm giảm lượng tài sản thanh khoản cao không bị phong tỏa (unencumbered HQLA). Còn FX Swap chuyển đổi tạm thời tài sản ngoại tệ sang VND, giúp ngân hàng bảo toàn kho GTCG để đáp ứng các tỷ lệ an toàn."
+        },
+        {
+          "q": "3. Ngân hàng nào KHÔNG thể hưởng lợi trực tiếp từ kênh FX Swap này của NHNN?",
+          "a": "Các ngân hàng thương mại quy mô nhỏ có trạng thái ngoại tệ ròng thấp hoặc thiếu nguồn USD giao ngay để bán cho NHNN ở chặng đầu (Spot leg) vẫn phải đi vay lại VND trên thị trường liên ngân hàng hoặc tăng lãi suất huy động thị trường 1."
+        }
+      ],
+      "terms": [
+        "Hoán đổi ngoại tệ (FX Swap)",
+        "Điểm kỳ hạn (Forward Points)",
+        "Nghiệp vụ thị trường mở (OMO)",
+        "Tài sản thanh khoản cao (HQLA)",
+        "Lãi suất liên ngân hàng"
+      ]
+    },
+    {
+      "id": "policy_2027",
+      "category": "policy",
+      "tag": "ĐỊNH HƯỚNG CHÍNH SÁCH 2027",
+      "date": "23–27/12/2026",
+      "source_name": "Thời báo Ngân hàng · VietnamPlus · Báo Đấu thầu",
+      "source_url": "https://thoibaonganhang.vn/ty-gia-giam-ngan-hang-ha-lai-suat-o-nhieu-ky-han-192733.html",
+      "media_type": "svg",
+      "svg_key": "policy_2027",
+      "image_url": "",
+      "media_badge": "Sơ đồ chính sách · Kèm ghi chú tư liệu",
+      "caption": "Sơ đồ tổng hợp phát biểu định hướng năm 2027 của Phó Thống đốc NHNN Phạm Thanh Hà tại họp báo tổng kết cuối năm 2026.",
+      "title": "Định hướng năm 2027: Ổn định lãi suất, công khai chỉ tiêu tín dụng ngay từ đầu năm",
+      "summary": "Tại buổi thông tin kết quả điều hành cuối năm 2026, Phó Thống đốc NHNN Phạm Thanh Hà khẳng định năm 2027 sẽ công khai, minh bạch hạn mức tăng trưởng tín dụng ngay từ đầu năm, nắn dòng vốn vào sản xuất kinh doanh và kiểm soát chặt lĩnh vực rủi ro.",
+      "verified_facts": [
+        "Đến ngày 21/12/2026, tín dụng toàn nền kinh tế tăng 15,5% so với cuối năm 2025, đạt quy mô 21,49 triệu tỷ đồng.",
+        "Phó Thống đốc NHNN Phạm Thanh Hà cho biết năm 2027 NHNN tiếp tục điều hành chính sách tiền tệ đa mục tiêu: kiểm soát lạm phát, ổn định kinh tế vĩ mô và hỗ trợ tăng trưởng.",
+        "NHNN sẽ chủ động công khai, minh bạch nguyên tắc giao chỉ tiêu tăng trưởng tín dụng ngay từ đầu năm 2027 để các TCTD chủ động lập kế hoạch kinh doanh, hướng tín dụng vào sản xuất kinh doanh và kiểm soát chặt lĩnh vực tiềm ẩn rủi ro.",
+        "Về lãi suất và tỷ giá: NHNN điều tiết thanh khoản linh hoạt trên thị trường mở, theo dõi sát diễn biến quốc tế để can thiệp phù hợp, đồng thời yêu cầu các TCTD tiết giảm chi phí hoạt động để có dư địa giảm lãi suất cho vay.",
+        "Ngân hàng Thế giới (WB) khuyến nghị Việt Nam chuyển dịch từ tối đa hóa quy mô tín dụng sang nâng cao hiệu quả phân bổ vốn, tăng cường giám sát dựa trên rủi ro đối với bất động sản và từng bước thay thế hạn mức tín dụng hành chính bằng công cụ thị trường gắn với Basel III."
+      ],
+      "causal_chain": [
+        [
+          "Giao chỉ tiêu tăng trưởng tín dụng minh bạch ngay đầu năm 2027",
+          "Ngân hàng chủ động được kế hoạch nguồn vốn cả năm, giảm hiện tượng 'chạy đua huy động' hoặc dồn giải ngân cục bộ vào cuối quý."
+        ],
+        [
+          "Siết chặt khẩu vị rủi ro với lĩnh vực phi sản xuất / bất động sản đầu cơ",
+          "Room tín dụng được phân bổ dựa trên điểm xếp hạng nội bộ, hệ số an toàn vốn (CAR) và cơ cấu danh mục."
+        ],
+        [
+          "Yêu cầu tiết giảm chi phí hoạt động (CIR) để hạ lãi suất cho vay",
+          "Áp lực giảm lãi đầu ra buộc ngân hàng phải số hóa quy trình, tối ưu chi phí vận hành thay vì chỉ dựa vào chênh lệch lãi suất."
+        ],
+        [
+          "Chuyển dịch dần sang khung giám sát Basel III",
+          "Tài sản có hệ số rủi ro cao (RWA) sẽ tiêu tốn nhiều vốn tự có hơn, làm giảm khả năng mở rộng tín dụng nếu ngân hàng không tăng vốn."
+        ]
+      ],
+      "ai_caveat": "Thông điệp 'giảm lãi suất cho vay' là định hướng điều hành vĩ mô, nhưng mức độ thực thi tại từng ngân hàng phụ thuộc vào chi phí vốn thực tế (COF), áp lực lạm phát và biến động lãi suất quốc tế năm 2027. Nếu lạm phát hoặc tỷ giá chịu sức ép mới, dư địa nới lỏng lãi suất sẽ thu hẹp.",
+      "risk_analytics": [
+        [
+          "Quản trị danh mục & Phân bổ vốn theo RWA",
+          "Việc giao room gắn với chất lượng tài sản đòi hỏi tính toán Return on Risk-Weighted Assets (RORWA) cho từng phân khúc (SME, bán lẻ, BĐS) trước khi cấp hạn mức giải ngân."
+        ],
+        [
+          "Rủi ro tập trung ngành (Concentration Risk)",
+          "Theo dõi tỷ trọng dư nợ bất động sản, xây dựng và trái phiếu doanh nghiệp để đảm bảo tuân thủ khẩu vị rủi ro (Risk Appetite Statement) của HĐQT."
+        ],
+        [
+          "Lộ trình Basel III & Bộ đệm vốn",
+          "Đánh giá tác động của chuẩn mực Basel III lên tỷ lệ CAR, đặc biệt là vốn cấp 1 (Tier 1) và rủi ro lãi suất trên sổ ngân hàng (IRRBB)."
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "1. Vì sao việc NHNN giao chỉ tiêu tăng trưởng tín dụng minh bạch ngay từ đầu năm lại giúp giảm biến động lãi suất huy động so với việc cấp room nhỏ giọt theo từng đợt?",
+          "a": "Khi room được giao nhỏ giọt giữa năm, các ngân hàng thường đồng loạt tăng lãi suất huy động trước để 'gom sẵn' thanh khoản chờ nới room, gây ra các đợt sốt lãi suất cục bộ. Giao room minh bạch từ đầu năm giúp bộ phận ALM khớp kỳ hạn huy động với kế hoạch giải ngân thực tế."
+        },
+        {
+          "q": "2. Nếu chuyển từ 'hạn mức tín dụng hành chính' sang 'giám sát dựa trên rủi ro theo Basel III', công cụ nào sẽ kìm hãm tăng trưởng tín dụng quá nóng của một ngân hàng?",
+          "a": "Đó là Hệ số an toàn vốn tối thiểu (CAR = Vốn tự có / Tổng tài sản có rủi ro RWA) cùng các bộ đệm vốn (Capital Conservation Buffer, Countercyclical Capital Buffer). Khi ngân hàng cho vay nhiều vào lĩnh vực rủi ro cao, trọng số rủi ro (Risk Weight) tăng vọt làm CAR giảm chạm ngưỡng tối thiểu, buộc ngân hàng tự dừng giải ngân hoặc phải tăng vốn."
+        }
+      ],
+      "terms": [
+        "Hạn mức tăng trưởng tín dụng",
+        "Tài sản có rủi ro (RWA)",
+        "Hệ số an toàn vốn (CAR)",
+        "Basel III",
+        "Hiệu quả phân bổ vốn (RORWA)"
+      ]
+    },
+    {
+      "id": "npl_gap",
+      "category": "credit",
+      "tag": "RỦI RO TÍN DỤNG & NỢ XẤU",
+      "date": "29/12/2026",
+      "source_name": "Thời báo Tài chính Việt Nam (Báo cáo MBS) · VnEconomy",
+      "source_url": "https://thoibaotaichinhvietnam.vn/mbs-du-bao-ngan-hang-tu-nhan-dan-dat-tang-truong-loi-nhuan-quy-iv-2026-209187.html",
+      "media_type": "svg",
+      "svg_key": "npl_gap",
+      "image_url": "",
+      "media_badge": "Biểu đồ số liệu báo cáo MBS",
+      "caption": "Biểu đồ tổng hợp từ báo cáo phân tích của Chứng khoán MBS (công bố 29/12/2026) và số liệu 28 ngân hàng niêm yết về tốc độ tăng nợ xấu so với dư nợ tín dụng.",
+      "title": "Nợ xấu tăng nhanh gần gấp đôi tín dụng: ngân hàng buộc giữ chặt chuẩn cho vay",
+      "summary": "Dữ liệu năm 2026 cho thấy quy mô nợ xấu nội bảng tăng tới 29,6% — nhanh gần gấp đôi tốc độ tăng trưởng dư nợ, trong khi bộ đệm bao phủ nợ xấu mỏng hơn cuối năm 2025, buộc các ngân hàng phải siết chuẩn thẩm định và tăng trích lập.",
+      "verified_facts": [
+        "Theo báo cáo phân tích của Chứng khoán MBS (công bố 29/12/2026), tỷ lệ nợ xấu toàn ngành cao hơn 22 điểm cơ bản so với cùng kỳ do quy mô nợ xấu tăng 29,6% — gần gấp đôi tốc độ tăng trưởng dư nợ cho vay.",
+        "Áp lực nợ xấu hiện diện ở cả hai khối: tỷ lệ nợ xấu nhóm ngân hàng quốc doanh tăng từ 1,10% lên 1,23%, trong khi nhóm ngân hàng tư nhân tăng từ 2,65% lên 2,89%.",
+        "Chi phí trích lập dự phòng Q4/2026 toàn ngành dự báo tăng 13,1% so với cùng kỳ; riêng nhóm ngân hàng quốc doanh dự kiến tăng trích lập 84,8% so với cùng kỳ để củng cố bộ đệm.",
+        "Tỷ lệ bao phủ nợ xấu (LLCR) toàn ngành cuối Q4/2026 dự báo đạt 79,1% — nhích lên từ mức 76,0% cuối Q3/2026 nhưng vẫn thấp hơn đáng kể so với mức 88,5% cuối năm 2025."
+      ],
+      "causal_chain": [
+        [
+          "Dòng tiền doanh nghiệp & hộ gia đình phục hồi không đồng đều",
+          "Mặt bằng lãi suất cho vay duy trì ở mức cao khiến khả năng trả nợ của nhóm khách hàng nhạy cảm suy yếu."
+        ],
+        [
+          "Nợ nhóm 2 chuyển nhóm thành nợ xấu (nhóm 3–5) với tốc độ +29,6%",
+          "Tốc độ hình thành nợ xấu mới (NPL Formation Rate) vượt xa tốc độ mở rộng mẫu số (tổng dư nợ tín dụng)."
+        ],
+        [
+          "Tỷ lệ bao phủ nợ xấu (LLCR) giảm từ 88,5% xuống ~79,1%",
+          "Bộ đệm dự phòng mỏng đi buộc ngân hàng phải tăng chi phí trích lập dự phòng rủi ro tín dụng, ăn mòn lợi nhuận trước thuế."
+        ],
+        [
+          "Ngân hàng phải giữ chặt chuẩn cho vay (Credit Standards)",
+          "Siết điều kiện tài sản đảm bảo, thẩm định dòng tiền thực tế thay vì dựa vào kỳ vọng tăng giá tài sản, và giảm tỷ lệ duyệt vay ở phân khúc rủi ro."
+        ]
+      ],
+      "ai_caveat": "Một phần tỷ lệ nợ xấu nội bảng giảm nhẹ theo quý (từ Q3 sang Q4) thường đến từ kỹ thuật xử lý nợ (dùng dự phòng để xóa nợ ngoại bảng - write-off) và hiệu ứng tăng mẫu số khi tín dụng dồn giải ngân cuối năm. Cần nhìn cả nợ nhóm 2 và nợ đã bán/xóa để đánh giá thực chất.",
+      "risk_analytics": [
+        [
+          "Phân tích Vintage & Tỷ lệ chuyển nhóm nợ (Roll Rate)",
+          "Chạy ma trận chuyển nhóm nợ (Transition Matrix) từ Nhóm 1 → Nhóm 2 → Nhóm 3 để đo lường tốc độ suy giảm chất lượng danh mục theo từng kỳ giải ngân (Vintage)."
+        ],
+        [
+          "Kiểm định sức chịu đựng tài sản đảm bảo (LGD & Haircut)",
+          "Khi LLCR giảm xuống dưới 80%, phần nợ xấu chưa được trích lập dự phòng phụ thuộc lớn vào giá trị thu hồi từ tài sản đảm bảo (Collateral). Cần áp dụng tỷ lệ chiết khấu (Haircut) thận trọng với BĐS thanh khoản thấp."
+        ],
+        [
+          "Siết chặt bộ tiêu chí chấm điểm tín dụng (Scorecard Cut-off)",
+          "Nâng ngưỡng điểm phê duyệt (Cut-off score) đối với khách hàng SME có đòn bẩy cao hoặc dòng tiền kinh doanh âm."
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "1. Vì sao tỷ lệ nợ xấu (NPL Ratio) trên BCTC cuối năm có thể giảm nhẹ so với quý 3 ngay cả khi rủi ro tín dụng thực tế chưa giảm?",
+          "a": "Có 2 hiệu ứng kỹ thuật: (1) Hiệu ứng mẫu số: tín dụng thường tăng tốc giải ngân mạnh trong tháng 12 làm tổng dư nợ phình to; (2) Hoạt động xóa nợ (Write-off): ngân hàng dùng quỹ dự phòng rủi ro để đưa nợ nhóm 5 ra ngoại bảng vào cuối năm. Do đó phải tính thêm chỉ số: (Nợ xấu nội bảng + Nợ đã xóa trong kỳ) / (Tổng dư nợ + Nợ đã xóa)."
+        },
+        {
+          "q": "2. Ý nghĩa của việc LLCR giảm từ 88,5% (cuối 2025) xuống ~79,1% (cuối 2026) đối với lợi nhuận năm 2027 là gì?",
+          "a": "Khi LLCR > 100%, ngân hàng có 'của để dành' dự phòng vượt quy mô nợ xấu hiện tại nên áp lực trích lập tương lai thấp. Khi LLCR lùi về dưới 80%, bộ đệm an toàn đã mỏng đi; nếu nợ xấu tiếp tục phát sinh trong năm 2027, ngân hàng sẽ không còn dư địa giảm trích lập mà buộc phải trích thẳng vào chi phí, kìm hãm tăng trưởng lợi nhuận."
+        }
+      ],
+      "terms": [
+        "Tỷ lệ nợ xấu (NPL Ratio)",
+        "Tỷ lệ bao phủ nợ xấu (LLCR)",
+        "Ma trận chuyển nhóm nợ (Roll Rate)",
+        "Phân tích Vintage",
+        "Tổn thất khi vỡ nợ (LGD)"
+      ]
+    },
+    {
+      "id": "nim_squeeze",
+      "category": "nim",
+      "tag": "NIM & HIỆU QUẢ SINH LỜI",
+      "date": "27/12/2026",
+      "source_name": "Dân trí · Thương Trường (Số liệu Vietcap & Guotai Haitong)",
+      "source_url": "https://dantri.com.vn/kinh-doanh/du-bao-bat-ngo-ve-ngan-hang-lai-cao-nhat-viet-nam-2026-20261227203320594.htm",
+      "media_type": "svg",
+      "svg_key": "nim_squeeze",
+      "image_url": "",
+      "media_badge": "Sơ đồ phân rã NIM",
+      "caption": "Sơ đồ phân rã áp lực biên lãi thuần (NIM) năm 2026–2027 tổng hợp từ số liệu phân tích của Vietcap và Guotai Haitong (Việt Nam).",
+      "title": "Áp lực lợi nhuận ngân hàng khi lãi suất cho vay chịu sức ép giảm, chi phí huy động tăng",
+      "summary": "Biên lãi thuần (NIM) của ngành ngân hàng đã đi qua vùng đỉnh chu kỳ và đối mặt thế gọng kìm: chi phí vốn đi lên vào cuối năm trong khi lãi suất cho vay khó tăng tương ứng do cạnh tranh và định hướng hỗ trợ nền kinh tế.",
+      "verified_facts": [
+        "Theo dữ liệu tổng hợp từ Vietcap và Guotai Haitong (Việt Nam), NIM bình quân có trọng số của các ngân hàng Việt Nam từng tăng từ ~2,9% (2013) lên vùng đỉnh 3,7% (2022) và đã bước qua giai đoạn mở rộng thuận lợi nhất.",
+        "Trong năm 2026, chi phí huy động vốn đi lên vào giai đoạn cuối năm trong khi lãi suất cho vay chịu áp lực duy trì ổn định hoặc giảm để hỗ trợ doanh nghiệp sản xuất kinh doanh.",
+        "Dư nợ nhóm 2 tăng trở lại và tỷ lệ bao phủ nợ xấu suy giảm khiến một phần thu nhập lãi dự thu phải thoái thu khi khoản vay chuyển sang nợ quá hạn, tiếp tục bào mòn NIM thực tế.",
+        "Các chuyên gia cảnh báo cần theo dõi sát khả năng trả nợ của người mua nhà khi hết thời gian ưu đãi lãi suất cố định ban đầu và năng lực tái cấp vốn của doanh nghiệp bất động sản trong giai đoạn 2026–2027."
+      ],
+      "causal_chain": [
+        [
+          "Lãi suất huy động nhích tăng & tỷ trọng CASA chịu cạnh tranh",
+          "Chi phí bình quân nguồn vốn đầu vào (Cost of Funds - COF) tăng lên với độ trễ 1–2 quý khi các khoản tiền gửi cũ đáo hạn."
+        ],
+        [
+          "Lợi suất tài sản sinh lãi (Asset Yield) bị kìm hãm",
+          "Ngân hàng phải hạ lãi suất cho vay mới để giữ chân khách hàng tốt, đồng thời thoái thu lãi dự thu ở các khoản nợ chuyển nhóm xấu."
+        ],
+        [
+          "Chênh lệch lãi suất (Interest Spread) và NIM thu hẹp",
+          "Thu nhập lãi thuần (NII) tăng chậm hơn tốc độ tăng trưởng quy mô tài sản sinh lãi bình quân."
+        ],
+        [
+          "Phân hóa lợi nhuận mạnh giữa các ngân hàng",
+          "Ngân hàng có tỷ lệ CASA cao, chi phí vốn thấp và chất lượng tài sản tốt giữ được lợi nhuận; ngân hàng phụ thuộc huy động lãi suất cao bị bào mòn biên lợi nhuận ròng."
+        ]
+      ],
+      "ai_caveat": "NIM thu hẹp không đồng nghĩa mọi ngân hàng đều giảm lợi nhuận tuyệt đối. Nếu ngân hàng mở rộng quy mô tài sản sinh lãi an toàn, tăng thu nhập ngoài lãi (phí thanh toán, bancassurance, kinh doanh ngoại hối) và kiểm soát tốt chi phí tín dụng (Credit Cost), lợi nhuận sau thuế vẫn có thể tăng trưởng.",
+      "risk_analytics": [
+        [
+          "Đo lường Rủi ro Lãi suất trên Sổ Ngân hàng (IRRBB)",
+          "Phân tích Khe hở nhạy cảm lãi suất (Repricing Gap) ở các dải kỳ hạn (1 tháng, 3 tháng, 6 tháng, 12 tháng) để lượng hóa mức giảm của Thu nhập lãi thuần (ΔNII) khi lãi suất huy động tăng thêm 50–100 bps."
+        ],
+        [
+          "Đánh giá NIM điều chỉnh theo rủi ro (Risk-Adjusted NIM)",
+          "Công thức: Risk-Adjusted NIM = (Thu nhập lãi thuần − Chi phí dự phòng rủi ro tín dụng) / Tài sản sinh lãi bình quân. Tránh bẫy 'NIM cao giả tạo' từ việc cho vay phân khúc rủi ro cao."
+        ],
+        [
+          "Rủi ro hết ưu đãi lãi suất (Teaser Rate Reset Risk)",
+          "Kiểm tra danh mục cho vay mua nhà sắp hết thời gian ân hạn/lãi suất cố định 12–24 tháng đầu: khi lãi suất thả nổi áp dụng, tỷ lệ trả nợ trên thu nhập (DTI) của khách hàng có vượt ngưỡng an toàn không?"
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "1. Giả sử một ngân hàng có Khe hở tái định giá (Repricing Gap = Tài sản nhạy cảm lãi suất − Nợ phải trả nhạy cảm lãi suất) kỳ hạn 3 tháng là -30.000 tỷ đồng. Nếu lãi suất thị trường tăng 1%/năm, NII trong 3 tháng tới biến động thế nào?",
+          "a": "ΔNII ≈ Gap × Δr × (3/12) = (-30.000 tỷ) × 1% × 0,25 = -75 tỷ đồng. Vì Nợ phải trả tái định giá nhanh hơn Tài sản (Negative Repricing Gap), khi lãi suất tăng, chi phí huy động tăng ngay lập tức trong khi lãi suất cho vay chưa kịp điều chỉnh, làm NIM bị thu hẹp."
+        },
+        {
+          "q": "2. Tại sao nợ nhóm 2 tăng trở lại lại làm giảm trực tiếp NIM ngay cả trước khi khoản vay trở thành nợ xấu nhóm 3?",
+          "a": "Bên cạnh việc ngân hàng thường phải cơ cấu hoặc giảm lãi suất hỗ trợ khách hàng gặp khó khăn tạm thời, khi khoản vay chuyển sang nợ quá hạn (từ nhóm 2 trở lên), ngân hàng không được hạch toán lãi dự thu vào thu nhập mà phải chuyển sang theo dõi ngoại bảng và thoái thu phần lãi đã ghi nhận trước đó, làm giảm trực tiếp tử số của NIM."
+        }
+      ],
+      "terms": [
+        "Biên lãi thuần (NIM)",
+        "Chi phí vốn (COF)",
+        "Khe hở tái định giá (Repricing Gap)",
+        "Risk-Adjusted NIM",
+        "Thoái thu lãi dự thu"
+      ]
+    }
+  ]
+}
