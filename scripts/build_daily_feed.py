@@ -119,14 +119,34 @@ def main():
     {json.dumps(articles, ensure_ascii=False, indent=2)}
     """
 
-    response = client.models.generate_content(
-        model="gemini-2.5-flash-lite",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=DailyEdition,
-            temperature=0.2,
-        ),
+        candidate_models = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
+    for m in client.models.list():
+        m_name = m.name.replace("models/", "")
+        if "flash" in m_name and m_name not in candidate_models:
+            candidate_models.append(m_name)
+
+    response = None
+    last_err = None
+    for model_name in candidate_models:
+        try:
+            response = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=DailyEdition,
+                    temperature=0.2,
+                ),
+            )
+            print(f"Đã gọi thành công model: {model_name}")
+            break
+        except Exception as e:
+            last_err = e
+            continue
+
+    if response is None:
+        raise RuntimeError(f"Không gọi được model nào. Lỗi cuối: {last_err}")
+
     )
 
     edition_data = json.loads(response.text)
