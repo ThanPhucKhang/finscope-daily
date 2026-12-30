@@ -19,9 +19,11 @@ KEYWORDS = [
     "hoán đổi ngoại tệ", "fx swap", "omo", "tỷ giá", "basel", "car", "dự phòng"
 ]
 
+
 class PracticeQuestion(BaseModel):
     q: str = Field(description="Câu hỏi tình huống Risk Analytics hoặc phân tích BCTC ngân hàng")
     a: str = Field(description="Gợi ý hướng kiểm chứng và lập luận phân tích")
+
 
 class StorySchema(BaseModel):
     id: str
@@ -44,11 +46,13 @@ class StorySchema(BaseModel):
     practice_questions: list[PracticeQuestion]
     terms: list[str]
 
+
 class DailyEdition(BaseModel):
     date: str
     display_date: str
     edition: str
     stories: list[StorySchema]
+
 
 def check_image_valid(url: str) -> bool:
     if not url or not url.startswith("http"):
@@ -60,7 +64,8 @@ def check_image_valid(url: str) -> bool:
     except Exception:
         return False
 
-def fetch_candidate_articles(limit: int = 6):
+
+def fetch_candidate_articles(limit: int = 5):
     candidates = []
     for source_name, rss_url in RSS_FEEDS:
         feed = feedparser.parse(rss_url)
@@ -93,6 +98,7 @@ def fetch_candidate_articles(limit: int = 6):
                 return candidates
     return candidates
 
+
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
@@ -119,7 +125,7 @@ def main():
     {json.dumps(articles, ensure_ascii=False, indent=2)}
     """
 
-        candidate_models = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
+    candidate_models = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
     for m in client.models.list():
         m_name = m.name.replace("models/", "")
         if "flash" in m_name and m_name not in candidate_models:
@@ -146,8 +152,6 @@ def main():
 
     if response is None:
         raise RuntimeError(f"Không gọi được model nào. Lỗi cuối: {last_err}")
-
-    )
 
     edition_data = json.loads(response.text)
     edition_data["date"] = date_iso
@@ -177,6 +181,7 @@ def main():
         json.dump(archives[:60], f, ensure_ascii=False, indent=2)
 
     print(f"Đã cập nhật thành công bản tin FinScope ngày {date_vn}.")
+
 
 if __name__ == "__main__":
     main()
