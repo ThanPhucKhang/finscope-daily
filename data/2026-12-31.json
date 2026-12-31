@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-31",
+  "display_date": "31/12/2026",
+  "edition": "Bản tin Đặc biệt Tổng kết năm 2026",
+  "stories": [
+    {
+      "id": "story-20261231-01",
+      "category": "policy",
+      "tag": "Tổng kết Ngân hàng 2026",
+      "date": "31/12/2026",
+      "source_name": "CafeF",
+      "source_url": "https://cafef.vn/tan-thong-doc-thong-tu-50-lai-suat-tang-manh-lan-song-ai-nhung-dau-an-lon-cua-nganh-ngan-hang-nam-2026-188261231111656224.chn",
+      "media_type": "image",
+      "svg_key": "policy_2027",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/thumb-facebook-600x315-17986904211161142359928.jpg",
+      "media_badge": "Chính sách & Vĩ mô",
+      "caption": "Những dấu ấn lớn của ngành ngân hàng năm 2026",
+      "title": "Tân Thống đốc, Thông tư 50, lãi suất tăng mạnh, làn sóng AI,...: Những dấu ấn lớn của ngành ngân hàng năm 2026",
+      "summary": "Khép lại năm 2026, cùng nhìn lại một năm đầy biến động của ngành ngân hàng với nhiều sự kiện nổi bật như thay đổi nhân sự cấp cao, ban hành Thông tư 50, áp lực lãi suất tăng mạnh và sự chuyển đổi số mạnh mẽ gắn liền với làn sóng AI.",
+      "verified_facts": [
+        "Năm 2026 ghi nhận các dấu ấn lớn của ngành ngân hàng gồm Tân Thống đốc, Thông tư 50, lãi suất tăng mạnh và làn sóng AI."
+      ],
+      "causal_chain": [
+        [
+          "Lãi suất huy động và cho vay tăng mạnh",
+          "Gia tăng chi phí vốn (Cost of Funds) của các ngân hàng thương mại"
+        ],
+        [
+          "Áp lực chi phí vốn đầu vào",
+          "Thu hẹp Biên lãi ròng (NIM) nếu các nhà băng không kịp thời chuyển dịch danh mục cho vay sang phân khúc có suất sinh lợi cao hơn"
+        ],
+        [
+          "Ban hành Thông tư 50",
+          "Yêu cầu siết chặt hơn các chuẩn mực quản trị rủi ro vận hành, công nghệ thông tin và an ninh mạng"
+        ],
+        [
+          "Ứng dụng làn sóng AI",
+          "Tự động hóa quy trình tín dụng, cải thiện tốc độ xử lý dữ liệu khách hàng nhưng đòi hỏi đầu tư lớn vào hạ tầng RWA và bảo mật dữ liệu"
+        ]
+      ],
+      "ai_caveat": "Phân tích giả định rằng áp lực lãi suất và chuẩn mực từ Thông tư 50 sẽ tạo ra sự phân hóa mạnh về CAR và NIM giữa các nhóm ngân hàng lớn và nhỏ trong năm 2027. Kết luận này có thể thay đổi nếu Ngân hàng Nhà nước có các công cụ can thiệp thanh khoản linh hoạt hơn.",
+      "risk_analytics": [
+        [
+          "Rủi ro lãi suất (IRRBB)",
+          "Đánh giá qua khoảng trống kỳ hạn nhạy cảm lãi suất (GAP) và giá trị hợp lý của danh mục đầu tư"
+        ],
+        [
+          "Rủi ro tuân thủ & pháp lý",
+          "Kiểm toán mức độ đáp ứng các yêu cầu mới theo Thông tư 50 về hệ thống công nghệ thông tin"
+        ],
+        [
+          "Rủi ro biên lãi ròng (NIM)",
+          "Theo dõi sát sao tốc độ điều chỉnh lãi suất đầu vào so với đầu ra trên sổ sách ALM"
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "Lãi suất tăng mạnh trong năm 2026 tác động trực tiếp như thế nào đến chỉ số LCR (Liquidity Coverage Ratio) và NSFR (Net Stable Funding Ratio) của các ngân hàng có tỷ trọng nguồn vốn ngắn hạn cho vay trung dài hạn cao?",
+          "a": "Cần phân tích hiện tượng khách hàng rút tiền hoặc chuyển dịch dòng tiền sang các kênh đầu tư có lãi suất hấp dẫn hơn, gây áp lực suy giảm LCR. Đồng thời, nguồn vốn huy động ngắn hạn bị đắt đỏ hóa làm suy yếu NSFR, buộc ngân hàng phải đẩy mạnh phát hành giấy tờ có giá hoặc thu hẹp quy mô tín dụng."
+        }
+      ],
+      "terms": [
+        "Thông tư 50",
+        "NIM",
+        "ALM",
+        "LCR",
+        "NSFR",
+        "RWA"
+      ]
+    },
+    {
+      "id": "story-20261231-02",
+      "category": "credit",
+      "tag": "Bán lẻ & Hộ kinh doanh",
+      "date": "31/12/2026",
+      "source_name": "CafeF",
+      "source_url": "https://cafef.vn/msb-dua-the-tin-dung-mwave-den-gan-hon-voi-chu-ho-kinh-doanh-188261231103714225.chn",
+      "media_type": "image",
+      "svg_key": "generic_macro",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/photo1798603558704-1798603559099114327668-17986882366431255825177.png",
+      "media_badge": "Tín dụng Bán lẻ",
+      "caption": "MSB đưa thẻ tín dụng M•Wave đến gần hơn với chủ hộ kinh doanh",
+      "title": "MSB đưa thẻ tín dụng M•Wave đến gần hơn với chủ hộ kinh doanh",
+      "summary": "MSB triển khai chuỗi hoạt động M•Wave Tours kết hợp livestream, tư vấn trực tiếp, roadshow và tri ân khách hàng tại nhiều chi nhánh trên toàn quốc nhằm quảng bá dòng thẻ tín dụng MSB Visa M•Wave chuyên biệt cho chủ hộ kinh doanh.",
+      "verified_facts": [
+        "MSB triển khai chuỗi hoạt động M•Wave Tours tại nhiều chi nhánh trên toàn quốc.",
+        "Sản phẩm được quảng bá là thẻ tín dụng MSB Visa M•Wave dành cho chủ hộ kinh doanh."
+      ],
+      "causal_chain": [
+        [
+          "Tiếp cận phân khúc chủ hộ kinh doanh qua chuỗi M•Wave Tours và livestream",
+          "Mở rộng tập khách hàng cho vay tiêu dùng và thẻ tín dụng bán lẻ"
+        ],
+        [
+          "Gia tăng phát hành thẻ tín dụng cho hộ kinh doanh",
+          "Tăng trưởng dư nợ tín dụng tín chấp và bán lẻ với suất sinh lợi (Yield) cao"
+        ],
+        [
+          "Mở rộng danh mục cho vay hộ kinh doanh",
+          "Tiềm ẩn rủi ro tín dụng do dòng tiền của hộ kinh doanh thường có độ biến động cao và ít minh bạch hơn doanh nghiệp lớn"
+        ],
+        [
+          "Tăng cường kiểm soát rủi ro danh mục",
+          "Đòi hỏi các mô hình chấm điểm tín dụng (Credit Scoring) hành vi và dữ liệu giao dịch dòng tiền thực tế"
+        ]
+      ],
+      "ai_caveat": "Giả thuyết rằng việc đẩy mạnh tín dụng qua thẻ cho hộ kinh doanh sẽ cải thiện NIM toàn hàng nhưng đi kèm rủi ro nợ xấu (NPL) bán lẻ gia tăng nếu kinh tế vĩ mô có biến động. Điều kiện thay đổi phụ thuộc vào chất lượng tài sản đảm bảo và khả năng kiểm soát Roll Rate của ngân hàng.",
+      "risk_analytics": [
+        [
+          "Rủi ro tín dụng bán lẻ (Retail Credit Risk)",
+          "Theo dõi tỷ lệ nợ quá hạn nhóm 2 và tốc độ chuyển nợ xấu (Roll Rate) của danh mục hộ kinh doanh"
+        ],
+        [
+          "Độ sâu thanh khoản tài khoản thanh toán (CASA)",
+          "Đánh giá dòng tiền luân chuyển qua tài khoản của các chủ hộ kinh doanh sử dụng thẻ M•Wave"
+        ],
+        [
+          "Tỷ lệ bao phủ nợ xấu (LLR)",
+          "Đảm bảo bộ đệm dự phòng đủ lớn để hấp thụ các cú shock tổn thất từ danh mục tín chấp bán lẻ"
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "Khi mở rộng cho vay và cấp hạn mức thẻ tín dụng cho phân khúc hộ kinh doanh, các chỉ số LGD (Loss Given Default) và PD (Probability of Default) thường biến động như thế nào so với phân khúc khách hàng doanh nghiệp lớn?",
+          "a": "PD và LGD của hộ kinh doanh thường có độ nhạy cảm cao hơn trước các biến động của chu kỳ kinh tế và sức mua thị trường. Do thiếu tài sản bảo đảm truyền thống hoặc tài sản pháp lý minh bạch, LGD có thể cao hơn, đòi hỏi ngân hàng phải áp dụng lãi suất bù đắp rủi ro tương ứng và thiết lập chính sách hạn mức linh hoạt."
+        }
+      ],
+      "terms": [
+        "M•Wave",
+        "Roll Rate",
+        "PD",
+        "LGD",
+        "NPL",
+        "CASA"
+      ]
+    }
+  ]
+}

@@ -1,236 +1,137 @@
 {
-  "date": "2026-12-30",
-  "display_date": "30/12/2026",
-  "edition": "Bản tin đặc biệt số 30/12/2026",
+  "date": "2026-12-31",
+  "display_date": "31/12/2026",
+  "edition": "Bản tin Đặc biệt Tổng kết năm 2026",
   "stories": [
     {
-      "id": "story-1",
+      "id": "story-20261231-01",
       "category": "policy",
-      "tag": "Điều hành lãi suất",
-      "date": "30/12/2026",
+      "tag": "Tổng kết Ngân hàng 2026",
+      "date": "31/12/2026",
       "source_name": "CafeF",
-      "source_url": "https://cafef.vn/dieu-hanh-lai-suat-nam-2027-giu-nhip-tang-truong-khong-danh-doi-on-dinh-vi-mo-188261230074320719.chn",
+      "source_url": "https://cafef.vn/tan-thong-doc-thong-tu-50-lai-suat-tang-manh-lan-song-ai-nhung-dau-an-lon-cua-nganh-ngan-hang-nam-2026-188261231111656224.chn",
       "media_type": "image",
       "svg_key": "policy_2027",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/30/avatar1798591376683-1798591378313912002214.jpg",
-      "media_badge": "Chính sách vĩ mô",
-      "caption": "Ảnh minh họa từ CafeF về điều hành lãi suất năm 2027.",
-      "title": "Điều hành lãi suất năm 2027: Giữ nhịp tăng trưởng, không đánh đổi ổn định vĩ mô",
-      "summary": "Nhu cầu vốn phục vụ mục tiêu tăng trưởng cao tiếp tục đặt áp lực lên hệ thống ngân hàng, trong khi dư địa giảm lãi suất không đơn thuần phụ thuộc vào quyết định điều hành. Năm 2027, bài toán đặt ra là vừa duy trì mặt bằng lãi suất hợp lý để hỗ trợ doanh nghiệp, vừa bảo đảm cân đối nguồn vốn, kiểm soát lạm phát và ổn định tỷ giá.",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/thumb-facebook-600x315-17986904211161142359928.jpg",
+      "media_badge": "Chính sách & Vĩ mô",
+      "caption": "Những dấu ấn lớn của ngành ngân hàng năm 2026",
+      "title": "Tân Thống đốc, Thông tư 50, lãi suất tăng mạnh, làn sóng AI,...: Những dấu ấn lớn của ngành ngân hàng năm 2026",
+      "summary": "Khép lại năm 2026, cùng nhìn lại một năm đầy biến động của ngành ngân hàng với nhiều sự kiện nổi bật như thay đổi nhân sự cấp cao, ban hành Thông tư 50, áp lực lãi suất tăng mạnh và sự chuyển đổi số mạnh mẽ gắn liền với làn sóng AI.",
       "verified_facts": [
-        "Áp lực nhu cầu vốn phục vụ mục tiêu tăng trưởng cao đặt lên hệ thống ngân hàng năm 2027",
-        "Dư địa giảm lãi suất không đơn thuần phụ thuộc vào quyết định điều hành",
-        "Mục tiêu năm 2027 là duy trì mặt bằng lãi suất hợp lý, bảo đảm cân đối nguồn vốn, kiểm soát lạm phát và ổn định tỷ giá"
+        "Năm 2026 ghi nhận các dấu ấn lớn của ngành ngân hàng gồm Tân Thống đốc, Thông tư 50, lãi suất tăng mạnh và làn sóng AI."
       ],
       "causal_chain": [
         [
-          "Nhu cầu vốn tăng trưởng cao",
-          "Gia tăng áp lực thanh khoản và huy động vốn lên hệ thống ngân hàng thương mại."
+          "Lãi suất huy động và cho vay tăng mạnh",
+          "Gia tăng chi phí vốn (Cost of Funds) của các ngân hàng thương mại"
         ],
         [
-          "Áp lực cân đối nguồn vốn",
-          "Kìm hãm khả năng hạ lãi suất cho vay nếu chi phí vốn đầu vào (Cost of Funds) neo cao."
+          "Áp lực chi phí vốn đầu vào",
+          "Thu hẹp Biên lãi ròng (NIM) nếu các nhà băng không kịp thời chuyển dịch danh mục cho vay sang phân khúc có suất sinh lợi cao hơn"
         ],
         [
-          "Kiểm soát lạm phát và tỷ giá",
-          "Hạn chế dư địa nới lỏng tiền tệ quá đà để tránh rủi ro vĩ mô ngoại biên."
+          "Ban hành Thông tư 50",
+          "Yêu cầu siết chặt hơn các chuẩn mực quản trị rủi ro vận hành, công nghệ thông tin và an ninh mạng"
         ],
         [
-          "Cân bằng chính sách",
-          "Đòi hỏi Ngân hàng Nhà nước phải phối hợp linh hoạt giữa các công cụ thị trường mở và điều hành tỷ giá."
+          "Ứng dụng làn sóng AI",
+          "Tự động hóa quy trình tín dụng, cải thiện tốc độ xử lý dữ liệu khách hàng nhưng đòi hỏi đầu tư lớn vào hạ tầng RWA và bảo mật dữ liệu"
         ]
       ],
-      "ai_caveat": "Giả thuyết phân tích cho rằng việc giữ ổn định vĩ mô được ưu tiên hơn tăng trưởng nóng. Điều kiện có thể làm thay đổi kết luận là cú sốc cung cầu toàn cầu bất ngờ buộc nhà điều hành phải đảo chiều chính sách sang nới lỏng mạnh mẽ.",
+      "ai_caveat": "Phân tích giả định rằng áp lực lãi suất và chuẩn mực từ Thông tư 50 sẽ tạo ra sự phân hóa mạnh về CAR và NIM giữa các nhóm ngân hàng lớn và nhỏ trong năm 2027. Kết luận này có thể thay đổi nếu Ngân hàng Nhà nước có các công cụ can thiệp thanh khoản linh hoạt hơn.",
       "risk_analytics": [
         [
-          "Rủi ro lãi suất (ALM)",
-          "Đo lường thông qua khoảng trống kỳ hạn (Repricing Gap) giữa tài sản và nợ phải trả."
+          "Rủi ro lãi suất (IRRBB)",
+          "Đánh giá qua khoảng trống kỳ hạn nhạy cảm lãi suất (GAP) và giá trị hợp lý của danh mục đầu tư"
         ],
         [
-          "Rủi ro thanh khoản (LCR/NSFR)",
-          "Kiểm chứng qua tỷ lệ vốn ngắn hạn cho vay trung dài hạn và bộ đệm tài sản thanh khoản cao."
+          "Rủi ro tuân thủ & pháp lý",
+          "Kiểm toán mức độ đáp ứng các yêu cầu mới theo Thông tư 50 về hệ thống công nghệ thông tin"
         ],
         [
-          "Rủi ro tín dụng (NPL/CAR)",
-          "Đánh giá tác động của chi phí vốn cao tới năng lực trả nợ của doanh nghiệp."
+          "Rủi ro biên lãi ròng (NIM)",
+          "Theo dõi sát sao tốc độ điều chỉnh lãi suất đầu vào so với đầu ra trên sổ sách ALM"
         ]
       ],
       "practice_questions": [
         {
-          "q": "Nếu chi phí huy động vốn (CoF) tăng 50 bps nhưng lãi suất đầu ra bị kìm giữ do chính sách hỗ trợ tăng trưởng, biên lãi ròng (NIM) của ngân hàng chịu tác động thế nào?",
-          "a": "NIM sẽ bị thu hẹp trực tiếp do tốc độ tái định giá tài sản sinh lời chậm hơn chi phí huy động đầu vào."
+          "q": "Lãi suất tăng mạnh trong năm 2026 tác động trực tiếp như thế nào đến chỉ số LCR (Liquidity Coverage Ratio) và NSFR (Net Stable Funding Ratio) của các ngân hàng có tỷ trọng nguồn vốn ngắn hạn cho vay trung dài hạn cao?",
+          "a": "Cần phân tích hiện tượng khách hàng rút tiền hoặc chuyển dịch dòng tiền sang các kênh đầu tư có lãi suất hấp dẫn hơn, gây áp lực suy giảm LCR. Đồng thời, nguồn vốn huy động ngắn hạn bị đắt đỏ hóa làm suy yếu NSFR, buộc ngân hàng phải đẩy mạnh phát hành giấy tờ có giá hoặc thu hẹp quy mô tín dụng."
         }
       ],
       "terms": [
-        "ALM",
-        "Cost of Funds",
+        "Thông tư 50",
         "NIM",
-        "LCR"
+        "ALM",
+        "LCR",
+        "NSFR",
+        "RWA"
       ]
     },
     {
-      "id": "story-2",
-      "category": "liquidity",
-      "tag": "Tiết kiệm trực tuyến",
-      "date": "29/12/2026",
-      "source_name": "CafeF",
-      "source_url": "https://cafef.vn/ngay-29-12-gui-duoi-100-trieu-dong-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261229175821465.chn",
-      "media_type": "image",
-      "svg_key": "nim_squeeze",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/29/avatar1798541793019-1798541793374924302578.jpeg",
-      "media_badge": "Thanh khoản & Huy động",
-      "caption": "Ảnh minh họa từ CafeF về biểu lãi suất tiết kiệm.",
-      "title": "Ngày 29/12, gửi dưới 100 triệu đồng tại các ngân hàng nhận được bao nhiêu tiền lãi?",
-      "summary": "Lãi suất tiết kiệm trực tuyến kỳ hạn 6 tháng tại các ngân hàng hiện dao động từ 3,5–7%/năm. Với khoản tiền gửi 90 triệu đồng, khách hàng có thể nhận từ gần 1,6 triệu đến hơn 3,1 triệu đồng tiền lãi khi đáo hạn.",
-      "verified_facts": [
-        "Lãi suất tiết kiệm trực tuyến kỳ hạn 6 tháng dao động từ 3,5% đến 7%/năm",
-        "Khoản tiền gửi 90 triệu đồng nhận được từ gần 1,6 triệu đến hơn 3,1 triệu đồng tiền lãi khi đáo hạn"
-      ],
-      "causal_chain": [
-        [
-          "Biên độ lãi suất huy động phân hóa (3,5% - 7%)",
-          "Phản ánh năng lực cân đối thanh khoản khác nhau giữa các nhóm ngân hàng."
-        ],
-        [
-          "Ngân hàng nhóm đầu kéo lãi suất cao",
-          "Nhằm thu hút dòng tiền gửi dân cư để đáp ứng các chỉอ tiêu an toàn thanh khoản."
-        ],
-        [
-          "Chi phí vốn đầu vào nhích lên",
-          "Gia tăng áp lực lên NIM của các nhà băng áp dụng mức lãi suất huy động cao."
-        ]
-      ],
-      "ai_caveat": "Phân tích dựa trên mức lãi suất niêm yết; thực tế chi phí vốn có thể cao hơn nếu tính các chương trình khuyến mại, tặng lãi suất.",
-      "risk_analytics": [
-        [
-          "Rủi ro chi phí vốn (Cost of Funds Risk)",
-          "Theo dõi tỷ trọng tiền gửi có kỳ hạn lãi suất cao so với tổng nguồn vốn."
-        ],
-        [
-          "Rủi ro tập trung nguồn vốn",
-          "Kiểm tra mức độ phụ thuộc vào nhóm khách hàng gửi tiền quy mô lớn."
-        ]
-      ],
-      "practice_questions": [
-        {
-          "q": "Lãi suất huy động kỳ hạn 6 tháng phân hóa mạnh giữa các ngân hàng (từ 3,5% đến 7%) nói lên điều gì về trạng thái thanh khoản hệ thống?",
-          "a": "Cho thấy sự mất cân đối thanh khoản cục bộ ở một số ngân hàng thương mại cổ phần quy mô vừa và nhỏ."
-        }
-      ],
-      "terms": [
-        "CASA",
-        "Cost of Funds",
-        "LCR"
-      ]
-    },
-    {
-      "id": "story-3",
+      "id": "story-20261231-02",
       "category": "credit",
-      "tag": "Thanh tra ngoại tệ",
-      "date": "29/12/2026",
-      "source_name": "VnEconomy",
-      "source_url": "https://vneconomy.vn/thanh-tra-ngan-hang-luu-y-doanh-nghiep-ve-thu-ngoai-te-xuat-khau.htm",
+      "tag": "Bán lẻ & Hộ kinh doanh",
+      "date": "31/12/2026",
+      "source_name": "CafeF",
+      "source_url": "https://cafef.vn/msb-dua-the-tin-dung-mwave-den-gan-hon-voi-chu-ho-kinh-doanh-188261231103714225.chn",
       "media_type": "image",
-      "svg_key": "npl_gap",
-      "image_url": "https://premedia.vneconomy.vn/files/uploads/2026/09/11/358d726468a64f16b0423cb548a886cd-118240.jpg?w=1200&h=630&mode=crop",
-      "media_badge": "Tín dụng & Tuân thủ",
-      "caption": "Ảnh minh họa từ VnEconomy về thanh tra ngân hàng.",
-      "title": "Thanh tra ngân hàng lưu ý doanh nghiệp về thu ngoại tệ xuất khẩu",
-      "summary": "Qua thanh tra tại một số doanh nghiệp xuất khẩu trong năm 2026, Thanh tra Ngân hàng Nhà nước các khu vực ghi nhận một số tồn tại, hạn chế liên quan đến thanh toán qua bên thứ ba, quản lý thời hạn thanh toán và thu hồi nguồn thu ngoại tệ...",
+      "svg_key": "generic_macro",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/photo1798603558704-1798603559099114327668-17986882366431255825177.png",
+      "media_badge": "Tín dụng Bán lẻ",
+      "caption": "MSB đưa thẻ tín dụng M•Wave đến gần hơn với chủ hộ kinh doanh",
+      "title": "MSB đưa thẻ tín dụng M•Wave đến gần hơn với chủ hộ kinh doanh",
+      "summary": "MSB triển khai chuỗi hoạt động M•Wave Tours kết hợp livestream, tư vấn trực tiếp, roadshow và tri ân khách hàng tại nhiều chi nhánh trên toàn quốc nhằm quảng bá dòng thẻ tín dụng MSB Visa M•Wave chuyên biệt cho chủ hộ kinh doanh.",
       "verified_facts": [
-        "Thanh tra Ngân hàng Nhà nước các khu vực thanh tra tại một số doanh nghiệp xuất khẩu trong năm 2026",
-        "Ghi nhận tồn tại, hạn chế liên quan đến thanh toán qua bên thứ ba, quản lý thời hạn thanh toán và thu hồi nguồn thu ngoại tệ"
+        "MSB triển khai chuỗi hoạt động M•Wave Tours tại nhiều chi nhánh trên toàn quốc.",
+        "Sản phẩm được quảng bá là thẻ tín dụng MSB Visa M•Wave dành cho chủ hộ kinh doanh."
       ],
       "causal_chain": [
         [
-          "Doanh nghiệp xuất khẩu vi phạm thời hạn thu hồi ngoại tệ",
-          "Gây gián đoạn dòng tiền ngoại tệ về hệ thống ngân hàng trong nước."
+          "Tiếp cận phân khúc chủ hộ kinh doanh qua chuỗi M•Wave Tours và livestream",
+          "Mở rộng tập khách hàng cho vay tiêu dùng và thẻ tín dụng bán lẻ"
         ],
         [
-          "Sử dụng thanh toán qua bên thứ ba không đúng quy định",
-          "Làm tăng rủi ro pháp lý và rủi ro tín dụng biên mậu cho ngân hàng tài trợ thương mại."
+          "Gia tăng phát hành thẻ tín dụng cho hộ kinh doanh",
+          "Tăng trưởng dư nợ tín dụng tín chấp và bán lẻ với suất sinh lợi (Yield) cao"
         ],
         [
-          "Tăng cường thanh tra",
-          "Buộc doanh nghiệp siết chặt tuân thủ, giảm thiểu rủi ro dòng tiền cho các ngân hàng cho vay."
+          "Mở rộng danh mục cho vay hộ kinh doanh",
+          "Tiềm ẩn rủi ro tín dụng do dòng tiền của hộ kinh doanh thường có độ biến động cao và ít minh bạch hơn doanh nghiệp lớn"
+        ],
+        [
+          "Tăng cường kiểm soát rủi ro danh mục",
+          "Đòi hỏi các mô hình chấm điểm tín dụng (Credit Scoring) hành vi và dữ liệu giao dịch dòng tiền thực tế"
         ]
       ],
-      "ai_caveat": "Giả thuyết rằng siết chặt quản lý ngoại tệ sẽ làm sạch dòng tiền; điều kiện thay đổi nếu các quy định thương mại quốc tế biến động phức tạp.",
+      "ai_caveat": "Giả thuyết rằng việc đẩy mạnh tín dụng qua thẻ cho hộ kinh doanh sẽ cải thiện NIM toàn hàng nhưng đi kèm rủi ro nợ xấu (NPL) bán lẻ gia tăng nếu kinh tế vĩ mô có biến động. Điều kiện thay đổi phụ thuộc vào chất lượng tài sản đảm bảo và khả năng kiểm soát Roll Rate của ngân hàng.",
       "risk_analytics": [
         [
-          "Rủi ro pháp lý và tuân thủ",
-          "Kiểm tra hợp đồng tài trợ thương mại và tính hợp pháp của bên thứ ba."
+          "Rủi ro tín dụng bán lẻ (Retail Credit Risk)",
+          "Theo dõi tỷ lệ nợ quá hạn nhóm 2 và tốc độ chuyển nợ xấu (Roll Rate) của danh mục hộ kinh doanh"
         ],
         [
-          "Rủi ro tín dụng doanh nghiệp xuất khẩu",
-          "Đánh giá dòng tiền ngoại tệ thực tế thu về so với cam kết trên hợp đồng tín dụng."
+          "Độ sâu thanh khoản tài khoản thanh toán (CASA)",
+          "Đánh giá dòng tiền luân chuyển qua tài khoản của các chủ hộ kinh doanh sử dụng thẻ M•Wave"
+        ],
+        [
+          "Tỷ lệ bao phủ nợ xấu (LLR)",
+          "Đảm bảo bộ đệm dự phòng đủ lớn để hấp thụ các cú shock tổn thất từ danh mục tín chấp bán lẻ"
         ]
       ],
       "practice_questions": [
         {
-          "q": "Việc doanh nghiệp xuất khẩu chậm thu hồi ngoại tệ ảnh hưởng thế nào đến chỉ số rủi ro thanh khoản ngoại tệ của ngân hàng cho vay?",
-          "a": "Gây thiếu hụt trạng thái ngoại tệ ngắn hạn, buộc ngân hàng phải vay mượn trên thị trường liên ngân hàng hoặc mua ngoại tệ từ NHNN."
+          "q": "Khi mở rộng cho vay và cấp hạn mức thẻ tín dụng cho phân khúc hộ kinh doanh, các chỉ số LGD (Loss Given Default) và PD (Probability of Default) thường biến động như thế nào so với phân khúc khách hàng doanh nghiệp lớn?",
+          "a": "PD và LGD của hộ kinh doanh thường có độ nhạy cảm cao hơn trước các biến động của chu kỳ kinh tế và sức mua thị trường. Do thiếu tài sản bảo đảm truyền thống hoặc tài sản pháp lý minh bạch, LGD có thể cao hơn, đòi hỏi ngân hàng phải áp dụng lãi suất bù đắp rủi ro tương ứng và thiết lập chính sách hạn mức linh hoạt."
         }
       ],
       "terms": [
-        "Trade Finance",
-        "FX Liquidity",
-        "Compliance"
-      ]
-    },
-    {
-      "id": "story-4",
-      "category": "policy",
-      "tag": "Thị trường vàng",
-      "date": "29/12/2026",
-      "source_name": "VnEconomy",
-      "source_url": "https://vneconomy.vn/gia-vang-mat-moc-3600-usdoz-vi-usd-phat-huy-vai-tro-ham-tru-an-truoc-bat-on-dia-chinh-tri.htm",
-      "media_type": "image",
-      "svg_key": "fx_swap",
-      "image_url": "https://premedia.vneconomy.vn/files/uploads/2026/12/29/1637adf4b5ca4f50980ba5f9bb957f7e-147304.png?w=1200&h=630&mode=crop",
-      "media_badge": "Vĩ mô quốc tế",
-      "caption": "Ảnh minh họa từ VnEconomy về thị trường vàng thế giới.",
-      "title": "Giá vàng mất mốc 3.600 USD/oz vì USD phát huy vai trò \"hầm trú ẩn\" trước bất ổn địa chính trị",
-      "summary": "Giá vàng thế giới giảm trong phiên giao dịch ngày thứ Hai (28/12), trượt khỏi mốc 3.600 USD/oz, dưới sức ép từ đà tăng mạnh của đồng USD và kỳ vọng rằng Cục Dự trữ Liên bang Mỹ (Fed) sẽ tiếp tục tăng lãi suất trong năm tới...",
-      "verified_facts": [
-        "Giá vàng thế giới giảm trong phiên giao dịch ngày thứ Hai (28/12), trượt khỏi mốc 3.600 USD/oz",
-        "Nguyên nhân giảm do sức ép từ đà tăng mạnh của đồng USD và kỳ vọng Fed tiếp tục tăng lãi suất trong năm tới"
-      ],
-      "causal_chain": [
-        [
-          "Đồng USD tăng mạnh do nhu cầu hầm trú ẩn",
-          "Làm tăng chi phí nắm giữ tài sản bằng vàng (tính bằng USD)."
-        ],
-        [
-          "Kỳ vọng Fed tiếp tục tăng lãi suất",
-          "Làm tăng lợi suất trái phiếu chính phủ Mỹ, thu hút dòng tiền rời khỏi vàng."
-        ],
-        [
-          "Giá vàng mất mốc 3.600 USD/oz",
-          "Tác động lan truyền đến tâm lý thị trường ngoại tệ và tỷ giá trong nước."
-        ]
-      ],
-      "ai_caveat": "Phân tích dựa trên biến động giá ngày 28/12/2026; biến động địa chính trị bất ngờ có thể đảo ngược đà tăng của USD.",
-      "risk_analytics": [
-        [
-          "Rủi ro tỷ giá (FX Risk)",
-          "Đo lường trạng thái ngoại tệ mở của các ngân hàng thương mại."
-        ],
-        [
-          "Rủi ro thị trường (Market Risk)",
-          "Kiểm chứng tác động của biến động giá vàng và USD tới danh mục đầu tư tài chính."
-        ]
-      ],
-      "practice_questions": [
-        {
-          "q": "Đồng USD tăng mạnh và Fed duy trì kỳ vọng tăng lãi suất ảnh hưởng thế nào đến tỷ giá USD/VND trong nước?",
-          "a": "Gây áp lực tăng lên tỷ giá USD/VND, buộc Ngân hàng Nhà nước phải sử dụng linh hoạt các công cụ điều hành ngoại tệ."
-        }
-      ],
-      "terms": [
-        "DXY",
-        "Fed Rate",
-        "FX Risk"
+        "M•Wave",
+        "Roll Rate",
+        "PD",
+        "LGD",
+        "NPL",
+        "CASA"
       ]
     }
   ]
