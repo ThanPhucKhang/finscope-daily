@@ -1,137 +1,238 @@
 {
-  "date": "2026-12-31",
-  "display_date": "31/12/2026",
-  "edition": "Bản tin Đặc biệt Tổng kết năm 2026",
+  "date": "2027-01-01",
+  "display_date": "01/01/2027",
+  "edition": "Sáng",
   "stories": [
     {
-      "id": "story-20261231-01",
+      "id": "hd-saison-dividend-model-change-2027",
       "category": "policy",
-      "tag": "Tổng kết Ngân hàng 2026",
+      "tag": "Cơ cấu vốn & Cổ tức",
       "date": "31/12/2026",
       "source_name": "CafeF",
-      "source_url": "https://cafef.vn/tan-thong-doc-thong-tu-50-lai-suat-tang-manh-lan-song-ai-nhung-dau-an-lon-cua-nganh-ngan-hang-nam-2026-188261231111656224.chn",
+      "source_url": "https://cafef.vn/hd-saison-chia-co-tuc-bang-tien-55-mo-ra-giai-doan-phat-trien-moi-voi-mo-hinh-cong-ty-co-phan-188261231145735722.chn",
       "media_type": "image",
-      "svg_key": "policy_2027",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/thumb-facebook-600x315-17986904211161142359928.jpg",
-      "media_badge": "Chính sách & Vĩ mô",
-      "caption": "Những dấu ấn lớn của ngành ngân hàng năm 2026",
-      "title": "Tân Thống đốc, Thông tư 50, lãi suất tăng mạnh, làn sóng AI,...: Những dấu ấn lớn của ngành ngân hàng năm 2026",
-      "summary": "Khép lại năm 2026, cùng nhìn lại một năm đầy biến động của ngành ngân hàng với nhiều sự kiện nổi bật như thay đổi nhân sự cấp cao, ban hành Thông tư 50, áp lực lãi suất tăng mạnh và sự chuyển đổi số mạnh mẽ gắn liền với làn sóng AI.",
+      "svg_key": "generic_macro",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798703828073-17987038284231302933706.jpeg",
+      "media_badge": "Đặc biệt",
+      "caption": "HD SAISON chia cổ tức tiền mặt 55% và chuyển đổi mô hình công ty cổ phần.",
+      "title": "HD SAISON chia cổ tức bằng tiền 55%, mở ra giai đoạn phát triển mới với mô hình công ty cổ phần",
+      "summary": "HD SAISON – liên doanh giữa HDBank và Tập đoàn tài chính Credit Saison (Nhật Bản) – công bố chia cổ tức bằng tiền mặt với tỷ lệ 55%, sau khi được Ngân hàng Nhà nước chấp thuận chuyển đổi mô hình hoạt động sang công ty cổ phần, trong đó HDBank nắm giữ 75% vốn điều lệ.",
       "verified_facts": [
-        "Năm 2026 ghi nhận các dấu ấn lớn của ngành ngân hàng gồm Tân Thống đốc, Thông tư 50, lãi suất tăng mạnh và làn sóng AI."
+        "HD SAISON là công ty liên doanh giữa HDBank và Tập đoàn tài chính Credit Saison (Nhật Bản).",
+        "HD SAISON chia cổ tức bằng tiền mặt với tỷ lệ 55%.",
+        "Ngân hàng Nhà nước đã chấp thuận cho HD SAISON chuyển đổi mô hình hoạt động sang công ty cổ phần.",
+        "HDBank nắm giữ 75% vốn điều lệ tại HD SAISON."
       ],
       "causal_chain": [
         [
-          "Lãi suất huy động và cho vay tăng mạnh",
-          "Gia tăng chi phí vốn (Cost of Funds) của các ngân hàng thương mại"
+          "Được NHNN chấp thuận chuyển đổi mô hình",
+          "HD SAISON chính thức hoạt động dưới hình thức công ty cổ phần với HDBank sở hữu 75% vốn."
         ],
         [
-          "Áp lực chi phí vốn đầu vào",
-          "Thu hẹp Biên lãi ròng (NIM) nếu các nhà băng không kịp thời chuyển dịch danh mục cho vay sang phân khúc có suất sinh lợi cao hơn"
+          "Cấu trúc vốn và hiệu quả hoạt động tối ưu",
+          "Cho phép công ty tài chính phân phối lợi nhuận linh hoạt hơn."
         ],
         [
-          "Ban hành Thông tư 50",
-          "Yêu cầu siết chặt hơn các chuẩn mực quản trị rủi ro vận hành, công nghệ thông tin và an ninh mạng"
+          "Chi trả cổ tức bằng tiền mặt tỷ lệ 55%",
+          "Phản ánh dòng tiền tích lũy mạnh mẽ và khả năng sinh lời cao trong giai đoạn trước."
         ],
         [
-          "Ứng dụng làn sóng AI",
-          "Tự động hóa quy trình tín dụng, cải thiện tốc độ xử lý dữ liệu khách hàng nhưng đòi hỏi đầu tư lớn vào hạ tầng RWA và bảo mật dữ liệu"
+          "Tác động lên HDBank mẹ",
+          "Ghi nhận dòng tiền cổ tức lớn, hỗ trợ bổ sung nguồn thu nhập ngoài lãi và củng cố CAR."
         ]
       ],
-      "ai_caveat": "Phân tích giả định rằng áp lực lãi suất và chuẩn mực từ Thông tư 50 sẽ tạo ra sự phân hóa mạnh về CAR và NIM giữa các nhóm ngân hàng lớn và nhỏ trong năm 2027. Kết luận này có thể thay đổi nếu Ngân hàng Nhà nước có các công cụ can thiệp thanh khoản linh hoạt hơn.",
+      "ai_caveat": "Giả thuyết phân tích cho rằng việc chia cổ tức cao không làm suy yếuệm đệm vốn nhờ bộ đệm dự phòng vững chắc của công ty tài chính tiêu dùng; điều kiện thay đổi nếu chất lượng tài sản (NPL) suy giảm đòi hỏi phải trích lập dự phòng cao hơn.",
       "risk_analytics": [
         [
-          "Rủi ro lãi suất (IRRBB)",
-          "Đánh giá qua khoảng trống kỳ hạn nhạy cảm lãi suất (GAP) và giá trị hợp lý của danh mục đầu tư"
+          "Tác động của cổ tức tiền mặt lớn lên thanh khoản công ty con",
+          "Kiểm tra chỉ số LCR và tỷ lệ nguồn vốn ngắn hạn cho vay trung dài hạn sau khi rút tiền mặt."
         ],
         [
-          "Rủi ro tuân thủ & pháp lý",
-          "Kiểm toán mức độ đáp ứng các yêu cầu mới theo Thông tư 50 về hệ thống công nghệ thông tin"
-        ],
-        [
-          "Rủi ro biên lãi ròng (NIM)",
-          "Theo dõi sát sao tốc độ điều chỉnh lãi suất đầu vào so với đầu ra trên sổ sách ALM"
+          "Rủi ro tín dụng tiêu dùng",
+          "Theo dõi sát sao Roll Rate từ nhóm nợ tiêu dùng chuẩn sang nợ quá hạn để dự báo chi phí tín dụng."
         ]
       ],
       "practice_questions": [
         {
-          "q": "Lãi suất tăng mạnh trong năm 2026 tác động trực tiếp như thế nào đến chỉ số LCR (Liquidity Coverage Ratio) và NSFR (Net Stable Funding Ratio) của các ngân hàng có tỷ trọng nguồn vốn ngắn hạn cho vay trung dài hạn cao?",
-          "a": "Cần phân tích hiện tượng khách hàng rút tiền hoặc chuyển dịch dòng tiền sang các kênh đầu tư có lãi suất hấp dẫn hơn, gây áp lực suy giảm LCR. Đồng thời, nguồn vốn huy động ngắn hạn bị đắt đỏ hóa làm suy yếu NSFR, buộc ngân hàng phải đẩy mạnh phát hành giấy tờ có giá hoặc thu hẹp quy mô tín dụng."
+          "q": "Việc HD SAISON chi trả cổ tức tiền mặt tỷ lệ 55% ảnh hưởng như thế nào đến hệ số CAR hợp nhất của HDBank?",
+          "a": "Phân tích dòng tiền thực thu từ 75% phần vốn góp, đồng thời đánh giá sự thay đổi trong cấu trúc RWA (Tài sản có rủi ro) khi công ty con chuyển đổi mô hình pháp lý."
         }
       ],
       "terms": [
-        "Thông tư 50",
-        "NIM",
-        "ALM",
-        "LCR",
-        "NSFR",
-        "RWA"
+        "Cổ tức tiền mặt",
+        "Công ty cổ phần",
+        "CAR hợp nhất",
+        "Vốn điều lệ"
       ]
     },
     {
-      "id": "story-20261231-02",
-      "category": "credit",
-      "tag": "Bán lẻ & Hộ kinh doanh",
+      "id": "deposit-interest-rate-high-2027",
+      "category": "liquidity",
+      "tag": "Lãi suất huy động",
       "date": "31/12/2026",
       "source_name": "CafeF",
-      "source_url": "https://cafef.vn/msb-dua-the-tin-dung-mwave-den-gan-hon-voi-chu-ho-kinh-doanh-188261231103714225.chn",
+      "source_url": "https://cafef.vn/ngay-31-12-gui-duoi-100-trieu-dong-12-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261231143842348.chn",
       "media_type": "image",
       "svg_key": "generic_macro",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/photo1798603558704-1798603559099114327668-17986882366431255825177.png",
-      "media_badge": "Tín dụng Bán lẻ",
-      "caption": "MSB đưa thẻ tín dụng M•Wave đến gần hơn với chủ hộ kinh doanh",
-      "title": "MSB đưa thẻ tín dụng M•Wave đến gần hơn với chủ hộ kinh doanh",
-      "summary": "MSB triển khai chuỗi hoạt động M•Wave Tours kết hợp livestream, tư vấn trực tiếp, roadshow và tri ân khách hàng tại nhiều chi nhánh trên toàn quốc nhằm quảng bá dòng thẻ tín dụng MSB Visa M•Wave chuyên biệt cho chủ hộ kinh doanh.",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798702576622-1798702576860227955322.png",
+      "media_badge": "Thị trường",
+      "caption": "Biến động lãi suất tiền gửi kỳ hạn 12 tháng tại các ngân hàng cuối năm 2026.",
+      "title": "Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
+      "summary": "Với khoản tiền gửi tiết kiệm kỳ hạn 12 tháng, khách hàng có thể được hưởng lãi suất lên tới 7%/năm. Trong đó, 20 ngân hàng đang niêm yết lãi suất từ 6%/năm trở lên, bao gồm cả những ngân hàng có quy mô lớn nhất hệ thống.",
       "verified_facts": [
-        "MSB triển khai chuỗi hoạt động M•Wave Tours tại nhiều chi nhánh trên toàn quốc.",
-        "Sản phẩm được quảng bá là thẻ tín dụng MSB Visa M•Wave dành cho chủ hộ kinh doanh."
+        "Lãi suất tiền gửi tiết kiệm kỳ hạn 12 tháng đạt mức lên tới 7%/năm.",
+        "Có 20 ngân hàng đang niêm yết lãi suất từ 6%/năm trở lên bao gồm cả các ngân hàng quy mô lớn.",
+        "Thời điểm khảo sát là ngày 31/12/2026."
       ],
       "causal_chain": [
         [
-          "Tiếp cận phân khúc chủ hộ kinh doanh qua chuỗi M•Wave Tours và livestream",
-          "Mở rộng tập khách hàng cho vay tiêu dùng và thẻ tín dụng bán lẻ"
+          "Nhu cầu tín dụng cuối năm tăng cao",
+          "Các ngân hàng đẩy mạnh huy động vốn để đáp ứng chỉ tiêu tăng trưởng."
         ],
         [
-          "Gia tăng phát hành thẻ tín dụng cho hộ kinh doanh",
-          "Tăng trưởng dư nợ tín dụng tín chấp và bán lẻ với suất sinh lợi (Yield) cao"
+          "Cạnh tranh lãi suất huy động kỳ hạn 12 tháng lên tới 7%/năm",
+          "Chi phí vốn (COF) của hệ thống ngân hàng chịu áp lực tăng."
         ],
         [
-          "Mở rộng danh mục cho vay hộ kinh doanh",
-          "Tiềm ẩn rủi ro tín dụng do dòng tiền của hộ kinh doanh thường có độ biến động cao và ít minh bạch hơn doanh nghiệp lớn"
-        ],
-        [
-          "Tăng cường kiểm soát rủi ro danh mục",
-          "Đòi hỏi các mô hình chấm điểm tín dụng (Credit Scoring) hành vi và dữ liệu giao dịch dòng tiền thực tế"
+          "COF tăng cao",
+          "Gây áp lực thu hẹp biên lãi ròng (NIM) nếu lãi suất đầu ra không được điều chỉnh tương ứng."
         ]
       ],
-      "ai_caveat": "Giả thuyết rằng việc đẩy mạnh tín dụng qua thẻ cho hộ kinh doanh sẽ cải thiện NIM toàn hàng nhưng đi kèm rủi ro nợ xấu (NPL) bán lẻ gia tăng nếu kinh tế vĩ mô có biến động. Điều kiện thay đổi phụ thuộc vào chất lượng tài sản đảm bảo và khả năng kiểm soát Roll Rate của ngân hàng.",
+      "ai_caveat": "Giả thuyết phân tích cho rằng mức lãi suất 7%/năm phản ánh sự cạnh tranh thanh khoản cục bộ; điều kiện thị trường thay đổi nếu NHNN can thiệp thị trường mở (OMT) hoặc cầu tín dụng đầu năm hạ nhiệt.",
       "risk_analytics": [
         [
-          "Rủi ro tín dụng bán lẻ (Retail Credit Risk)",
-          "Theo dõi tỷ lệ nợ quá hạn nhóm 2 và tốc độ chuyển nợ xấu (Roll Rate) của danh mục hộ kinh doanh"
+          "Rủi ro chi phí vốn (COF Risk)",
+          "Theo dõi biến động NIM qua từng quý của nhóm ngân hàng thương mại cổ phần."
         ],
         [
-          "Độ sâu thanh khoản tài khoản thanh toán (CASA)",
-          "Đánh giá dòng tiền luân chuyển qua tài khoản của các chủ hộ kinh doanh sử dụng thẻ M•Wave"
-        ],
-        [
-          "Tỷ lệ bao phủ nợ xấu (LLR)",
-          "Đảm bảo bộ đệm dự phòng đủ lớn để hấp thụ các cú shock tổn thất từ danh mục tín chấp bán lẻ"
+          "Quản失 ALM (Asset Liability Management)",
+          "Kiểm tra độ chênh lệch kỳ hạn giữa tài sản sinh lãi và nguồn vốn huy động."
         ]
       ],
       "practice_questions": [
         {
-          "q": "Khi mở rộng cho vay và cấp hạn mức thẻ tín dụng cho phân khúc hộ kinh doanh, các chỉ số LGD (Loss Given Default) và PD (Probability of Default) thường biến động như thế nào so với phân khúc khách hàng doanh nghiệp lớn?",
-          "a": "PD và LGD của hộ kinh doanh thường có độ nhạy cảm cao hơn trước các biến động của chu kỳ kinh tế và sức mua thị trường. Do thiếu tài sản bảo đảm truyền thống hoặc tài sản pháp lý minh bạch, LGD có thể cao hơn, đòi hỏi ngân hàng phải áp dụng lãi suất bù đắp rủi ro tương ứng và thiết lập chính sách hạn mức linh hoạt."
+          "q": "Lãi suất huy động kỳ hạn 12 tháng chạm mức 7%/năm tác động ra sao đến chiến lược định giá khoản vay mới của ngân hàng?",
+          "a": "Phân tích công thức định giá dựa trên chi phí biên (Marginal Cost of Funds) cộng thêm biên độ rủi ro tín dụng và chi phí hoạt động."
         }
       ],
       "terms": [
-        "M•Wave",
-        "Roll Rate",
-        "PD",
-        "LGD",
-        "NPL",
-        "CASA"
+        "Lãi suất huy động",
+        "COF",
+        "NIM",
+        "ALM"
+      ]
+    },
+    {
+      "id": "fed-inflation-rate-hike-2027",
+      "category": "policy",
+      "tag": "Chính sách tiền tệ Fed",
+      "date": "31/12/2026",
+      "source_name": "VnEconomy",
+      "source_url": "https://vneconomy.vn/gioi-chuc-fed-lo-ngai-ve-lam-phat-du-bao-lai-suat-tiep-tuc-tang.htm",
+      "media_type": "svg",
+      "svg_key": "policy_2027",
+      "image_url": "",
+      "media_badge": "Quốc tế",
+      "caption": "Giới chức Fed lo ngại lạm phát và dự báo lãi suất tiếp tục tăng.",
+      "title": "Giới chức Fed lo ngại về lạm phát, dự báo lãi suất tiếp tục tăng",
+      "summary": "Một số ý kiến được đưa ra trong cuộc họp thậm chí còn gợi ý Fed có thể phải tăng lãi suất với bước nhảy lớn hơn...",
+      "verified_facts": [
+        "Giới chức Fed bày tỏ lo ngại về lạm phát.",
+        "Biên bản cuộc họp gợi ý khả năng lãi suất có thể tiếp tục tăng, thậm chí với bước nhảy lớn hơn."
+      ],
+      "causal_chain": [
+        [
+          "Lạm phát duy trì ở mức đáng lo ngại",
+          "Buộc Cục Dự trữ Liên bang Mỹ (Fed) phát tín hiệu thắt chặt tiền tệ."
+        ],
+        [
+          "Dự báo lãi suất tiếp tục tăng hoặc duy trì ở mức cao lâu hơn",
+          "Làm tăng sức ép lên tỷ giá USD/VND và thị trường ngoại hối toàn cầu."
+        ],
+        [
+          "Đồng USD mạnh lên",
+          "Tạo áp lực trả nợ ngoại tệ và chi phí nhập khẩu nguyên nhiên vật liệu."
+        ]
+      ],
+      "ai_caveat": "Giả thuyết phân tích dựa trên biên bản cuộc họp Fed; điều kiện thay đổi nếu các dữ liệu việc làm và chỉ số CPI sắp tới thấp hơn kỳ vọng.",
+      "risk_analytics": [
+        [
+          "Rủi ro tỷ giá và ngoại hối",
+          "Đánh giá trạng thái ngoại tệ mở (Open Foreign Exchange Position) của các ngân hàng."
+        ],
+        [
+          "Rủi ro chi phí vốn ngoại tệ",
+          "Kiểm tra chi phí huy động vốn USD qua các công cụ phái sinh FX Swap."
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "Lãi suất Fed duy trì ở mức cao ảnh hưởng thế nào đến thanh khoản ngoại tệ và chi phí vay vốn quốc tế của ngân hàng Việt Nam?",
+          "a": "Phân tích qua kênh thị trường tiền tệ liên ngân hàng, chi phí giao dịch FX Swap và các khoản vay hợp vốn nước ngoài."
+        }
+      ],
+      "terms": [
+        "Fed",
+        "Lạm phát",
+        "FX Swap",
+        "Trạng thái ngoại tệ"
+      ]
+    },
+    {
+      "id": "gold-price-usd-rally-2027",
+      "category": "liquidity",
+      "tag": "Thị trường Vàng & USD",
+      "date": "31/12/2026",
+      "source_name": "VnEconomy",
+      "source_url": "https://vneconomy.vn/vang-tiep-tuc-truot-gia-sau-bien-ban-cuoc-hop-fed-usd-khong-ngung-tang.htm",
+      "media_type": "svg",
+      "svg_key": "fx_swap",
+      "image_url": "",
+      "media_badge": "Thị trường",
+      "caption": "Vàng trượt giá dưới sức ép USD mạnh lên sau biên bản cuộc họp Fed.",
+      "title": "Vàng tiếp tục trượt giá sau biên bản cuộc họp Fed, USD không ngừng tăng",
+      "summary": "Giá vàng thế giới đi xuống trong phiên giao dịch ngày thứ Tư (30/12), thoái lui gần hơn về ngưỡng 3.500 USD/oz, dưới sức ép từ đồng USD tăng giá và triển vọng lãi suất cao hơn lâu hơn...",
+      "verified_facts": [
+        "Giá vàng thế giới đi xuống trong phiên giao dịch ngày 30/12/2026.",
+        "Giá vàng thoái lui gần ngưỡng 3.500 USD/oz.",
+        "Đồng USD tăng giá dưới sức ép triển vọng lãi suất cao hơn lâu hơn."
+      ],
+      "causal_chain": [
+        [
+          "Biên bản họp Fed cho tín hiệu lãi suất cao",
+          "Làm tăng lợi suất trái phiếu kho bạc Mỹ và sức hấp dẫn của đồng USD."
+        ],
+        [
+          "Đồng USD không ngừng tăng giá",
+          "Gây áp lực trực tiếp làm vàng thế giới trượt giá về gần ngưỡng 3.500 USD/oz."
+        ],
+        [
+          "Biến động giá vàng và USD mạnh",
+          "Làm thay đổi dòng vốn đầu tư toàn cầu và tâm lý nắm giữ tài sản trú ẩn."
+        ]
+      ],
+      "ai_caveat": "Giả thuyết phân tích dựa trên phản ứng tức thời của thị trường kim loại quý; điều kiện thay đổi nếu có rủi ro địa chính trị bất ngờ xảy ra.",
+      "risk_analytics": [
+        [
+          "Rủi ro thị trường (Market Risk)",
+          "Đo lường mức độ biến động giá trị tài sản gắn liền với kim loại quý và ngoại tệ."
+        ],
+        [
+          "Rủi ro thanh khoản tài sản",
+          "Đánh giá tác động dòng tiền đầu cơ rút khỏi thị trường vàng."
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "Biến động mạnh của giá vàng và tỷ giá USD ảnh hưởng như thế nào đến danh mục tài sản nắm giữ của các tổ chức tín dụng?",
+          "a": "Phân tích qua yêu cầu tuân thủ trạng thái ngoại tệ và các giới hạn rủi ro thị trường theo quy định của NHNN."
+        }
+      ],
+      "terms": [
+        "USD Index",
+        "Giá vàng",
+        "Rủi ro thị trường",
+        "Trạng thái ngoại tệ"
       ]
     }
   ]
