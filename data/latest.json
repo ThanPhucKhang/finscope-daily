@@ -1,238 +1,330 @@
 {
   "date": "2027-01-01",
   "display_date": "01/01/2027",
-  "edition": "Sáng",
+  "edition": "Bản tin FinScope Risk Analytics",
   "stories": [
     {
-      "id": "hd-saison-dividend-model-change-2027",
-      "category": "policy",
-      "tag": "Cơ cấu vốn & Cổ tức",
-      "date": "31/12/2026",
-      "source_name": "CafeF",
-      "source_url": "https://cafef.vn/hd-saison-chia-co-tuc-bang-tien-55-mo-ra-giai-doan-phat-trien-moi-voi-mo-hinh-cong-ty-co-phan-188261231145735722.chn",
-      "media_type": "image",
-      "svg_key": "generic_macro",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798703828073-17987038284231302933706.jpeg",
-      "media_badge": "Đặc biệt",
-      "caption": "HD SAISON chia cổ tức tiền mặt 55% và chuyển đổi mô hình công ty cổ phần.",
-      "title": "HD SAISON chia cổ tức bằng tiền 55%, mở ra giai đoạn phát triển mới với mô hình công ty cổ phần",
-      "summary": "HD SAISON – liên doanh giữa HDBank và Tập đoàn tài chính Credit Saison (Nhật Bản) – công bố chia cổ tức bằng tiền mặt với tỷ lệ 55%, sau khi được Ngân hàng Nhà nước chấp thuận chuyển đổi mô hình hoạt động sang công ty cổ phần, trong đó HDBank nắm giữ 75% vốn điều lệ.",
-      "verified_facts": [
-        "HD SAISON là công ty liên doanh giữa HDBank và Tập đoàn tài chính Credit Saison (Nhật Bản).",
-        "HD SAISON chia cổ tức bằng tiền mặt với tỷ lệ 55%.",
-        "Ngân hàng Nhà nước đã chấp thuận cho HD SAISON chuyển đổi mô hình hoạt động sang công ty cổ phần.",
-        "HDBank nắm giữ 75% vốn điều lệ tại HD SAISON."
-      ],
-      "causal_chain": [
-        [
-          "Được NHNN chấp thuận chuyển đổi mô hình",
-          "HD SAISON chính thức hoạt động dưới hình thức công ty cổ phần với HDBank sở hữu 75% vốn."
-        ],
-        [
-          "Cấu trúc vốn và hiệu quả hoạt động tối ưu",
-          "Cho phép công ty tài chính phân phối lợi nhuận linh hoạt hơn."
-        ],
-        [
-          "Chi trả cổ tức bằng tiền mặt tỷ lệ 55%",
-          "Phản ánh dòng tiền tích lũy mạnh mẽ và khả năng sinh lời cao trong giai đoạn trước."
-        ],
-        [
-          "Tác động lên HDBank mẹ",
-          "Ghi nhận dòng tiền cổ tức lớn, hỗ trợ bổ sung nguồn thu nhập ngoài lãi và củng cố CAR."
-        ]
-      ],
-      "ai_caveat": "Giả thuyết phân tích cho rằng việc chia cổ tức cao không làm suy yếuệm đệm vốn nhờ bộ đệm dự phòng vững chắc của công ty tài chính tiêu dùng; điều kiện thay đổi nếu chất lượng tài sản (NPL) suy giảm đòi hỏi phải trích lập dự phòng cao hơn.",
-      "risk_analytics": [
-        [
-          "Tác động của cổ tức tiền mặt lớn lên thanh khoản công ty con",
-          "Kiểm tra chỉ số LCR và tỷ lệ nguồn vốn ngắn hạn cho vay trung dài hạn sau khi rút tiền mặt."
-        ],
-        [
-          "Rủi ro tín dụng tiêu dùng",
-          "Theo dõi sát sao Roll Rate từ nhóm nợ tiêu dùng chuẩn sang nợ quá hạn để dự báo chi phí tín dụng."
-        ]
-      ],
-      "practice_questions": [
-        {
-          "q": "Việc HD SAISON chi trả cổ tức tiền mặt tỷ lệ 55% ảnh hưởng như thế nào đến hệ số CAR hợp nhất của HDBank?",
-          "a": "Phân tích dòng tiền thực thu từ 75% phần vốn góp, đồng thời đánh giá sự thay đổi trong cấu trúc RWA (Tài sản có rủi ro) khi công ty con chuyển đổi mô hình pháp lý."
-        }
-      ],
-      "terms": [
-        "Cổ tức tiền mặt",
-        "Công ty cổ phần",
-        "CAR hợp nhất",
-        "Vốn điều lệ"
-      ]
-    },
-    {
-      "id": "deposit-interest-rate-high-2027",
-      "category": "liquidity",
+      "id": "story-01",
+      "category": "nim",
       "tag": "Lãi suất huy động",
-      "date": "31/12/2026",
+      "date": "01/01/2027",
       "source_name": "CafeF",
-      "source_url": "https://cafef.vn/ngay-31-12-gui-duoi-100-trieu-dong-12-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261231143842348.chn",
+      "source_url": "https://cafef.vn/ngay-1-1-gui-duoi-100-trieu-dong-9-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188270101172619242.chn",
+      "media_type": "image",
+      "svg_key": "nim_squeeze",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/2025-gui-tien-ky-han-ngan-tang-them-lai-suat-412-1798798779450585726147-1798798978238-17987989796151080915981-48-0-676-1200-crop-17987990137521364497363.jpg",
+      "media_badge": "NIM & Huy động",
+      "caption": "Lãi suất tiền gửi kỳ hạn 9 tháng tại các ngân hàng thương mại đầu năm 2027.",
+      "title": "Ngày 1/1, gửi dưới 100 triệu đồng 9 tháng tại hệ thống ngân hàng nhận được bao nhiêu tiền lãi?",
+      "summary": "Với khoản tiền gửi 90 triệu đồng trong ngày đầu tiên của năm 2027, khách hàng có thể nhận hơn 4,7 triệu đồng tiền lãi sau 9 tháng. Có 16 ngân hàng niêm yết lãi suất từ 6%/năm trở lên tại kỳ hạn này.",
+      "verified_facts": [
+        "Khoản tiền gửi giả định: 90 triệu đồng.",
+        "Kỳ hạn gửi: 9 tháng.",
+        "Tiền lãi nhận được sau 9 tháng: hơn 4,7 triệu đồng.",
+        "Số lượng ngân hàng niêm yết lãi suất từ 6%/năm trở lên ở kỳ hạn 9 tháng: 16 ngân hàng."
+      ],
+      "causal_chain": [
+        [
+          "Lãi suất huy động kỳ hạn trung hạn duy trì mức cao (từ 6%/năm)",
+          "Chi phí vốn đầu vào (Cost of Funds) của ngân hàng tăng lên"
+        ],
+        [
+          "Chi phí vốn tăng",
+          "Áp lực ép biên độ lãi gộp (NIM) nếu lãi suất cho vay đầu ra không thể điều chỉnh tăng tương ứng"
+        ],
+        [
+          "NIM bị thu hẹp",
+          "Ngân hàng buộc phải tối ưu hóa danh mục tài sản sinh lời và dịch chuyển sang phân khúc cho vay có tỷ suất sinh lợi cao hơn"
+        ],
+        [
+          "Dịch chuyển phân khúc cho vay",
+          "Rủi ro tín dụng tiềm ẩn trong danh mục (Credit Risk) có xu hướng gia tăng đòi hỏi trích lập dự phòng lớn hơn"
+        ]
+      ],
+      "ai_caveat": "Mô hình giả định rằng lãi suất cho vay đầu ra giữ nguyên. Nếu cầu tín dụng toàn nền kinh tế phục hồi mạnh mẽ, ngân hàng có thể chuyển dịch chi phí vốn sang khách hàng vay, giúp bảo vệ NIM tốt hơn dự báo.",
+      "risk_analytics": [
+        [
+          "Chi phí vốn bình quân (COF)",
+          "Theo dõi tỷ trọng tiền gửi có kỳ hạn lãi suất cao trong tổng nguồn vốn huy động"
+        ],
+        [
+          "Biên lãi ròng (NIM)",
+          "Đánh giá độ nhạy của thu nhập lãi thuần trước biến động lãi suất thị trường 1 qua phương pháp Gap Analysis"
+        ],
+        [
+          "Rủi ro tái cấp vốn (Refinancing Risk)",
+          "Kiểm tra kỳ đáo hạn bình quân của các khoản tiền gửi trung hạn"
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "Khi 16 ngân hàng đồng loạt đẩy lãi suất huy động kỳ hạn 9 tháng lên trên 6%/năm, cấu trúc bảng cân đối kế toán chịu áp lực gì về mặt thanh khoản và thu nhập?",
+          "a": "Phân tích sự dịch chuyển giữa CASA sang tiền gửi có kỳ hạn, từ đó tính toán tác động trực tiếp làm tăng chi phí vốn bình quân (COF) và nguy cơ xói mòn NIM nếu tài sản sinh lời không tái định giá kịp thời."
+        }
+      ],
+      "terms": [
+        "NIM",
+        "Cost of Funds",
+        "Gap Analysis",
+        "Refinancing Risk"
+      ]
+    },
+    {
+      "id": "story-02",
+      "category": "policy",
+      "tag": "Quy định Ngân hàng",
+      "date": "01/01/2027",
+      "source_name": "CafeF",
+      "source_url": "https://cafef.vn/tu-nam-2027-thay-doi-tieu-chi-xac-dinh-ngan-hang-quy-mo-lon-188270101163655425.chn",
+      "media_type": "image",
+      "svg_key": "policy_2027",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798796205169-17987962059831142905552.jpg",
+      "media_badge": "Chính sách NHNN",
+      "caption": "Ngân hàng Nhà nước thay đổi tiêu chí xác định ngân hàng quy mô lớn từ năm 2027.",
+      "title": "Từ năm 2027, thay đổi tiêu chí xác định ngân hàng quy mô lớn",
+      "summary": "Ngân hàng Nhà nước nâng ngưỡng tổng tài sản bình quân để xác định ngân hàng thương mại có quy mô lớn từ 300.000 tỷ đồng lên 500.000 tỷ đồng, áp dụng từ năm xếp hạng 2027.",
+      "verified_facts": [
+        "Ngưỡng tổng tài sản bình quân cũ: 300.000 tỷ đồng.",
+        "Ngưỡng tổng tài sản bình quân mới: 500.000 tỷ đồng.",
+        "Thời điểm áp dụng: Từ năm xếp hạng 2027."
+      ],
+      "causal_chain": [
+        [
+          "Nâng ngưỡng tổng tài sản lên 500.000 tỷ đồng",
+          "Một số ngân hàng trung bình-lớn trước đây nay nằm ở nhóm quy mô tiêu chuẩn"
+        ],
+        [
+          "Thay đổi phân nhóm quy mô ngân hàng",
+          "Mức độ tuân thủ và các tiêu chuẩn giám sát an toàn vĩ mô (Macroprudential) được điều chỉnh phù hợp với khẩu vị rủi ro mới"
+        ],
+        [
+          "Điều chỉnh tiêu chuẩn giám sát",
+          "Tác động đến chiến lược tăng trưởng tài sản, quản trị vốn tự có (CAR) và hệ số RWA của các nhà băng tiệm cận ngưỡng"
+        ],
+        [
+          "Tái định hình chiến lược vốn",
+          "Thúc đẩy các ngân hàng tăng cường phát hành trái phiếu cấp 2 hoặc gọi vốn cổ phần để củng cố bộ đệm vốn"
+        ]
+      ],
+      "ai_caveat": "Giả thuyết rằng việc nâng ngưỡng tài sản giúp giảm áp lực tuân thủ cho các ngân hàng vừa và nhỏ. Điều kiện thay đổi nếu NHNN áp dụng thêm các chỉ tiêu biên về tỷ lệ an toàn vốn độc lập khắt khe hơn đối với nhóm này.",
+      "risk_analytics": [
+        [
+          "Tỷ lệ an toàn vốn (CAR)",
+          "Đo lường mức độ đủ vốn theo Basel II/III sau khi phân loại lại quy mô"
+        ],
+        [
+          "Tài sản có rủi ro (RWA)",
+          "Kiểm toán lại cơ cấu tài sản nội và ngoại bảng để tối ưu hóa hệ số rủi ro"
+        ],
+        [
+          "Vốn cấp 1 và Cấp 2",
+          "Đánh giá khả năng huy động công cụ nợ thứ cấp để duy trì bộ đệm vốn"
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "Việc nâng ngưỡng xác định ngân hàng quy mô lớn từ 300.000 tỷ lên 500.000 tỷ đồng tác động như thế nào đến cách tính toán RWA và chiến lược quản trị vốn của các ngân hàng tầm trung?",
+          "a": "Phân tích tác động phân loại xếp hạng, yêu cầu tuân thủ tỷ lệ an toàn vốn tối thiểu và nhu cầu bổ sung vốn cấp 2 để duy trì không gian tăng trưởng tín dụng."
+        }
+      ],
+      "terms": [
+        "CAR",
+        "RWA",
+        "Macroprudential",
+        "Vốn Cấp 2"
+      ]
+    },
+    {
+      "id": "story-03",
+      "category": "liquidity",
+      "tag": "Thanh khoản & Tết",
+      "date": "01/01/2027",
+      "source_name": "CafeF",
+      "source_url": "https://cafef.vn/ngan-hang-nha-nuoc-co-chi-dao-nong-toi-cac-ngan-hang-dip-cuoi-nam-va-tet-nguyen-dan-188270101141520832.chn",
       "media_type": "image",
       "svg_key": "generic_macro",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/31/avatar1798702576622-1798702576860227955322.png",
-      "media_badge": "Thị trường",
-      "caption": "Biến động lãi suất tiền gửi kỳ hạn 12 tháng tại các ngân hàng cuối năm 2026.",
-      "title": "Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
-      "summary": "Với khoản tiền gửi tiết kiệm kỳ hạn 12 tháng, khách hàng có thể được hưởng lãi suất lên tới 7%/năm. Trong đó, 20 ngân hàng đang niêm yết lãi suất từ 6%/năm trở lên, bao gồm cả những ngân hàng có quy mô lớn nhất hệ thống.",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798787659143-1798787659471339000054.jpeg",
+      "media_badge": "Thanh khoản hệ thống",
+      "caption": "Ngân hàng Nhà nước chỉ đạo ứng phó thanh khoản và an toàn thanh toán dịp Tết Nguyên đán 2027.",
+      "title": "Ngân hàng Nhà nước có chỉ đạo nóng tới các ngân hàng dịp cuối năm và Tết Nguyên đán",
+      "summary": "Ngân hàng Nhà nước yêu cầu các ngân hàng chủ động phương án ứng phó khi nhu cầu giao dịch tăng đột biến dịp Tết Nguyên đán 2027, chuẩn bị đầy đủ tiền mặt, kịp thời tiếp quỹ ATM và siết chặt các biện pháp phòng, chống gian lận, lừa đảo trong hoạt động thanh toán.",
       "verified_facts": [
-        "Lãi suất tiền gửi tiết kiệm kỳ hạn 12 tháng đạt mức lên tới 7%/năm.",
-        "Có 20 ngân hàng đang niêm yết lãi suất từ 6%/năm trở lên bao gồm cả các ngân hàng quy mô lớn.",
-        "Thời điểm khảo sát là ngày 31/12/2026."
+        "Sự kiện: Chỉ đạo của NHNN dịp cuối năm và Tết Nguyên đán 2027.",
+        "Yêu cầu cốt lõi: Chủ động ứng phó nhu cầu giao dịch tăng đột biến, chuẩn bị tiền mặt, tiếp quỹ ATM, phòng chống gian lận thanh toán."
       ],
       "causal_chain": [
         [
-          "Nhu cầu tín dụng cuối năm tăng cao",
-          "Các ngân hàng đẩy mạnh huy động vốn để đáp ứng chỉ tiêu tăng trưởng."
+          "Nhu cầu tiền mặt và giao dịch thanh toán tăng vọt dịp Tết Nguyên đán 2027",
+          "Áp lực rút tiền mặt khỏi hệ thống ngân hàng làm suy giảm tạm thời tỷ lệ dự trữ thanh khoản"
         ],
         [
-          "Cạnh tranh lãi suất huy động kỳ hạn 12 tháng lên tới 7%/năm",
-          "Chi phí vốn (COF) của hệ thống ngân hàng chịu áp lực tăng."
+          "Sụt giảm thanh khoản ngắn hạn",
+          "Ngân hàng phải kích hoạt kịch bản quản 3 dòng phòng thủ thanh khoản và dự trù quỹ tiền mặt tại các ATM"
         ],
         [
-          "COF tăng cao",
-          "Gây áp lực thu hẹp biên lãi ròng (NIM) nếu lãi suất đầu ra không được điều chỉnh tương ứng."
+          "Triển khai tiếp quỹ và vận hành hệ thống thông suốt",
+          "Đảm bảo chỉ số LCR (Liquidity Coverage Ratio) và NSFR nằm trong giới hạn an toàn quy định"
+        ],
+        [
+          "Kiểm soát rủi ro vận hành và gian lận",
+          "Giảm thiểu tổn thất tài chính ngoài dự kiến và duy trì uy tín thương hiệu ngân hàng"
         ]
       ],
-      "ai_caveat": "Giả thuyết phân tích cho rằng mức lãi suất 7%/năm phản ánh sự cạnh tranh thanh khoản cục bộ; điều kiện thị trường thay đổi nếu NHNN can thiệp thị trường mở (OMT) hoặc cầu tín dụng đầu năm hạ nhiệt.",
+      "ai_caveat": "Giả thuyết rằng lượng tiền mặt rút ra sẽ quay lại hệ thống nhanh chóng sau kỳ nghỉ. Điều kiện thay đổi nếu tâm lý găm giữ tiền mặt kéo dài gây căng thẳng thanh khoản liên ngân hàng.",
       "risk_analytics": [
         [
-          "Rủi ro chi phí vốn (COF Risk)",
-          "Theo dõi biến động NIM qua từng quý của nhóm ngân hàng thương mại cổ phần."
+          "Tỷ lệ đảm bảo khả năng chi trả (LCR)",
+          "Đo lường dòng tiền ròng trong kịch bản căng thẳng 30 ngày"
         ],
         [
-          "Quản失 ALM (Asset Liability Management)",
-          "Kiểm tra độ chênh lệch kỳ hạn giữa tài sản sinh lãi và nguồn vốn huy động."
+          "Rủi ro vận hành (Operational Risk)",
+          "Kiểm tra sự cố kỹ thuật hệ thống ATM và lỗi đường truyền giao dịch điện tử"
+        ],
+        [
+          "Rủi ro gian lận thanh toán (Fraud Risk)",
+          "Đánh giá hiệu quả các lớp bảo mật sinh trắc học và AI chống lừa đảo"
         ]
       ],
       "practice_questions": [
         {
-          "q": "Lãi suất huy động kỳ hạn 12 tháng chạm mức 7%/năm tác động ra sao đến chiến lược định giá khoản vay mới của ngân hàng?",
-          "a": "Phân tích công thức định giá dựa trên chi phí biên (Marginal Cost of Funds) cộng thêm biên độ rủi ro tín dụng và chi phí hoạt động."
+          "q": "Làm thế nào để bộ phận ALM định lượng chính xác nhu cầu rút tiền mặt đột biến trong tuần cao điểm cận Tết Nguyên đán mà không làm lãng phí chi phí cơ hội của nguồn vốn nhàn rỗi?",
+          "a": "Áp dụng mô hình dự báo dòng tiền dựa trên dữ liệu lịch sử nhiều năm kết hợp phân tích chỉ số LCR và hạn mức thanh khoản nội bộ."
         }
       ],
       "terms": [
-        "Lãi suất huy động",
-        "COF",
-        "NIM",
-        "ALM"
+        "LCR",
+        "Operational Risk",
+        "ALM",
+        "Fraud Risk"
       ]
     },
     {
-      "id": "fed-inflation-rate-hike-2027",
-      "category": "policy",
-      "tag": "Chính sách tiền tệ Fed",
-      "date": "31/12/2026",
-      "source_name": "VnEconomy",
-      "source_url": "https://vneconomy.vn/gioi-chuc-fed-lo-ngai-ve-lam-phat-du-bao-lai-suat-tiep-tuc-tang.htm",
-      "media_type": "svg",
-      "svg_key": "policy_2027",
-      "image_url": "",
-      "media_badge": "Quốc tế",
-      "caption": "Giới chức Fed lo ngại lạm phát và dự báo lãi suất tiếp tục tăng.",
-      "title": "Giới chức Fed lo ngại về lạm phát, dự báo lãi suất tiếp tục tăng",
-      "summary": "Một số ý kiến được đưa ra trong cuộc họp thậm chí còn gợi ý Fed có thể phải tăng lãi suất với bước nhảy lớn hơn...",
-      "verified_facts": [
-        "Giới chức Fed bày tỏ lo ngại về lạm phát.",
-        "Biên bản cuộc họp gợi ý khả năng lãi suất có thể tiếp tục tăng, thậm chí với bước nhảy lớn hơn."
-      ],
-      "causal_chain": [
-        [
-          "Lạm phát duy trì ở mức đáng lo ngại",
-          "Buộc Cục Dự trữ Liên bang Mỹ (Fed) phát tín hiệu thắt chặt tiền tệ."
-        ],
-        [
-          "Dự báo lãi suất tiếp tục tăng hoặc duy trì ở mức cao lâu hơn",
-          "Làm tăng sức ép lên tỷ giá USD/VND và thị trường ngoại hối toàn cầu."
-        ],
-        [
-          "Đồng USD mạnh lên",
-          "Tạo áp lực trả nợ ngoại tệ và chi phí nhập khẩu nguyên nhiên vật liệu."
-        ]
-      ],
-      "ai_caveat": "Giả thuyết phân tích dựa trên biên bản cuộc họp Fed; điều kiện thay đổi nếu các dữ liệu việc làm và chỉ số CPI sắp tới thấp hơn kỳ vọng.",
-      "risk_analytics": [
-        [
-          "Rủi ro tỷ giá và ngoại hối",
-          "Đánh giá trạng thái ngoại tệ mở (Open Foreign Exchange Position) của các ngân hàng."
-        ],
-        [
-          "Rủi ro chi phí vốn ngoại tệ",
-          "Kiểm tra chi phí huy động vốn USD qua các công cụ phái sinh FX Swap."
-        ]
-      ],
-      "practice_questions": [
-        {
-          "q": "Lãi suất Fed duy trì ở mức cao ảnh hưởng thế nào đến thanh khoản ngoại tệ và chi phí vay vốn quốc tế của ngân hàng Việt Nam?",
-          "a": "Phân tích qua kênh thị trường tiền tệ liên ngân hàng, chi phí giao dịch FX Swap và các khoản vay hợp vốn nước ngoài."
-        }
-      ],
-      "terms": [
-        "Fed",
-        "Lạm phát",
-        "FX Swap",
-        "Trạng thái ngoại tệ"
-      ]
-    },
-    {
-      "id": "gold-price-usd-rally-2027",
+      "id": "story-04",
       "category": "liquidity",
-      "tag": "Thị trường Vàng & USD",
-      "date": "31/12/2026",
-      "source_name": "VnEconomy",
-      "source_url": "https://vneconomy.vn/vang-tiep-tuc-truot-gia-sau-bien-ban-cuoc-hop-fed-usd-khong-ngung-tang.htm",
-      "media_type": "svg",
-      "svg_key": "fx_swap",
-      "image_url": "",
-      "media_badge": "Thị trường",
-      "caption": "Vàng trượt giá dưới sức ép USD mạnh lên sau biên bản cuộc họp Fed.",
-      "title": "Vàng tiếp tục trượt giá sau biên bản cuộc họp Fed, USD không ngừng tăng",
-      "summary": "Giá vàng thế giới đi xuống trong phiên giao dịch ngày thứ Tư (30/12), thoái lui gần hơn về ngưỡng 3.500 USD/oz, dưới sức ép từ đồng USD tăng giá và triển vọng lãi suất cao hơn lâu hơn...",
+      "tag": "Dòng vốn CASA",
+      "date": "01/01/2027",
+      "source_name": "CafeF",
+      "source_url": "https://cafef.vn/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-cac-ngan-hang-lam-gi-de-giu-chan-dong-von-gia-re-188270101130647497.chn",
+      "media_type": "image",
+      "svg_key": "generic_macro",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798783566271-1798783567336411345274.png",
+      "media_badge": "Dòng vốn giá rẻ",
+      "caption": "Thách thức giữ chân dòng vốn CASA của các ngân hàng thương mại đầu năm 2027.",
+      "title": "Người dân bớt để tiền trong tài khoản thanh toán: Các ngân hàng làm gì để giữ chân dòng vốn giá rẻ?",
+      "summary": "Trong bối cảnh lãi suất huy động khó giảm sâu, các nhà băng đối mặt thách thức giữ chân dòng vốn giá rẻ.",
       "verified_facts": [
-        "Giá vàng thế giới đi xuống trong phiên giao dịch ngày 30/12/2026.",
-        "Giá vàng thoái lui gần ngưỡng 3.500 USD/oz.",
-        "Đồng USD tăng giá dưới sức ép triển vọng lãi suất cao hơn lâu hơn."
+        "Xu hướng thị trường: Người dân giảm tỷ trọng tiền gửi trong tài khoản thanh toán (CASA).",
+        "Thách thức: Lãi suất huy động khó giảm sâu, tạo áp lực lớn lên việc duy trì nguồn vốn giá rẻ cho ngân hàng."
       ],
       "causal_chain": [
         [
-          "Biên bản họp Fed cho tín hiệu lãi suất cao",
-          "Làm tăng lợi suất trái phiếu kho bạc Mỹ và sức hấp dẫn của đồng USD."
+          "Người dân rút bớt tiền khỏi tài khoản thanh toán (suy giảm CASA)",
+          "Tỷ trọng nguồn vốn giá rẻ trong tổng huy động sụt giảm"
         ],
         [
-          "Đồng USD không ngừng tăng giá",
-          "Gây áp lực trực tiếp làm vàng thế giới trượt giá về gần ngưỡng 3.500 USD/oz."
+          "Tỷ trọng CASA giảm",
+          "Chi phí vốn bình quân (Cost of Funds) tăng mạnh do phải bù đắp bằng tiền gửi có kỳ hạn lãi suất cao hơn"
         ],
         [
-          "Biến động giá vàng và USD mạnh",
-          "Làm thay đổi dòng vốn đầu tư toàn cầu và tâm lý nắm giữ tài sản trú ẩn."
+          "Chi phí vốn tăng cao",
+          "Tác động tiêu cực trực tiếp làm thu hẹp biên độ lãi ròng (NIM) của ngân hàng"
+        ],
+        [
+          "Sức ép lên NIM",
+          "Buộc ngân hàng phải đẩy mạnh hệ sinh thái số, dịch vụ thanh toán để giữ chân số dư tiền gửi không kỳ hạn của khách hàng"
         ]
       ],
-      "ai_caveat": "Giả thuyết phân tích dựa trên phản ứng tức thời của thị trường kim loại quý; điều kiện thay đổi nếu có rủi ro địa chính trị bất ngờ xảy ra.",
+      "ai_caveat": "Giả thuyết rằng việc phát triển hệ sinh thái số có thể bù đắp hoàn toàn sự sụt giảm CASA. Điều kiện thay đổi nếu các kênh đầu tư thay thế (chứng khoán, bất động sản, vàng) hút dòng tiền nhàn rỗi mạnh mẽ hơn.",
       "risk_analytics": [
         [
-          "Rủi ro thị trường (Market Risk)",
-          "Đo lường mức độ biến động giá trị tài sản gắn liền với kim loại quý và ngoại tệ."
+          "Tỷ lệ CASA",
+          "Theo dõi biến động số dư tiền gửi không kỳ hạn so với tổng huy động theo tháng"
         ],
         [
-          "Rủi ro thanh khoản tài sản",
-          "Đánh giá tác động dòng tiền đầu cơ rút khỏi thị trường vàng."
+          "Chi phí huy động vốn (COF)",
+          "Đánh giá độ nhạy của chi phí vốn trước sự dịch chuyển của CASA"
+        ],
+        [
+          "Tỷ lệ LDR (Loan-to-Deposit Ratio)",
+          "Kiểm soát khả năng cân đối giữa cho vay và nguồn vốn huy động thực tế"
         ]
       ],
       "practice_questions": [
         {
-          "q": "Biến động mạnh của giá vàng và tỷ giá USD ảnh hưởng như thế nào đến danh mục tài sản nắm giữ của các tổ chức tín dụng?",
-          "a": "Phân tích qua yêu cầu tuân thủ trạng thái ngoại tệ và các giới hạn rủi ro thị trường theo quy định của NHNN."
+          "q": "Khi tỷ lệ CASA liên tục sụt giảm, chiến lược quản trị rủi ro thanh khoản cấu trúc của ngân hàng cần điều chỉnh các giả định dòng ra nào trong mô hình LCR và NSFR?",
+          "a": "Điều chỉnh tăng hệ số dòng ra giả định đối với tiền gửi không kỳ hạn có tính biến động cao và thiết lập phương án dự phòng thanh khoản thay thế."
         }
       ],
       "terms": [
-        "USD Index",
-        "Giá vàng",
-        "Rủi ro thị trường",
-        "Trạng thái ngoại tệ"
+        "CASA",
+        "Cost of Funds",
+        "LDR",
+        "NSFR"
+      ]
+    },
+    {
+      "id": "story-05",
+      "category": "policy",
+      "tag": "Thị trường Ngoại hối",
+      "date": "01/01/2027",
+      "source_name": "VnEconomy",
+      "source_url": "https://vneconomy.vn/gia-vang-va-usd-dong-loat-tang-manh-trong-phien-cuoi-nam-2026.htm",
+      "media_type": "image",
+      "svg_key": "fx_swap",
+      "image_url": "https://premedia.vneconomy.vn/files/uploads/2027/01/01/71278216175b4b3eb2dcabc88852be9a-148297.png?w=1200&h=630&mode=crop",
+      "media_badge": "Vĩ mô & Ngoại hối",
+      "caption": "Giá vàng và USD tăng mạnh trong phiên giao dịch cuối năm 2026 dưới áp lực lãi suất cao.",
+      "title": "Giá vàng và USD đồng loạt tăng mạnh trong phiên cuối năm 2026",
+      "summary": "Giá vàng thế giới tăng mạnh trong phiên giao dịch ngày thứ Năm (31/12), nhưng hoàn tất năm giảm mạnh nhất trong 13 năm trở lại đây dưới áp lực từ triển vọng lãi suất cao hơn lâu hơn và xu hướng tăng của USD...",
+      "verified_facts": [
+        "Thời điểm ghi nhận: Phiên giao dịch ngày thứ Năm (31/12/2026).",
+        "Diễn biến: Giá vàng thế giới tăng mạnh trong phiên cuối năm nhưng hoàn tất năm giảm mạnh nhất trong 13 năm.",
+        "Nguyên nhân vĩ mô: Áp lực từ triển vọng lãi suất cao hơn lâu hơn và xu hướng tăng của USD."
+      ],
+      "causal_chain": [
+        [
+          "Triển vọng lãi suất toàn cầu duy trì ở mức cao kéo dài và USD mạnh lên",
+          "Gia tăng áp lực tỷ giá ngoại tệ và chi phíhedging ngoại hối trong nền kinh tế"
+        ],
+        [
+          "Áp lực tỷ giá và biến động USD",
+          "Tác động đến chi phí nhập khẩu nguyên nhiên vật liệu và nghĩa vụ trả nợ nước ngoài của doanh nghiệp"
+        ],
+        [
+          "Doanh nghiệp gặp khó khăn chi phí ngoại tệ",
+          "Rủi ro tín dụng (Credit Risk) đối với các khoản vay ngoại tệ của ngân hàng gia tăng"
+        ],
+        [
+          "Gia tăng rủi ro tín dụng và ngoại bảng",
+          "Ngân hàng phải tăng cường trích lập dự phòng và quản lý chặt trạng thái ngoại tệ mở (Open Currency Position)"
+        ]
+      ],
+      "ai_caveat": "Giả thuyết rằng đà tăng của USD chỉ mang tính ngắn hạn cuối năm. Điều kiện thay đổi nếu các ngân hàng trung ương lớn neo lãi suất cao xuyên suốt năm 2027, làm gia tăng rủi ro lây lan sang thị trường ngoại hối nội địa.",
+      "risk_analytics": [
+        [
+          "Trạng thái ngoại tệ mở (Open Position)",
+          "Giới hạn tỷ lệ trạng thái ngoại tệ so với vốn tự có theo quy định NHNN"
+        ],
+        [
+          "Rủi ro tỷ giá đối với người vay",
+          "Kiểm tra sức chịu đựng (Stress Test) danh mục cho vay ngoại tệ khi VND giảm giá"
+        ],
+        [
+          "Rủi ro thanh khoản ngoại tệ",
+          "Đánh giá khả năng đáp ứng nghĩa vụ thanh toán ngoại tệ ngắn hạn qua Swap và hợp đồng kỳ hạn"
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "Khi đồng USD duy trì xu hướng tăng mạnh dưới áp lực lãi suất cao, các ngân hàng thương mại cần thực hiện các biện pháp kiểm soát rủi ro thị trường nào đối với danh mục trạng thái ngoại tệ và các khoản cho vay ngoại tệ?",
+          "a": "Phân tích công cụ kiểm tra sức chịu đựng (Stress Testing) đối với biến động tỷ giá, rủi ro tín dụng của khách hàng vay ngoại tệ không có nguồn thu ngoại tệ tự nhiên và việc quản lý trạng thái ngoại tệ mở."
+        }
+      ],
+      "terms": [
+        "Open Currency Position",
+        "Stress Test",
+        "Hedging",
+        "Credit Risk"
       ]
     }
   ]
