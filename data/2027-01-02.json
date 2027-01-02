@@ -1,70 +1,200 @@
 {
   "date": "2027-01-02",
   "display_date": "02/01/2027",
-  "edition": "Bản tin Risk Analytics FinScope",
+  "edition": "Bản tin FinScope Chuyên sâu Risk Analytics",
   "stories": [
     {
       "id": "story-01",
       "category": "nim",
       "tag": "Lãi suất tiền gửi",
-      "date": "01/01/2027",
+      "date": "02/01/2027",
       "source_name": "CafeF",
-      "source_url": "https://cafef.vn/lai-suat-tiet-kiem-ngay-1-1-tai-acb-shb-lpbank-bidv-vietcombank,...-gui-online-500-trieu-tien-lai-chenh-bao-nhieu-so-voi-gui-tai-quay-18827010121512496.chn",
+      "source_url": "https://cafef.vn/lai-suat-ngay-2-1-tai-mb-vpbank-techcombank-agribank-bidv-vietcombank-vietinbank-sacombank-shb-hdbank-acb-18827010216285626.chn",
       "media_type": "image",
-      "svg_key": "nim_squeeze",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798815073662-1798815073940588579457.png",
-      "media_badge": "Lãi suất tiết kiệm",
-      "caption": "Khảo sát chênh lệch lãi suất huy động online và tại quầy ngày 1/1/2027",
-      "title": "Lãi suất tiết kiệm ngày 1/1 tại ACB, SHB, LPBank, BIDV, Vietcombank,...: Gửi online 500 triệu, tiền lãi chênh bao nhiêu so với gửi tại quầy?",
-      "summary": "Khảo sát ngày đầu năm 2027 cho thấy có sự chênh lệch lãi suất giữa 2 kênh tiền gửi của các ngân hàng TMCP.",
+      "svg_key": "generic_macro",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/2/avatar1798882021461-1798882022441669483805.jpg",
+      "media_badge": "Lãi suất 2027",
+      "caption": "Thị trường tiền gửi đầu năm 2027 ghi nhận sự phân hóa đáng kể",
+      "title": "Lãi suất ngày 2/1 tại MB, VPBank, Techcombank, Agribank, BIDV, Vietcombank, VietinBank, Sacombank, SHB, HDBank, ACB...",
+      "summary": "Thị trường tiền gửi đầu năm 2027 ghi nhận sự phân hóa đáng kể về lãi suất giữa các ngân hàng cũng như giữa các kỳ hạn gửi tiền.",
       "verified_facts": [
-        "Khảo sát thực hiện vào ngày đầu năm 2027 (1/1/2027)",
-        "Ghi nhận mức chênh lệch lãi suất giữa kênh gửi online và gửi tại quầy tại các ngân hàng TMCP như ACB, SHB, LPBank, BIDV, Vietcombank"
+        "Thị trường tiền gửi ghi nhận sự phân hóa đáng kể về lãi suất giữa các ngân hàng và kỳ hạn vào ngày 2/1/2027."
       ],
       "causal_chain": [
         [
-          "Khuyến khích kênh số",
-          "Ngân hàng đẩy lãi suất online cao hơn tại quầy để tối ưu hóa chi phí vận hành chi nhánh"
+          "Cạnh tranh huy động",
+          "Các ngân hàng điều chỉnh phân hóa lãi suất để thu hút dòng tiền đầu năm"
         ],
-        [
-          "Dịch chuyển cơ cấu nguồn vốn",
-          "Khách hàng dồn về kênh online làm tăng tỷ trọng CASA số hoặc tiền gửi có kỳ hạn số giá rẻ hơn chi phí nhân sự"
-        ],
-        [
-          "Tối ưu COF (Cost of Funds)",
-          "Giúp ngân hàng kìm hãm chi phí vốn đầu vào trong bối cảnh cạnh tranh huy động gay gắt"
-        ],
-        [
-          "Bảo vệ NIM",
-          "Hạn chế áp lực suy giảm biên lãi gộp khi mặt bằng lãi suất đầu ra chưa thể tăng tương ứng"
-        ]
-      ],
-      "ai_caveat": "Chính sách ưu đãi lãi suất online có thể tạo rủi ro tập trung dòng tiền ngắn hạn vào các ứng dụng số, dễ bị rút nhanh nếu xuất hiện cú sốc thanh khoản hệ thống.",
-      "risk_analytics": [
         [
           "Chi phí vốn (COF)",
-          "Theo dõi tỷ trọng tiền gửi online so với tổng huy động và biến động chi phí lãi phải trả"
+          "COF tăng hoặc phân hóa tùy thuộc vào tỷ trọng CASA và kỳ hạn huy động"
         ],
         [
-          "Rủi ro thanh khoản số",
-          "Đánh giá tốc độ rút tiền qua kênh điện tử (Digital Run) thông qua chỉ số LCR thời gian thực"
+          "Biên lãi ròng (NIM)",
+          "NIM chịu áp lực nén nếu lãi suất đầu vào tăng nhanh hơn đầu ra"
+        ],
+        [
+          "Quản trị ALM",
+          "Ngân hàng phải cân đối kỳ hạn tài sản và nợ phải trả để quản trị rủi ro thanh khoản"
+        ]
+      ],
+      "ai_caveat": "Sự phân hóa lãi suất đầu năm có thể chỉ mang tính chiến lược ngắn hạn để cân đối thanh khoản cấu trúc, điều kiện kinh tế vĩ mô và tăng trưởng tín dụng thực tế sẽ quyết định xu hướng tiếp theo.",
+      "risk_analytics": [
+        [
+          "Rủi ro lãi suất (IRRBB)",
+          "Đánh giá qua khoảng trống nhạy cảm lãi suất giữa tài sản và nguồn vốn"
+        ],
+        [
+          "Rủi ro chi phí vốn",
+          "Kiểm chứng qua tỷ lệ thay đổi CASA và chi phí huy động bình quân gia quyền"
+        ],
+        [
+          "Rủi ro thanh khoản (LCR/NSFR)",
+          "Theo dõi dòng tiền ngắn hạn và cấu trúc nguồn vốn ổn định dài hạn"
         ]
       ],
       "practice_questions": [
         {
-          "q": "Việc đẩy mạnh lãi suất kênh online ảnh hưởng thế nào đến cơ cấu chi phí hoạt động (CIR) và NIM của ngân hàng thương mại?",
-          "a": "Phân tích sự đánh đổi giữa việc tiết giảm chi phí nhân sự mạng lưới quầy (giảm CIR) với việc gia tăng chi phí lãi phải trả do lãi suất online hấp dẫn (tác động đến NIM)."
+          "q": "Lãi suất đầu vào phân hóa giữa các ngân hàng ảnh hưởng thế nào đến chỉ số NIM và chiến lược định giá khoản vay mới?",
+          "a": "Phân tích cấu trúc chi phí vốn biên (marginal cost of funds) của từng nhóm ngân hàng TMCP lớn và TMCP quy mô nhỏ."
         }
       ],
       "terms": [
         "Cost of Funds (COF)",
         "NIM",
-        "Digital Run",
-        "CASA"
+        "ALM",
+        "IRRBB"
       ]
     },
     {
       "id": "story-02",
+      "category": "policy",
+      "tag": "Thị trường vàng & Fed",
+      "date": "02/01/2027",
+      "source_name": "CafeF",
+      "source_url": "https://cafef.vn/gia-vang-se-dao-chieu-tang-hay-tiep-tuc-giam-sau-trong-nam-2027-188270102123912216.chn",
+      "media_type": "image",
+      "svg_key": "fx_swap",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/2/avatar1798868324195-1798868324948233317920.png",
+      "media_badge": "Vĩ mô quốc tế",
+      "caption": "Giá vàng bước vào năm 2027 với kỳ vọng phục hồi xoay quanh biến số lãi suất Fed",
+      "title": "Giá vàng sẽ đảo chiều tăng hay tiếp tục giảm sâu trong năm 2027?",
+      "summary": "Sau một năm đi từ đỉnh kỷ lục gần 5.600 USD/ounce xuống quanh 3.580 USD/ounce, giá vàng bước vào 2027 với kỳ vọng phục hồi từ phần lớn ngân hàng đầu tư lớn. Tuy vậy, mức dự báo giữa các tổ chức chênh nhau khá xa và gần như đều xoay quanh một biến số: lãi suất của Fed.",
+      "verified_facts": [
+        "Giá vàng đi từ đỉnh kỷ lục gần 5.600 USD/ounce xuống quanh 3.580 USD/ounce trước khi bước vào năm 2027.",
+        "Phần lớn ngân hàng đầu tư dự báo giá vàng phục hồi trong năm 2027 dựa trên biến số lãi suất của Fed."
+      ],
+      "causal_chain": [
+        [
+          "Chính sách tiền tệ Fed",
+          "Định hướng mức lãi suất USD toàn cầu"
+        ],
+        [
+          "Lợi suất thực (Real Yield)",
+          "Biến động ngược chiều với giá vàng khi chi phí cơ hội nắm giữ vàng thay đổi"
+        ],
+        [
+          "Tâm lý thị trường tài chính",
+          "Dòng vốn đầu tư dịch chuyển giữa các loại tài sản trú ẩn và sinh lời"
+        ],
+        [
+          "Rủi ro ngoại hối & vĩ mô",
+          "Tác động gián tiếp đến tỷ giá trong nước và thanh khoản hệ thống"
+        ]
+      ],
+      "ai_caveat": "Dự báo giá vàng phụ thuộc lớn vào dữ liệu lạm phát Mỹ và địa chính trị toàn cầu, sai lệch mô hình có thể xảy ra nếu Fed duy trì lãi suất cao lâu hơn dự kiến.",
+      "risk_analytics": [
+        [
+          "Rủi ro thị trường (Market Risk)",
+          "Đánh giá biến động giá tài sản và tác động tới danh mục đầu tư ngoại tệ/vàng"
+        ],
+        [
+          "Rủi ro tỷ giá",
+          "Kiểm chứng sự liên thông giữa thị trường vàng trong nước và quốc tế"
+        ],
+        [
+          "Rủi ro chính sách",
+          "Theo dõi sát sao động thái điều hành lãi suất của Fed"
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "Biến động giá vàng và lãi suất Fed tác động gián tiếp thế nào tới rủi ro tỷ giá và thanh khoản ngoại tệ tại ngân hàng thương mại Việt Nam?",
+          "a": "Phân tích qua kênh kỳ vọng lạm phát, dòng vốn ngoại tệ và trạng thái ngoại tệ ròng của các TCTD."
+        }
+      ],
+      "terms": [
+        "Real Yield",
+        "Market Risk",
+        "Fed Rate",
+        "FX Position"
+      ]
+    },
+    {
+      "id": "story-03",
+      "category": "nim",
+      "tag": "Tiền gửi online vs Tại quầy",
+      "date": "01/01/2027",
+      "source_name": "CafeF",
+      "source_url": "https://cafef.vn/lai-suat-tiet-kiem-ngay-1-1-tai-acb-shb-lpbank-bidv-vietcombank-gui-online-500-trieu-tien-lai-chenh-bao-nhieu-so-voi-gui-quay-18827010121512496.chn",
+      "media_type": "image",
+      "svg_key": "nim_squeeze",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798815073662-1798815073940588579457.png",
+      "media_badge": "Tiền gửi TMCP",
+      "caption": "Khảo sát chênh lệch lãi suất gửi online và tại quầy đầu năm 2027",
+      "title": "Lãi suất tiết kiệm ngày 1/1 tại ACB, SHB, LPBank, BIDV, Vietcombank,...: Gửi online 500 triệu, tiền lãi chênh bao nhiêu so với gửi tại quầy?",
+      "summary": "Khảo sát ngày đầu năm 2027 cho thấy có sự chênh lệch lãi suất giữa 2 kênh tiền gửi của các ngân hàng TMCP.",
+      "verified_facts": [
+        "Khảo sát ngày đầu năm 2027 ghi nhận sự chênh lệch lãi suất giữa kênh gửi online và gửi tại quầy tại các ngân hàng thương mại cổ phần."
+      ],
+      "causal_chain": [
+        [
+          "Ưu đãi kênh số",
+          "Ngân hàng áp dụng lãi suất online cao hơn để tối ưu chi phí vận hành tại quầy"
+        ],
+        [
+          "Hành vi khách hàng",
+          "Khách hàng dịch chuyển mạnh sang tiền gửi trực tuyến"
+        ],
+        [
+          "Cấu trúc COF",
+          "Chi phí huy động tổng thể chịu áp lực từ tỷ trọng kênh online"
+        ],
+        [
+          "NIM ngân hàng",
+          "Biên lãi ròng điều chỉnh tùy thuộc vào khả năng chuyển dịch chi phí sang lãi suất cho vay"
+        ]
+      ],
+      "ai_caveat": "Chênh lệch lãi suất online/tại quầy phản ánh chiến lược tối ưu hóa chi phí vận hành (opex) thay vì chỉ thuần túy thiếu hụt thanh khoản.",
+      "risk_analytics": [
+        [
+          "Rủi ro vận hành (Operational Risk)",
+          "Đánh giá rủi ro công nghệ khi giao dịch tiền gửi tập trung trên kênh số"
+        ],
+        [
+          "Rủi ro tập trung nguồn vốn",
+          "Kiểm chứng tốc độ rút vốn hoặc chuyển dịch tiền gửi qua app"
+        ],
+        [
+          "Rủi ro chi phí vốn",
+          "Đo lường biên độ chênh lệch COF giữa các phương thức huy động"
+        ]
+      ],
+      "practice_questions": [
+        {
+          "q": "Việc khuyến khích gửi tiền online qua mức lãi suất cao hơn tác động thế nào đến cơ cấu chi phí hoạt động và NIM của ngân hàng?",
+          "a": "Phân tích bài toán đánh đổi giữa tiết kiệm chi phí nhân sự/mặt hàng tại quầy (Opex) và chi phí trả lãi cao hơn (Finance cost)."
+        }
+      ],
+      "terms": [
+        "Online Deposit",
+        "Opex",
+        "COF",
+        "NIM Squeeze"
+      ]
+    },
+    {
+      "id": "story-04",
       "category": "credit",
       "tag": "Tín dụng nhà ở xã hội",
       "date": "01/01/2027",
@@ -73,238 +203,123 @@
       "media_type": "image",
       "svg_key": "npl_gap",
       "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798800002086-17988000023391108922404.webp",
-      "media_badge": "Cho vay nhà ở xã hội",
-      "caption": "Agribank điều chỉnh tăng lãi suất cho vay mua nhà ở xã hội từ 1/1/2027",
+      "media_badge": "Cho vay ưu đãi",
+      "caption": "Agribank tăng lãi suất cho vay mua nhà ở xã hội từ 1/1/2027",
       "title": "Một ngân hàng tăng lãi suất cho vay mua nhà ở xã hội",
       "summary": "Từ ngày 1/1/2027, Agribank áp dụng lãi suất cho vay mua nhà ở xã hội 7%/năm, tăng 0,5% so với mức áp dụng trước đó. Người mua nhà được vay tối đa 75% giá trị hợp đồng, thời hạn vay lên tới 25 năm.",
       "verified_facts": [
-        "Từ ngày 1/1/2027, Agribank áp dụng lãi suất cho vay mua nhà ở xã hội 7%/năm",
-        "Mức lãi suất này tăng 0,5% so với mức áp dụng trước đó",
-        "Người mua nhà được vay tối đa 75% giá trị hợp đồng",
-        "Thời hạn cho vay tối đa lên tới 25 năm"
+        "Từ ngày 1/1/2027, Agribank áp dụng lãi suất cho vay mua nhà ở xã hội 7%/năm.",
+        "Mức lãi suất mới tăng 0,5% so với mức áp dụng trước đó.",
+        "Người mua nhà được vay tối đa 75% giá trị hợp đồng với thời hạn vay lên tới 25 năm."
       ],
       "causal_chain": [
         [
-          "Tăng lãi suất đầu vào",
-          "Mặt bằng chi phí vốn nhích lên buộc ngân hàng điều chỉnh tăng lãi suất cho vay các chương trình ưu đãi"
+          "Điều chỉnh lãi suất cho vay",
+          "Agribank nâng lãi suất cho vay nhà ở xã hội lên 7%/năm từ 1/1/2027"
         ],
         [
-          "Điều chỉnh lãi suất cho vay nhà ở xã hội",
-          "Agribank nâng lãi suất lên 7%/năm (tăng 0,5%) từ ngày 1/1/2027"
+          "Khả năng trả nợ của người vay",
+          "Áp lực trả gốc và lãi hàng tháng của khách hàng vay mua nhà tăng nhẹ"
         ],
         [
-          "Tác động khả năng trả nợ của người vay",
-          "Áp lực trả gốc và lãi hàng tháng của hộ gia đình thu nhập thấp tăng lên, làm thay đổi chỉ số DTI (Debt-to-Income)"
+          "Rủi ro tín dụng (Credit Risk)",
+          "Theo dõi chỉ số nợ quá hạn và tỷ lệ hình thành nợ xấu mới (Roll Rate) trong phân khúc cho vay dài hạn"
         ],
         [
-          "Rủi ro tín dụng danh mục dài hạn",
-          "Kéo dài thời hạn tới 25 năm với tỷ lệ cho vay 75% đòi hỏi giám sát chặt chẽ dòng tiền trả nợ để tránh nợ xấu phát sinh"
+          "Chất lượng tài sản",
+          "Yêu cầu kiểm soát chặt chẽ tỷ lệ LTV tối đa 75% để giảm thiểu tổn thất khi vỡ nợ (LGD)"
         ]
       ],
-      "ai_caveat": "Nếu thu nhập thực tế của người vay không tăng kịp theo nhịp điều chỉnh lãi suất, rủi ro chuyển nhóm nợ (Roll Rate) trong phân khúc cho vay dài hạn có thể gia tăng.",
+      "ai_caveat": "Mức tăng 0,5% lên 7%/năm vẫn mang tính hỗ trợ chính sách, tuy nhiên cần theo dõi khả năng trả nợ của phân khúc thu nhập thấp trong môi trường chi phí sinh hoạt biến động.",
       "risk_analytics": [
         [
-          "Debt-to-Income (DTI)",
-          "Đánh giá tỷ lệ nghĩa vụ nợ trên thu nhập của khách hàng vay mua nhà ở xã hội sau khi lãi suất tăng lên 7%/năm"
+          "Rủi ro tín dụng bán lẻ",
+          "Đánh giá qua tỷ lệ DSCR (Debt Service Coverage Ratio) của người vay mua nhà"
         ],
         [
-          "Roll Rate",
-          "Theo dõi tỷ lệ chuyển dịch nợ từ nhóm tiêu chuẩn sang nhóm nợ cần chú ý (Nhóm 2) đối với danh mục cho vay BĐS dài hạn"
+          "Rủi ro kỳ hạn (Duration Risk)",
+          "Kiểm chứng qua thời hạn vay dài lên tới 25 năm đối chiếu với nguồn vốn huy động"
+        ],
+        [
+          "Rủi ro tài sản đảm bảo",
+          "Giám sát định giá tài sản theo hạn mức cho vay tối đa 75%"
         ]
       ],
       "practice_questions": [
         {
-          "q": "Lãi suất cho vay nhà ở xã hội tăng lên 7%/năm tác động ra sao đến khả năng tiếp cận tín dụng và rủi ro danh mục của Agribank?",
-          "a": "Phân tích bài toán cân bằng giữa chính sách an sinh xã hội, khả năng trả nợ của người vay (DTI) và chất lượng tài sản dài hạn của ngân hàng."
+          "q": "Khoản vay mua nhà ở xã hội kỳ hạn 25 năm với tỷ lệ tài trợ 75% đặt ra thách thức gì cho công tác quản trị rủi ro thanh khoản và ALM của ngân hàng thương mại?",
+          "a": "Phân tích khoảng cách kỳ hạn giữa nguồn vốn huy động ngắn hạn và tài sản cho vay dài hạn (Asset-Liability Mismatch)."
         }
       ],
       "terms": [
-        "Debt-to-Income (DTI)",
-        "Roll Rate",
-        "Nợ nhóm 2",
-        "Tín dụng nhà ở xã hội"
-      ]
-    },
-    {
-      "id": "story-03",
-      "category": "nim",
-      "tag": "Lãi suất kỳ hạn",
-      "date": "01/01/2027",
-      "source_name": "CafeF",
-      "source_url": "https://cafef.vn/ngay-1-1-gui-duoi-100-trieu-dong-9-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188270101172619242.chn",
-      "media_type": "image",
-      "svg_key": "generic_macro",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/2025-gui-tien-ky-han-ngan-tang-them-lai-suat-412-1798798779450585726147-1798798978238-17987989796151080915981-48-0-676-1200-crop-17987990137521364497363.jpg",
-      "media_badge": "Lãi suất kỳ hạn 9 tháng",
-      "caption": "Khảo sát lãi suất kỳ hạn 9 tháng tại các ngân hàng ngày 1/1/2027",
-      "title": "Ngày 1/1, gửi dưới 100 triệu đồng 9 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
-      "summary": "Với khoản tiền gửi 90 triệu đồng trong ngày đầu tiên của năm 2027, khách hàng có thể nhận hơn 4,7 triệu đồng tiền lãi sau 9 tháng. Có 16 ngân hàng niêm yết lãi suất từ 6%/năm trở lên tại kỳ hạn này.",
-      "verified_facts": [
-        "Khảo sát thực hiện ngày 1/1/2027 cho khoản tiền gửi dưới 100 triệu đồng kỳ hạn 9 tháng",
-        "Khoản tiền gửi 90 triệu đồng nhận được hơn 4,7 triệu đồng tiền lãi sau 9 tháng",
-        "Có 16 ngân hàng niêm yết lãi suất từ 6%/năm trở lên tại kỳ hạn 9 tháng"
-      ],
-      "causal_chain": [
-        [
-          "Nhu cầu thanh khoản kỳ hạn trung",
-          "Ngân hàng đẩy mạnh thu hút nguồn vốn kỳ hạn 9 tháng để đáp ứng các tỷ lệ an toàn vốn và cân đối nguồn trung dài hạn"
-        ],
-        [
-          "Niêm yết lãi suất cạnh tranh",
-          "16 ngân hàng niêm yết mức từ 6%/năm trở lên tại kỳ hạn này, tạo mặt bằng hấp dẫn cho dòng tiền tiết kiệm nhỏ lẻ dưới 100 triệu đồng"
-        ],
-        [
-          "Gia tăng chi phí huy động bình quân",
-          "Việc duy trì lãi suất trên 6%/năm ở kỳ hạn trung làm tăng áp lực lên chi phí vốn (Cost of Funds) của các nhà băng"
-        ],
-        [
-          "Tạo sức ép cấu trúc bảng cân đối",
-          "Đòi hỏi các ngân hàng phải cơ cấu lại danh mục tài sản sinh lời để bảo vệ biên lợi nhuận ròng (NIM)"
-        ]
-      ],
-      "ai_caveat": "Mức lãi suất 6%/năm cho kỳ hạn 9 tháng phản ánh chiến lược giữ chân dòng tiền dân cư trước mùa cao điểm thanh khoản Tết, có thể hạ nhiệt khi nhu cầu tín dụng thay đổi.",
-      "risk_analytics": [
-        [
-          "Cấu trúc kỳ hạn ALM",
-          "Kiểm tra sự khớp lệch kỳ hạn giữa tài sản và nguồn vốn (Asset-Liability Mismatch) tại mốc 9 tháng"
-        ],
-        [
-          "Biên lãi ròng NIM",
-          "Đánh giá tác động của lãi suất huy động 6%/năm lên khả năng sinh lời của tài sản (Asset Yield)"
-        ]
-      ],
-      "practice_questions": [
-        {
-          "q": "Việc 16 ngân hàng đồng loạt niêm yết lãi suất từ 6%/năm cho kỳ hạn 9 tháng ảnh hưởng thế nào đến chiến lược quản trị thanh khoản ALM của nhóm ngân hàng quy mô vừa?",
-          "a": "Phân tích áp lực chi phí huy động trung hạn và cách quản lý khoảng cách kỳ hạn (Gap Analysis) trong bảng cân đối kế toán."
-        }
-      ],
-      "terms": [
-        "ALM",
-        "Asset-Liability Mismatch",
-        "Cost of Funds",
-        "NIM"
-      ]
-    },
-    {
-      "id": "story-04",
-      "category": "policy",
-      "tag": "Quy mô ngân hàng",
-      "date": "01/01/2027",
-      "source_name": "CafeF",
-      "source_url": "https://cafef.vn/tu-nam-2027- thay-doi-tieu-chi-xac-dinh-ngan-hang-quy-mo-lon-188270101163655425.chn",
-      "media_type": "image",
-      "svg_key": "policy_2027",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798796205169-17987962059831142905552.jpg",
-      "media_badge": "Tiêu chí quy mô ngân hàng",
-      "caption": "Ngân hàng Nhà nước nâng ngưỡng tổng tài sản xác định ngân hàng quy mô lớn từ năm 2027",
-      "title": "Từ năm 2027, thay đổi tiêu chí xác định ngân hàng quy mô lớn",
-      "summary": "Ngân hàng Nhà nước nâng ngưỡng tổng tài sản bình quân để xác định ngân hàng thương mại có quy mô lớn từ 300.000 tỷ đồng lên 500.000 tỷ đồng, áp dụng từ năm xếp hạng 2027.",
-      "verified_facts": [
-        "Ngân hàng Nhà nước nâng ngưỡng tổng tài sản bình quân xác định NHTM quy mô lớn từ 300.000 tỷ đồng lên 500.000 tỷ đồng",
-        "Quy định mới chính thức áp dụng từ năm xếp hạng 2027"
-      ],
-      "causal_chain": [
-        [
-          "Thay đổi quy định pháp lý",
-          "NHNN nâng ngưỡng tổng tài sản xác định ngân hàng quy mô lớn lên 500.000 tỷ đồng từ năm 2027"
-        ],
-        [
-          "Tái phân loại nhóm ngân hàng",
-          "Một số ngân hàng trước đây thuộc nhóm quy mô lớn nay chuyển về nhóm quy mô trung bình hoặc được chuẩn hóa lại theo tiêu chuẩn mới"
-        ],
-        [
-          "Điều chỉnh khẩu vị rủi ro và giám sát",
-          "Sự thay đổi này ảnh hưởng đến khung quản trị rủi ro, yêu cầu tuân thủ các tỷ lệ an toàn vốn (CAR) và tần suất thanh tra, giám sát chuyên sâu"
-        ],
-        [
-          "Tác động chiến lược vốn",
-          "Các ngân hàng chịu áp lực mở rộng quy mô tài sản hoặc củng cố bộ đệm vốn để đáp ứng các tiêu chuẩn phân loại mới của cơ quan quản lý"
-        ]
-      ],
-      "ai_caveat": "Việc nâng ngưỡng tài sản lên 500.000 tỷ đồng phản ánh sự lớn mạnh của hệ thống nhưng cũng đòi hỏi các ngân hàng cận ranh giới phải tăng tốc phát hành vốn cấp 2 để duy trì vị thế.",
-      "risk_analytics": [
-        [
-          "Tỷ lệ an toàn vốn CAR",
-          "Đánh giá mức độ đáp ứng yêu cầu vốn tự có theo quy mô tài sản mới được điều chỉnh"
-        ],
-        [
-          "Rủi ro tuân thủ (Compliance Risk)",
-          "Kiểm tra sự thay đổi trong các hạn mức cấp tín dụng, tập trung rủi ro theo tiêu chuẩn phân loại ngân hàng quy mô lớn"
-        ]
-      ],
-      "practice_questions": [
-        {
-          "q": "Việc nâng ngưỡng tổng tài sản lên 500.000 tỷ đồng tác động như thế nào đến chiến lược tăng trưởng tài sản và quản trị rủi ro của các ngân hàng đang ở ngưỡng cận kề?",
-          "a": "Phân tích tác động của tiêu chuẩn phân loại mới đến yêu cầu vốn tự có (CAR), khẩu vị rủi ro và chi phí tuân thủ quy định của NHNN."
-        }
-      ],
-      "terms": [
-        "Tổng tài sản bình quân",
-        "CAR",
-        "Ngân hàng quy mô lớn",
-        "Khẩu vị rủi ro"
+        "LTV 75%",
+        "DSCR",
+        "Credit Risk",
+        "Duration Risk"
       ]
     },
     {
       "id": "story-05",
       "category": "liquidity",
-      "tag": "Thanh khoản dịp Tết",
+      "tag": "Tiền gửi kỳ hạn 9 tháng",
       "date": "01/01/2027",
       "source_name": "CafeF",
-      "source_url": "https://cafef.vn/ngan-hang-nha-nuoc-co-chi-dao-nong-toi-cac-ngan-hang-dip-cuoi-nam-va-tet-nguyen-dan-188270101141520832.chn",
+      "source_url": "https://cafef.vn/ngay-1-1-gui-duoi-100-trieu-dong-9-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188270101172619242.chn",
       "media_type": "image",
-      "svg_key": "fx_swap",
-      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/avatar1798787659143-1798787659471339000054.jpeg",
-      "media_badge": "Chỉ đạo thanh khoản Tết",
-      "caption": "NHNN chỉ đạo ứng phó thanh khoản và an toàn thanh toán dịp Tết Nguyên đán 2027",
-      "title": "Ngân hàng Nhà nước có chỉ đạo nóng tới các ngân hàng dịp cuối năm và Tết Nguyên đán",
-      "summary": "Ngân hàng Nhà nước yêu cầu các ngân hàng chủ động phương án ứng phó khi nhu cầu giao dịch tăng đột biến dịp Tết Nguyên đán 2027, chuẩn bị đầy đủ tiền mặt, kịp thời tiếp quỹ ATM và siết chặt các biện pháp phòng, chống gian lận, lừa đảo trong hoạt động thanh toán.",
+      "svg_key": "policy_2027",
+      "image_url": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2027/1/1/2025-gui-tien-ky-han-ngan-tang-them-lai-suat-412-1798798779450585726147-1798798978238-17987989796151080915981-48-0-676-1200-crop-17987990137521364497363.jpg",
+      "media_badge": "Thanh khoản hệ thống",
+      "caption": "Lãi suất tiền gửi kỳ hạn 9 tháng tại các ngân hàng đầu năm 2027",
+      "title": "Ngày 1/1, gửi dưới 100 triệu đồng 9 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
+      "summary": "Với khoản tiền gửi 90 triệu đồng trong ngày đầu tiên của năm 2027, khách hàng có thể nhận hơn 4,7 triệu đồng tiền lãi sau 9 tháng. Có 16 ngân hàng niêm yết lãi suất từ 6%/năm trở lên tại kỳ hạn này.",
       "verified_facts": [
-        "NHNN yêu cầu các ngân hàng chủ động ứng phó nhu cầu giao dịch tăng đột biến dịp Tết Nguyên đán 2027",
-        "Yêu cầu chuẩn bị đầy đủ tiền mặt, kịp thời tiếp quỹ ATM",
-        "Yêu cầu siết chặt phòng, chống gian lận, lừa đảo trong hoạt động thanh toán"
+        "Trong ngày 1/1/2027, khoản tiền gửi 90 triệu đồng kỳ hạn 9 tháng nhận hơn 4,7 triệu đồng tiền lãi sau 9 tháng.",
+        "Có 16 ngân hàng niêm yết lãi suất từ 6%/năm trở lên tại kỳ hạn 9 tháng vào thời điểm khảo sát."
       ],
       "causal_chain": [
         [
-          "Nhu cầu tiền mặt mùa vụ",
-          "Dịp Tết Nguyên đán 2027 làm tăng vọt nhu cầu rút tiền mặt qua ATM và giao dịch thanh toán"
+          "Huy động kỳ hạn trung hạn",
+          "16 ngân hàng niêm yết lãi suất từ 6%/năm trở lên cho kỳ hạn 9 tháng"
         ],
         [
-          "Chỉ đạo điều hành từ NHNN",
-          "Cơ quan quản lý yêu cầu chuẩn bị sẵn sàng nguồn tiền mặt tiếp quỹ và đảm bảo an ninh hệ thống thanh toán"
+          "Cấu trúc thanh khoản",
+          "Ngân hàng chủ động củng cố nguồn vốn trung hạn để đáp ứng các chỉ tiêu an toàn thanh khoản (LCR, NSFR)"
         ],
         [
-          "Quản trị thanh khoản ngắn hạn",
-          "Các ngân hàng phải dự trù nguồn quỹ dự trữ thanh khoản cao (HQLA) để đáp ứng dòng tiền ra thuần (Net Cash Outflows) trong ngắn hạn"
+          "Chi phí vốn đầu vào",
+          "Mặt bằng lãi suất từ 6%/năm tạo áp lực gia tăng COF"
         ],
         [
-          "Giảm thiểu rủi ro vận hành và gian lận",
-          "Siết chặt kiểm soát công nghệ thanh toán giúp ngăn chặn tổn thất tài chính và rủi ro danh tiếng cho ngân hàng"
+          "Hiệu quả sử dụng vốn",
+          "Yêu cầu danh mục tài sản sinh lời phải đạt mức suất sinh lợi tương ứng để bảo vệ NIM"
         ]
       ],
-      "ai_caveat": "Áp lực rút tiền mặt dịp Tết đòi hỏi các ngân hàng phải cân đối chính xác tỷ lệ LCR ngắn hạn, tránh tình trạng căng thẳng thanh khoản cục bộ tại một số chi nhánh hoặc máy ATM.",
+      "ai_caveat": "Mức lãi suất từ 6%/năm cho kỳ hạn 9 tháng phản ánh nhu cầu khóa nguồn vốn trung hạn của một nhóm ngân hàng, cần kiểm chứng tỷ trọng tiền gửi kỳ hạn này trong tổng huy động.",
       "risk_analytics": [
         [
-          "Liquidity Coverage Ratio (LCR)",
-          "Đánh giá năng lực đáp ứng dòng tiền ra ròng trong kịch bản căng thẳng thanh khoản mùa vụ 30 ngày"
+          "Rủi ro tái cấp vốn (Refinancing Risk)",
+          "Theo dõi lịch đáo hạn của các khoản tiền gửi trung hạn"
         ],
         [
-          "Rủi ro vận hành thanh toán (Operational Risk)",
-          "Kiểm soát lỗi hệ thống giao dịch điện tử và rủi ro gian lận giả mạo trong cao điểm Tết Nguyên đán"
+          "Rủi ro thanh khoản (LCR)",
+          "Đánh giá tỷ lệ tài sản thanh khoản chất lượng cao so với dòng tiền thuần trong 30 ngày"
+        ],
+        [
+          "Rủi ro chi phí vốn",
+          "Kiểm tra tác động của lãi suất huy động 6%/năm tới biên lãi ròng"
         ]
       ],
       "practice_questions": [
         {
-          "q": "Làm thế nào để các ngân hàng thương mại cân đối chỉ số LCR và chuẩn bị quỹ HQLA hiệu quả trước áp lực rút tiền mặt đột biến dịp Tết Nguyên đán?",
-          "a": "Phân tích mô hình dự báo dòng tiền ngắn hạn (Cash Flow Forecasting), kế hoạch tiếp quỹ ATM và các công cụ hỗ trợ thanh khoản từ thị trường mở (OMMO)."
+          "q": "Việc có 16 ngân hàng niêm yết lãi suất từ 6%/năm cho kỳ hạn 9 tháng phản ánh điều gì về khẩu vị thanh khoản và áp lực cạnh tranh vốn trung hạn?",
+          "a": "Phân tích qua chỉ số NSFR và chiến lược quản 3 trụ cột Basel II về thanh khoản của các TCTD."
         }
       ],
       "terms": [
-        "LCR",
-        "HQLA",
-        "Net Cash Outflows",
-        "Rủi ro vận hành"
+        "NSFR",
+        "Refinancing Risk",
+        "COF",
+        "Liquid Assets"
       ]
     }
   ]
